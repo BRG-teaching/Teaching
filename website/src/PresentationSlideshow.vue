@@ -220,12 +220,9 @@ const onKeydown = (event) => {
           </figure>
           <div class="case-points">
             <h3>{{ slides[current].caseStudy.title }}</h3>
-            <ol>
-              <li v-for="point in slides[current].caseStudy.points" :key="point.term">
-                <strong>{{ point.term }}</strong>
-                <span>{{ point.text }}</span>
-              </li>
-            </ol>
+            <ul>
+              <li v-for="point in slides[current].caseStudy.points" :key="point">{{ point }}</li>
+            </ul>
           </div>
         </div>
 

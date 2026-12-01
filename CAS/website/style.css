@@ -314,11 +314,9 @@ a.apps-single-laptop:hover { transform: translateX(-50%) scale(1.008); }
 .case-figure figcaption { display: flex; flex-direction: column; gap: 2px; font-size: clamp(11.5px, 1.35vh, 13.5px); line-height: 1.35; color: var(--c); }
 .case-points { min-width: 0; }
 .case-points h3 { margin: 0 0 clamp(8px, 1.4vh, 16px); font-size: clamp(18px, 2.5vh, 26px); font-weight: 600; letter-spacing: -.015em; line-height: 1.2; color: var(--c); }
-.case-points ol { list-style: none; margin: 0; padding: 0; border: 2px solid var(--c); }
-.case-points li { display: flex; flex-direction: column; gap: 2px; padding: clamp(6px, 1vh, 11px) 14px; border-top: 1px solid var(--c); }
-.case-points li:first-child { border-top: 0; }
-.case-points strong { font-size: clamp(13.5px, 1.75vh, 17px); font-weight: 600; color: var(--c); line-height: 1.2; }
-.case-points span { font-size: clamp(12px, 1.5vh, 14.5px); color: var(--ink); line-height: 1.38; }
+.case-points ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: clamp(6px, 1.1vh, 12px); }
+.case-points li { position: relative; padding-left: 20px; font-size: clamp(14px, 1.9vh, 19px); line-height: 1.35; color: var(--ink); }
+.case-points li::before { content: ""; position: absolute; left: 0; top: .5em; width: 8px; height: 8px; background: var(--c); }
 @media (max-width: 960px) {
   .case-slide { grid-template-columns: 1fr; }
   .apps-triangle-slide { position: static; width: 100%; height: auto; aspect-ratio: auto; container-type: normal; padding: 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
