@@ -308,7 +308,19 @@ a.apps-single-laptop:hover { transform: translateX(-50%) scale(1.008); }
 .workspace-slide { flex: none; margin: auto; width: 100%; padding: clamp(6px, 1.2vh, 14px); display: flex; flex-direction: column; align-items: center; }
 .workspace-laptop-link { width: min(96vw, calc((100svh - 148px) * 1.508), 1640px); min-width: min(96vw, 340px); display: flex; flex-direction: column; align-items: center; text-decoration: none; color: inherit; transition: transform .2s; }
 .workspace-laptop-link:hover { transform: scale(1.01); }
+.case-slide { flex: none; margin: auto; width: min(98vw, 1800px); padding: clamp(10px, 1.8vh, 24px) clamp(12px, 2vw, 32px); display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(360px, 1fr); align-items: center; gap: clamp(20px, 2.6vw, 48px); }
+.case-figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.case-figure img { display: block; width: 100%; max-height: calc(100svh - 190px); object-fit: contain; }
+.case-figure figcaption { display: flex; flex-direction: column; gap: 2px; font-size: clamp(11.5px, 1.35vh, 13.5px); line-height: 1.35; color: var(--c); }
+.case-points { min-width: 0; }
+.case-points h3 { margin: 0 0 clamp(8px, 1.4vh, 16px); font-size: clamp(18px, 2.5vh, 26px); font-weight: 600; letter-spacing: -.015em; line-height: 1.2; color: var(--c); }
+.case-points ol { list-style: none; margin: 0; padding: 0; border: 2px solid var(--c); }
+.case-points li { display: flex; flex-direction: column; gap: 2px; padding: clamp(6px, 1vh, 11px) 14px; border-top: 1px solid var(--c); }
+.case-points li:first-child { border-top: 0; }
+.case-points strong { font-size: clamp(13.5px, 1.75vh, 17px); font-weight: 600; color: var(--c); line-height: 1.2; }
+.case-points span { font-size: clamp(12px, 1.5vh, 14.5px); color: var(--ink); line-height: 1.38; }
 @media (max-width: 960px) {
+  .case-slide { grid-template-columns: 1fr; }
   .apps-triangle-slide { position: static; width: 100%; height: auto; aspect-ratio: auto; container-type: normal; padding: 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
   .apps-top-center, .apps-demo, .apps-demo.pos-0, .apps-demo.pos-1, .apps-demo.pos-2, .apps-single-laptop, .apps-books-body { position: static; width: min(100%, 560px); transform: none; }
   .apps-top-center { gap: 8px; }

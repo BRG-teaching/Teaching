@@ -353,6 +353,32 @@ slides:
       ],
       contents: {
         lead: 'From thrust network to buildable vault.',
+        presentation: {
+          label: 'Presentation',
+          slides: [
+            {
+              key: 'mada-ribbed-tile-vault',
+              alt: 'The MADA ribbed tile vault in Melbourne beside the steps that take it from a TNA form diagram in plan to falsework, ribs and tile layers.',
+              caseStudy: {
+                image: 'presentations/tna/mada-vault.jpg',
+                imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
+                credit: 'MADA vault, Melbourne, 2013. Photo: Peter Bennetts.',
+                reference: 'Block, Bayl-Smith, Schork, Bellamy, Pigram (2014). Ribbed Tile Vaulting: Innovation through two design-build workshops. FABRICATE 2014, 22–29.',
+                title: 'Thrust Network Analysis in the MADA vault',
+                points: [
+                  { term: 'Form diagram Γ', text: 'the rib layout drawn in plan: the vault projected to the ground, a stretched quad grid with straight ribs.' },
+                  { term: 'Vertical loads only', text: 'self-weight acts vertically, so horizontal equilibrium does not depend on heights and the plan stays exact.' },
+                  { term: 'Supports and openings', text: '19 supports with fixed heights: on the floor, at the facade and up to 1.9 m on the wall; the two octagons are open, unloaded faces.' },
+                  { term: 'Force diagram Γ*', text: 'reciprocal to Γ: every edge parallel to its form edge, its length the horizontal force.' },
+                  { term: 'lmin / hmin', text: 'lower bounds on edge length and force keep edges from collapsing while the diagrams are made parallel.' },
+                  { term: 'Horizontal, then vertical', text: 'compas_tna: FormDiagram.from_lines, ForceDiagram.from_formdiagram, horizontal_nodal, vertical_from_zmax.' },
+                  { term: 'Vertical falsework', text: 'straight ribs in plan become planar stud walls standing on the plan, two masonite profiles cut to the thrust surface.' },
+                  { term: 'Ribs, then tiles', text: 'three tile layers on the ribs laid on the falsework, then two-layer fills built in space without formwork.' },
+                ],
+              },
+            },
+          ],
+        },
         items: [
           'Thrust networks: horizontal equilibrium of the form diagram',
           'Vertical equilibrium and force densities',
