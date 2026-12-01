@@ -216,10 +216,7 @@ const onKeydown = (event) => {
         <div v-else-if="slides[current].caseStudy" class="case-slide" :aria-label="slides[current].alt">
           <figure class="case-figure">
             <img :src="slides[current].caseStudy.image" :alt="slides[current].caseStudy.imageAlt">
-            <figcaption>
-              <span>{{ slides[current].caseStudy.credit }}</span>
-              <span>{{ slides[current].caseStudy.reference }}</span>
-            </figcaption>
+            <figcaption>{{ slides[current].caseStudy.credit }}</figcaption>
           </figure>
           <div class="case-points">
             <h3>{{ slides[current].caseStudy.title }}</h3>
