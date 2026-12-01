@@ -230,6 +230,12 @@ const onKeydown = (event) => {
           </div>
         </div>
 
+        <!-- Step: one picture under a one-line title -->
+        <figure v-else-if="slides[current].step" class="step-slide" :aria-label="slides[current].alt">
+          <figcaption>{{ slides[current].step.title }}</figcaption>
+          <img :src="slides[current].step.image" :alt="slides[current].alt">
+        </figure>
+
         <img v-else :src="slides[current].src" :alt="slides[current].alt">
       </div>
       <footer class="presentation-controls">
