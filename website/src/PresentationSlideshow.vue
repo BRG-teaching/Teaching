@@ -232,7 +232,10 @@ const onKeydown = (event) => {
 
         <!-- Step: one picture under a one-line title -->
         <figure v-else-if="slides[current].step" class="step-slide" :aria-label="slides[current].alt">
-          <figcaption>{{ slides[current].step.title }}</figcaption>
+          <figcaption>
+            {{ slides[current].step.title }}
+            <a v-if="slides[current].step.link" :href="slides[current].step.link.url" target="_blank" rel="noopener">{{ slides[current].step.link.label }} ↗</a>
+          </figcaption>
           <img :src="slides[current].step.image" :alt="slides[current].alt">
         </figure>
 
