@@ -215,7 +215,7 @@ const onKeydown = (event) => {
         <!-- Case study: a built project with its credit, beside the points of the method it shows -->
         <div v-else-if="slides[current].caseStudy" class="case-slide" :class="{ 'with-code': slides[current].caseStudy.code }" :aria-label="slides[current].alt">
           <figure class="case-figure">
-            <img :src="slides[current].caseStudy.image" :alt="slides[current].caseStudy.imageAlt">
+            <img :src="slides[current].caseStudy.image" :alt="slides[current].caseStudy.imageAlt" :style="slides[current].caseStudy.imageMax ? { maxWidth: slides[current].caseStudy.imageMax + 'px', margin: '0 auto' } : null">
             <figcaption>{{ slides[current].caseStudy.credit }}</figcaption>
           </figure>
           <div class="case-points">

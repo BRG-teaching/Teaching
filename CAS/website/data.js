@@ -357,6 +357,76 @@ slides:
           label: 'Presentation',
           slides: [
             {
+              key: 'history-tile-vaulting',
+              alt: 'Three methods of brick vault construction: Northern European vaults on wooden centering, pitched brick vaults, and Mediterranean tile vaults built without centering.',
+              caseStudy: {
+                image: 'presentations/tna/history/three-methods.jpg',
+                imageMax: 900,
+                imageAlt: 'Three drawings of brick vault construction: on centering, pitched, and tile vaulting without centering.',
+                credit: 'Three methods of brick vault construction (Ochsendorf and Block 2009), in Block et al. 2010, Fig. 3.',
+                title: 'Tile vaulting',
+                points: [
+                  'Thin tiles laid flat, in two or more layers',
+                  'First layer set in fast gypsum mortar, built in space',
+                  'That layer is the formwork for the next ones',
+                  'Mediterranean tile vaults need no centering',
+                ],
+              },
+            },
+            {
+              key: 'history-origins',
+              alt: 'A Catalan mason building a tile-vaulted stair, around 1951.',
+              caseStudy: {
+                image: 'presentations/tna/history/catalan-stair.jpg',
+                imageMax: 480,
+                imageAlt: 'Black and white photo of a mason building a tile-vaulted stair.',
+                credit: 'Construction of a stair tile vault (Truñó ca. 1951), in López López et al. 2019, Fig. 1.',
+                title: 'Origins in Spain',
+                points: [
+                  'Roots debated: Roman (Bergós) or 11th-century Almería (Fortea)',
+                  'First dated tile vault: Hospital of Santa María, Lleida, 1352',
+                  'Praised as the Catalan vault by King Martin I, early 15th century',
+                  'Kept alive by Catalan masons, tile stairs into the 1980s',
+                ],
+              },
+            },
+            {
+              key: 'history-guastavino',
+              alt: 'Guastavino Rib and Dome System, cross-section drawing, New York, 1902.',
+              caseStudy: {
+                image: 'presentations/tna/history/guastavino-rib-dome.jpg',
+                imageMax: 900,
+                imageAlt: 'Drawing titled Guastavino Rib and Dome System, a cross-section of a shallow tile dome between masonry walls.',
+                credit: 'Guastavino Rib and Dome System, New York, 1902 (Guastavino/Collins Collection, Avery Library), in Block et al. 2010.',
+                title: 'Guastavino and the Catalan Art Nouveau',
+                points: [
+                  'Rafael Guastavino modernises the vault in Barcelona from the 1860s',
+                  'Portland cement mortar and iron, Batlló Factory 1868',
+                  'In the US from 1881: 24 patents, vaults in over 1000 buildings',
+                  'Gaudí and Domènech i Montaner in Catalonia; Luis Moya in Madrid',
+                  'Guastavino Company closes in 1962, steel and concrete take over',
+                ],
+              },
+            },
+            {
+              key: 'history-renaissance',
+              alt: 'The first completed vault of the Mapungubwe Interpretive Centre in South Africa under construction.',
+              caseStudy: {
+                image: 'presentations/tna/history/mapungubwe.jpg',
+                imageMax: 640,
+                imageAlt: 'Workers standing on top of a large tile vault built over scaffolding.',
+                credit: 'Mapungubwe National Park Interpretive Centre, 2008. Photo: James Bellamy, in Block et al. 2010, Fig. 2.',
+                title: 'The contemporary renaissance',
+                points: [
+                  'MIT Masonry Research Group (Ochsendorf) revives it around 2000',
+                  'Pines Calyx, UK, 2006: the first tile vault in Britain',
+                  'Mapungubwe, South Africa, 2008: 200,000 soil-cement tiles',
+                  'Thrust Network Analysis (Block 2009) becomes RhinoVAULT',
+                  'BRG free-form tile vault, ETH Zurich 2011, then the MADA vault 2013',
+                ],
+              },
+            },
+            {
               key: 'mada-ribbed-tile-vault',
               alt: 'The MADA ribbed tile vault in Melbourne beside the steps that take it from a TNA form diagram in plan to falsework, ribs and tile layers.',
               caseStudy: {
