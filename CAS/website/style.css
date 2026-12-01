@@ -309,6 +309,7 @@ a.apps-single-laptop:hover { transform: translateX(-50%) scale(1.008); }
 .workspace-laptop-link { width: min(96vw, calc((100svh - 148px) * 1.508), 1640px); min-width: min(96vw, 340px); display: flex; flex-direction: column; align-items: center; text-decoration: none; color: inherit; transition: transform .2s; }
 .workspace-laptop-link:hover { transform: scale(1.01); }
 .case-slide { flex: none; margin: auto; width: min(98vw, 1800px); padding: clamp(10px, 1.8vh, 24px) clamp(12px, 2vw, 32px); display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(360px, 1fr); align-items: center; gap: clamp(20px, 2.6vw, 48px); }
+.case-slide.with-code { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
 .case-figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .case-figure img { display: block; width: 100%; max-height: calc(100svh - 190px); object-fit: contain; }
 .case-figure figcaption { display: flex; flex-direction: column; gap: 2px; font-size: clamp(11.5px, 1.35vh, 13.5px); line-height: 1.35; color: var(--c); }
@@ -317,6 +318,10 @@ a.apps-single-laptop:hover { transform: translateX(-50%) scale(1.008); }
 .case-points ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: clamp(6px, 1.1vh, 12px); }
 .case-points li { position: relative; padding-left: 20px; font-size: clamp(14px, 1.9vh, 19px); line-height: 1.35; color: var(--ink); }
 .case-points li::before { content: ""; position: absolute; left: 0; top: .5em; width: 8px; height: 8px; background: var(--c); }
+.case-code { border: 2px solid var(--c); display: flex; flex-direction: column; min-width: 0; }
+.case-code-head { padding: 8px 14px; border-bottom: 1px solid var(--c); font-size: clamp(13px, 1.6vh, 16px); font-weight: 600; color: var(--c); text-decoration: none; }
+.case-code-head:hover { text-decoration: underline; text-underline-offset: 3px; }
+.case-code pre { margin: 0; padding: 10px 14px; max-height: calc(100svh - 300px); overflow: auto; font: 400 clamp(10px, 1.25vh, 13px)/1.45 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; color: var(--ink); }
 @media (max-width: 960px) {
   .case-slide { grid-template-columns: 1fr; }
   .apps-triangle-slide { position: static; width: 100%; height: auto; aspect-ratio: auto; container-type: normal; padding: 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 16px; }

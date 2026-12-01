@@ -213,16 +213,20 @@ const onKeydown = (event) => {
         </div>
 
         <!-- Case study: a built project with its credit, beside the points of the method it shows -->
-        <div v-else-if="slides[current].caseStudy" class="case-slide" :aria-label="slides[current].alt">
+        <div v-else-if="slides[current].caseStudy" class="case-slide" :class="{ 'with-code': slides[current].caseStudy.code }" :aria-label="slides[current].alt">
           <figure class="case-figure">
             <img :src="slides[current].caseStudy.image" :alt="slides[current].caseStudy.imageAlt">
             <figcaption>{{ slides[current].caseStudy.credit }}</figcaption>
           </figure>
           <div class="case-points">
             <h3>{{ slides[current].caseStudy.title }}</h3>
-            <ul>
+            <ul v-if="slides[current].caseStudy.points">
               <li v-for="point in slides[current].caseStudy.points" :key="point">{{ point }}</li>
             </ul>
+            <div v-if="slides[current].caseStudy.code" class="case-code">
+              <a class="case-code-head" :href="slides[current].caseStudy.codeUrl" target="_blank" rel="noopener">{{ slides[current].caseStudy.codeTitle }} ↗</a>
+              <pre>{{ slides[current].caseStudy.code }}</pre>
+            </div>
           </div>
         </div>
 
