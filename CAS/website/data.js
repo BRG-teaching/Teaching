@@ -508,6 +508,15 @@ slides:
               },
             },
             {
+              key: 'brick-laying-paper-diagrams',
+              alt: 'Geometric primitives from the brick-laying papers: 16-neighbor relative offset lattice (Rajabzadeh & Sassone Table 1), alphabetic pattern grammar with S gap slots and T/F masks (PoliBrick), bisect vs priority collision cutting modes, and tangent-plane parallel transport on a curved shell.',
+              step: {
+                title: 'Brick-laying paper primitives — 16-neighbor lattice, grammar, cutting modes & transport',
+                image: 'presentations/tna/catalan/13_paper_diagrams_brick_laying.jpg',
+                link: { label: '01_polibrick_and_brickpattern_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/stereotomy/01_polibrick_and_brickpattern_gallery.py' },
+              },
+            },
+            {
               key: 'tiling-geometric-edge-cases',
               alt: 'Four geometric edge cases in curved masonry tiling: positive vs negative Gaussian curvature convergence and divergence, groin seam gaps vs 45-degree mitre clipping, skewed edge slivers vs border-aligned starts, and inward intrados pinching vs outward extrados fan-out.',
               step: {
