@@ -231,6 +231,16 @@ const onKeydown = (event) => {
         </div>
 
         <!-- Step: one picture under a one-line title -->
+        <div v-else-if="slides[current].gallery" class="gallery-slide" :aria-label="slides[current].alt">
+          <h3>{{ slides[current].gallery.title }}</h3>
+          <div class="gallery-grid">
+            <figure v-for="item in slides[current].gallery.items" :key="item.image">
+              <img :src="item.image" :alt="item.caption">
+              <figcaption>{{ item.caption }}</figcaption>
+            </figure>
+          </div>
+          <p class="gallery-credit">{{ slides[current].gallery.credit }}</p>
+        </div>
         <figure v-else-if="slides[current].step" class="step-slide" :aria-label="slides[current].alt">
           <figcaption>
             {{ slides[current].step.title }}
