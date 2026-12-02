@@ -415,6 +415,72 @@ slides:
             { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg' } },
             { key: 'mada-step-tiles_all', alt: 'MADA vault: all tiles.', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg' } },
             {
+              key: 'mada-mesh-abc',
+              alt: 'MADA ribbed tile vault mesh workflow: (a) CGAL triangulated mesh, (b) Signed Heat scalar field from red foot borders with course stripes, (c) 3-layer collision-free masonry tiling.',
+              step: {
+                title: 'MADA vault (mesh workflow): triangulated mesh, Signed Heat field & controls, 3-layer tiling',
+                image: 'presentations/tna/catalan/04_mada_mesh_abc.jpg',
+                link: { label: '04_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/04_tiling.py' },
+              },
+            },
+            {
+              key: 'catalan-gallery-nurbs',
+              alt: 'Catalan and Guastavino masonry gallery (a): 17 rational and bicubic NURBS surfaces with (u, v) isocurves and trimmed outlines.',
+              step: {
+                title: 'Catalan & Guastavino gallery — (a) underlying NURBS surfaces',
+                image: 'presentations/tna/catalan/01_gallery_nurbs.jpg',
+                link: { label: '07_catalan_vault_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
+              },
+            },
+            {
+              key: 'catalan-gallery-fields',
+              alt: 'Catalan and Guastavino masonry gallery (b): course scalar fields, red user-controlled borders, ribs, mitres, oculus and step guides, and course stripes.',
+              step: {
+                title: 'Catalan & Guastavino gallery — (b) course fields, user controls & stripes',
+                image: 'presentations/tna/catalan/02_gallery_fields_controls.jpg',
+              },
+            },
+            {
+              key: 'catalan-gallery-tiling',
+              alt: 'Catalan and Guastavino masonry gallery (c): 16,295 collision-free masonry tiles across all 17 vaults and stairs.',
+              step: {
+                title: 'Catalan & Guastavino gallery — (c) 16,295 collision-free masonry tiles',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg',
+              },
+            },
+            {
+              key: 'catalan-groin-cloister-abc',
+              alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
+              step: {
+                title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
+                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg',
+              },
+            },
+            {
+              key: 'catalan-gothic-sail-abc',
+              alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
+              step: {
+                title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg',
+              },
+            },
+            {
+              key: 'catalan-stairs-abc',
+              alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
+              step: {
+                title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
+                image: 'presentations/tna/catalan/07_stairs_abc.jpg',
+              },
+            },
+            {
+              key: 'catalan-freeform-domes-abc',
+              alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) 2-layer tiling.',
+              step: {
+                title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
+                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg',
+              },
+            },
+            {
               key: 'tna-references',
               alt: 'References: books, papers and code on tile vaulting, Thrust Network Analysis and the MADA vault, each a link.',
               references: {
@@ -443,6 +509,7 @@ slides:
                   { title: 'Code', items: [
                     { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                     { title: 'MADA steps: TNA, formwork, ribs, tiling', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/mada_steps' },
+                    { title: 'Catalan & Guastavino vault & stair tiling gallery (17 topologies)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
                   ] },
                 ],
               },
