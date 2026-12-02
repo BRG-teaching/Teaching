@@ -397,39 +397,39 @@ slides:
               step: {
                 title: 'The MADA thrust network in compas_viewer',
                 image: 'presentations/tna/mada-tna-compas-viewer.png',
-                link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/mada_steps/01_tna_form_finding.py' },
+                link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/01_tna_form_finding.py' },
               },
             },
-            { key: 'mada-step-form_on_floor', alt: 'MADA vault: form diagram on the floor.', step: { title: 'Form diagram on the floor', image: 'presentations/tna/steps/02a_form_on_floor.jpg' } },
-            { key: 'mada-step-network_in_3d', alt: 'MADA vault: thrust network lifted from the plan.', step: { title: 'Thrust network lifted from the plan', image: 'presentations/tna/steps/02b_network_in_3d.jpg' } },
-            { key: 'mada-step-arches', alt: 'MADA vault: rib arches.', step: { title: 'Rib arches', image: 'presentations/tna/steps/02c_arches.jpg' } },
-            { key: 'mada-step-falsework', alt: 'MADA vault: falsework.', step: { title: 'Falsework', image: 'presentations/tna/steps/02d_falsework.jpg' } },
-            { key: 'mada-step-ribs', alt: 'MADA vault: ribs.', step: { title: 'Ribs', image: 'presentations/tna/steps/03_ribs.jpg' } },
-            { key: 'mada-step-surface_between', alt: 'MADA vault: surfaces between the ribs.', step: { title: 'Surfaces between the ribs', image: 'presentations/tna/steps/04_surface_between.jpg' } },
-            { key: 'mada-step-surface_on_top', alt: 'MADA vault: surface on top of the ribs.', step: { title: 'Surface on top of the ribs', image: 'presentations/tna/steps/05_surface_on_top.jpg' } },
-            { key: 'mada-step-field_between', alt: 'MADA vault: field between the ribs.', step: { title: 'Field between the ribs', image: 'presentations/tna/steps/06_field_between.jpg' } },
-            { key: 'mada-step-field_on_top', alt: 'MADA vault: field on top of the ribs.', step: { title: 'Field on top of the ribs', image: 'presentations/tna/steps/07_field_on_top.jpg' } },
-            { key: 'mada-step-stripes_between', alt: 'MADA vault: stripes between the ribs.', step: { title: 'Stripes between the ribs', image: 'presentations/tna/steps/08_stripes_between.jpg' } },
-            { key: 'mada-step-stripes_on_top', alt: 'MADA vault: stripes on top of the ribs.', step: { title: 'Stripes on top of the ribs', image: 'presentations/tna/steps/09_stripes_on_top.jpg' } },
-            { key: 'mada-step-tiles_layer_1', alt: 'MADA vault: tile layer 1.', step: { title: 'Tile layer 1', image: 'presentations/tna/steps/10_tiles_layer_1.jpg' } },
-            { key: 'mada-step-tiles_layer_2', alt: 'MADA vault: tile layer 2.', step: { title: 'Tile layer 2', image: 'presentations/tna/steps/11_tiles_layer_2.jpg' } },
-            { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg' } },
-            { key: 'mada-step-tiles_all', alt: 'MADA vault: all tiles.', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg' } },
+            { key: 'mada-step-form_on_floor', alt: 'MADA vault: form diagram on the floor.', step: { title: 'Form diagram on the floor', image: 'presentations/tna/steps/02a_form_on_floor.jpg?v=9' } },
+            { key: 'mada-step-network_in_3d', alt: 'MADA vault: thrust network lifted from the plan.', step: { title: 'Thrust network lifted from the plan', image: 'presentations/tna/steps/02b_network_in_3d.jpg?v=9' } },
+            { key: 'mada-step-arches', alt: 'MADA vault: rib arches.', step: { title: 'Rib arches', image: 'presentations/tna/steps/02c_arches.jpg?v=9' } },
+            { key: 'mada-step-falsework', alt: 'MADA vault: falsework.', step: { title: 'Falsework', image: 'presentations/tna/steps/02d_falsework.jpg?v=9' } },
+            { key: 'mada-step-ribs', alt: 'MADA vault: ribs.', step: { title: 'Ribs', image: 'presentations/tna/steps/03_ribs.jpg?v=9' } },
+            { key: 'mada-step-surface_between', alt: 'MADA vault: surfaces between the ribs.', step: { title: 'Surfaces between the ribs', image: 'presentations/tna/steps/04_surface_between.jpg?v=9' } },
+            { key: 'mada-step-surface_on_top', alt: 'MADA vault: surface on top of the ribs.', step: { title: 'Surface on top of the ribs', image: 'presentations/tna/steps/05_surface_on_top.jpg?v=9' } },
+            { key: 'mada-step-field_between', alt: 'MADA vault: field between the ribs.', step: { title: 'Field between the ribs', image: 'presentations/tna/steps/06_field_between.jpg?v=9' } },
+            { key: 'mada-step-field_on_top', alt: 'MADA vault: field on top of the ribs.', step: { title: 'Field on top of the ribs', image: 'presentations/tna/steps/07_field_on_top.jpg?v=9' } },
+            { key: 'mada-step-stripes_between', alt: 'MADA vault: stripes between the ribs.', step: { title: 'Stripes between the ribs', image: 'presentations/tna/steps/08_stripes_between.jpg?v=9' } },
+            { key: 'mada-step-stripes_on_top', alt: 'MADA vault: stripes on top of the ribs.', step: { title: 'Stripes on top of the ribs', image: 'presentations/tna/steps/09_stripes_on_top.jpg?v=9' } },
+            { key: 'mada-step-tiles_layer_1', alt: 'MADA vault: tile layer 1.', step: { title: 'Tile layer 1', image: 'presentations/tna/steps/10_tiles_layer_1.jpg?v=9' } },
+            { key: 'mada-step-tiles_layer_2', alt: 'MADA vault: tile layer 2.', step: { title: 'Tile layer 2', image: 'presentations/tna/steps/11_tiles_layer_2.jpg?v=9' } },
+            { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg?v=9' } },
+            { key: 'mada-step-tiles_all', alt: 'MADA vault: all tiles.', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg?v=9' } },
             {
               key: 'mada-mesh-abc',
-              alt: 'MADA ribbed tile vault mesh workflow: (a) welded CGAL triangulated mesh (3 loops, 0 open-edge slits), (b) Signed Heat scalar field from red foot borders with course stripes, (c) 3-layer collision-free masonry tiling.',
+              alt: 'MADA ribbed tile vault mesh workflow in orthographic view: (a) welded CGAL triangulated mesh, (b) arm-edge intrinsic-Delaunay geodesic course fields (TOP_GUIDES) with crown medial seams, (c) 3-layer collision-free masonry tiling.',
               step: {
-                title: 'MADA vault (mesh workflow): welded mesh, Signed Heat field & controls, 3-layer tiling',
-                image: 'presentations/tna/catalan/04_mada_mesh_abc.jpg',
+                title: 'MADA vault (mesh workflow): welded mesh, arm-edge course fields & 3-layer tiling',
+                image: 'presentations/tna/catalan/04_mada_mesh_abc.jpg?v=9',
                 link: { label: '04_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/04_tiling.py' },
               },
             },
             {
               key: 'mada-layers-angles',
-              alt: 'MADA ribbed tile vault brick layers inspected from four uncropped angles: 3/4 front perspective, underside soffit view showing ribs and crossing infills, exploded 3-layer stack, and high plan view showing both openings and all five flat floor feet.',
+              alt: 'MADA ribbed tile vault brick layers inspected from four orthographic views: 3/4 front orthographic, underside soffit view showing ribs and crossing infills, exploded 3-layer stack, and orthographic plan view showing both openings and all five flat floor feet.',
               step: {
-                title: 'MADA pavilion brick layers — multi-angle, soffit, exploded stack & high plan view',
-                image: 'presentations/tna/catalan/09_mada_layers_angles.jpg',
+                title: 'MADA pavilion brick layers — orthographic front, soffit, exploded stack & plan view',
+                image: 'presentations/tna/catalan/09_mada_layers_angles.jpg?v=9',
               },
             },
             {
@@ -437,7 +437,7 @@ slides:
               alt: 'Catalan and Guastavino masonry gallery (a): 17 rational and bicubic NURBS surfaces with (u, v) isocurves and trimmed outlines.',
               step: {
                 title: 'Catalan & Guastavino gallery — (a) underlying NURBS surfaces',
-                image: 'presentations/tna/catalan/01_gallery_nurbs.jpg',
+                image: 'presentations/tna/catalan/01_gallery_nurbs.jpg?v=9',
                 link: { label: '07_catalan_vault_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
               },
             },
@@ -446,15 +446,15 @@ slides:
               alt: 'Catalan and Guastavino masonry gallery (b): course scalar fields, red user-controlled borders, ribs, mitres, oculus and step guides, and course stripes.',
               step: {
                 title: 'Catalan & Guastavino gallery — (b) course fields, user controls & stripes',
-                image: 'presentations/tna/catalan/02_gallery_fields_controls.jpg',
+                image: 'presentations/tna/catalan/02_gallery_fields_controls.jpg?v=9',
               },
             },
             {
               key: 'catalan-gallery-tiling',
-              alt: 'Catalan and Guastavino masonry gallery (c): 16,295 collision-free masonry tiles across all 17 vaults and stairs.',
+              alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
               step: {
-                title: 'Catalan & Guastavino gallery — (c) 16,295 collision-free masonry tiles',
-                image: 'presentations/tna/catalan/03_gallery_tiling.jpg',
+                title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=9',
               },
             },
             {
@@ -462,7 +462,7 @@ slides:
               alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
               step: {
                 title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
-                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg',
+                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=9',
               },
             },
             {
@@ -470,7 +470,7 @@ slides:
               alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
               step: {
                 title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
-                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=9',
               },
             },
             {
@@ -478,7 +478,7 @@ slides:
               alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
               step: {
                 title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
-                image: 'presentations/tna/catalan/07_stairs_abc.jpg',
+                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=9',
               },
             },
             {
@@ -486,7 +486,7 @@ slides:
               alt: 'Complete 9-topology Guastavino and Catalan masonry staircase atlas: Patent 336,047 cellular ramp, St. Paul L-turn pendentive, Second Battery 3-flight spring-arch, Baker Hall racetrack balustrade, Batllo 360-degree square well, Union Club circular helicoid, St. John tight 540-degree spiral, Buffalo elliptical helicoid, and Bristol imperial bifurcated stair.',
               step: {
                 title: 'Guastavino & Catalan stair atlas — all 9 historical topologies (NURBS & 0-collision masonry)',
-                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg',
+                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=9',
                 link: { label: 'guastavino_stairs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/guastavino_stairs.py' },
               },
             },
@@ -495,15 +495,15 @@ slides:
               alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) 2-layer tiling.',
               step: {
                 title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
-                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg',
+                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=9',
               },
             },
             {
               key: 'tiling-algorithms-comparison',
-              alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Rajabzadeh & Sassone geodesic brick marching.',
+              alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Chebyshev geodesic brick marching.',
               step: {
                 title: 'Surface-tiling algorithms compared — BFF, Signed Heat, PoliBrick & Geodesic Marching',
-                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg',
+                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=9',
                 link: { label: '06_bff_comparison.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/06_bff_comparison.py' },
               },
             },
@@ -512,7 +512,7 @@ slides:
               alt: 'Step-by-step geometric process of laying a single brick on a curved surface: tangent frame alignment, yaw and tangent-plane parallel transport, arc-length stagger and radial layers, AABB and SAT collision check, bisecting cutting plane, and border clipping.',
               step: {
                 title: 'Single-brick laying geometry — 6 steps from tangent frame to border clipping',
-                image: 'presentations/tna/catalan/11_single_brick_laying_steps.jpg',
+                image: 'presentations/tna/catalan/11_single_brick_laying_steps.jpg?v=9',
                 link: { label: 'stereotomy/', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
               },
             },
@@ -521,16 +521,16 @@ slides:
               alt: 'Geometric primitives from the brick-laying papers: 16-neighbor relative offset lattice (Rajabzadeh & Sassone Table 1), alphabetic pattern grammar with S gap slots and T/F masks (PoliBrick), bisect vs priority collision cutting modes, and tangent-plane parallel transport on a curved shell.',
               step: {
                 title: 'Brick-laying paper primitives — 16-neighbor lattice, grammar, cutting modes & transport',
-                image: 'presentations/tna/catalan/13_paper_diagrams_brick_laying.jpg',
+                image: 'presentations/tna/catalan/13_paper_diagrams_brick_laying.jpg?v=9',
                 link: { label: '01_polibrick_and_brickpattern_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/stereotomy/01_polibrick_and_brickpattern_gallery.py' },
               },
             },
             {
               key: 'stereotomy-cpp-family',
-              alt: 'C++23 Laika stereotomy family and COMPAS API from simple bonds to multi-layer vaults: Flemish bond, RK2 geodesic stretcher with SpecialBricks cuts, hypar saddle herringbone, Novi Ligure 2-layer alphabetic grammar, 4-web cross groin bisect mitres, and closed-ring dome.',
+              alt: 'C++23 Laika stereotomy family and COMPAS API from simple bonds to multi-layer vaults: Flemish bond, running stretcher bond, hypar saddle herringbone, Novi Ligure 2-layer alphabetic grammar, 4-web cross groin bisect mitres, and closed-ring dome.',
               step: {
                 title: 'C++23 Laika stereotomy family & COMPAS API — simple bonds to multi-layer vaults',
-                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg',
+                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=9',
                 link: { label: 'compas_bridge.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/compas_bridge.py' },
               },
             },
@@ -539,7 +539,7 @@ slides:
               alt: 'State-of-the-art curved-surface stereotomy family in C++23 Laika and COMPAS: tapered cut-stone voussoirs on catenary sail vault, Abeille topological interlocking blocks, equal-edge-length Chebyshev net on freeform dome, Lloyd-relaxed hexagonal Voronoi masonry on mixed-curvature wave shell, asymptotic courses on hypar saddle, and principal-curvature courses.',
               step: {
                 title: 'State-of-the-art curved stereotomy — voussoirs, Abeille interlocking, Chebyshev, Voronoi & curvature nets',
-                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=9',
                 link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
               },
             },
@@ -548,7 +548,7 @@ slides:
               alt: 'Four geometric edge cases in curved masonry tiling: positive vs negative Gaussian curvature convergence and divergence, groin seam gaps vs 45-degree mitre clipping, skewed edge slivers vs border-aligned starts, and inward intrados pinching vs outward extrados fan-out.',
               step: {
                 title: 'Geometric edge cases — curvature, seam mitres, border alignment & thick-brick fan-out',
-                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg',
+                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=9',
               },
             },
             {
