@@ -1,5 +1,5 @@
 <script setup>
-import { nextTick, ref } from 'vue';
+import { nextTick, onBeforeUnmount, ref, watch } from 'vue';
 
 const props = defineProps({
   label: { type: String, default: 'Presentation' },
@@ -23,6 +23,42 @@ const jumpToGroup = (title) => {
   const idx = props.slides.findIndex((s) => s.applications?.groups?.some((g) => g.title === title && g.emphasis));
   if (idx >= 0) current.value = idx;
 };
+// gallery: justified rows, each picture whole at its own aspect ratio, the row split whose smallest picture is largest
+const galleryBox = ref(null);
+const galleryRows = ref([]);
+const GALLERY_GAP = 18;
+const layoutGallery = () => {
+  const gallery = props.slides[current.value]?.gallery;
+  const box = galleryBox.value;
+  if (!gallery || !box) return;
+  const width = box.clientWidth;
+  const height = box.clientHeight;
+  const GALLERY_CAPTION = width < 600 ? 50 : 44;
+  const items = gallery.items.map((item) => ({ ...item, ratio: item.width / item.height }));
+  let best = null;
+  for (let mask = 0; mask < 1 << (items.length - 1); mask++) {
+    const rows = [[items[0]]];
+    for (let i = 1; i < items.length; i++) {
+      if (mask & (1 << (i - 1))) rows.push([items[i]]);
+      else rows[rows.length - 1].push(items[i]);
+    }
+    const heights = rows.map((row) => (width - GALLERY_GAP * (row.length - 1)) / row.reduce((sum, item) => sum + item.ratio, 0));
+    const fixed = rows.length * GALLERY_CAPTION + GALLERY_GAP * (rows.length - 1);
+    const scale = Math.min(1, (height - fixed) / heights.reduce((sum, h) => sum + h, 0));
+    const area = Math.min(...rows.flatMap((row, r) => row.map((item) => (heights[r] * scale) ** 2 * item.ratio)));
+    if (!best || area > best.area) best = { area, rows: rows.map((row, r) => row.map((item) => ({ ...item, w: Math.floor(heights[r] * scale * item.ratio), h: Math.floor(heights[r] * scale) }))) };
+  }
+  galleryRows.value = best.rows;
+};
+const galleryObserver = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(layoutGallery) : null;
+watch(galleryBox, (box, old) => {
+  if (old) galleryObserver?.unobserve(old);
+  if (box) galleryObserver?.observe(box);
+  layoutGallery();
+});
+watch(current, () => nextTick(layoutGallery));
+onBeforeUnmount(() => galleryObserver?.disconnect());
+
 const onKeydown = (event) => {
   if (event.key === 'ArrowLeft') {
     event.preventDefault();
@@ -233,12 +269,15 @@ const onKeydown = (event) => {
         <!-- Step: one picture under a one-line title -->
         <div v-else-if="slides[current].gallery" class="gallery-slide" :aria-label="slides[current].alt">
           <h3>{{ slides[current].gallery.title }}</h3>
-          <div class="gallery-row" :style="{ '--ratio': slides[current].gallery.items.reduce((sum, item) => sum + item.ratio, 0) }">
-            <figure v-for="item in slides[current].gallery.items" :key="item.image" :style="{ flex: item.ratio + ' 1 0' }">
-              <img :src="item.image" :alt="item.caption" :style="{ aspectRatio: item.ratio }">
-              <figcaption>{{ item.caption }}<span>{{ item.credit }}</span></figcaption>
-            </figure>
+          <div ref="galleryBox" class="gallery-box">
+            <div v-for="(row, r) in galleryRows" :key="r" class="gallery-row">
+              <figure v-for="item in row" :key="item.image" :style="{ width: item.w + 'px' }">
+                <img :src="item.image" :alt="item.caption" :width="item.w" :height="item.h" :style="{ width: item.w + 'px', height: item.h + 'px' }">
+                <figcaption :style="{ height: (galleryBox && galleryBox.clientWidth < 600 ? 50 : 44) + 'px' }">{{ item.caption }}</figcaption>
+              </figure>
+            </div>
           </div>
+          <p class="gallery-credit">{{ slides[current].gallery.credit }}</p>
         </div>
         <figure v-else-if="slides[current].step" class="step-slide" :aria-label="slides[current].alt">
           <figcaption>
