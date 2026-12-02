@@ -491,14 +491,6 @@ slides:
               },
             },
             {
-              key: 'guastavino-stairs-soffits-detail',
-              alt: 'Worm-eye soffit and cutaway structural inspections of 6 canonical Guastavino stairs: Patent 336,047 cellular diaphragm ribs, St. Paul 45-degree herringbone soffit with longitudinal border, Baker Hall sinuous herringbone and soldier-tile parapet, Batllo square-well pendentive ribbon, St. John 540-degree tight open eye, and Bristol imperial sail-vaulted landing.',
-              step: {
-                title: 'Guastavino stair soffits & construction details — cellular ribs, herringbone borders & balustrades',
-                image: 'presentations/tna/catalan/15_guastavino_stairs_soffits_detail.jpg',
-              },
-            },
-            {
               key: 'catalan-freeform-domes-abc',
               alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) 2-layer tiling.',
               step: {
