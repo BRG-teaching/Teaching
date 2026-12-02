@@ -539,8 +539,26 @@ slides:
               alt: 'State-of-the-art curved-surface stereotomy family in C++23 Laika and COMPAS: tapered cut-stone voussoirs on catenary sail vault, Abeille topological interlocking blocks, equal-edge-length Chebyshev net on freeform dome, Lloyd-relaxed hexagonal Voronoi masonry on mixed-curvature wave shell, asymptotic courses on hypar saddle, and principal-curvature courses.',
               step: {
                 title: 'State-of-the-art curved stereotomy — voussoirs, Abeille interlocking, Chebyshev, Voronoi & curvature nets',
-                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=9',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=10',
                 link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
+              },
+            },
+            {
+              key: 'chayou-tiling-pattern',
+              alt: 'Chaoyu Du (IASS 2023) MILP optimal brick-pairing and template-tiling on freeform QuadriFlow shell: recovered 411-quad shell, MILP max-coverage (205 bricks + 1 half-brick), MILP running bond on DR shell (0 interior cuts), MILP herringbone on DR shell (0 interior cuts), geodesic stretcher courses, and C++23 Chebyshev stereotomy.',
+              step: {
+                title: 'MILP optimal brick-pairing (Du, Van Mele & Block, 2023) — QuadriFlow shell, running bond & herringbone',
+                image: 'presentations/tna/catalan/18_chayou_tiling_pattern.jpg?v=10',
+                link: { label: '01_chayou_tiling_pattern_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/chayou_pattern/01_chayou_tiling_pattern_gallery.py' },
+              },
+            },
+            {
+              key: 'materialisation-chayou-mesh',
+              alt: 'Rhino/Grasshopper funnel-vault materialisation study: 551-vertex triangulated funnel shell, 287 custom CGAL-dual voussoirs from materialisation.gh, standardized 2:1 Chaoyu MILP running bond and herringbone with smooth-surface tapered extrusion, Signed-Heat geodesic courses, and 3DM hypar saddle MILP herringbone.',
+              step: {
+                title: 'Funnel-vault materialisation — custom CGAL-dual voussoirs vs. standardized 2:1 MILP & Signed-Heat masonry',
+                image: 'presentations/tna/catalan/19_materialisation_chayou_mesh.jpg?v=10',
+                link: { label: '02_materialisation_3dm_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/chayou_pattern/02_materialisation_3dm_tiling.py' },
               },
             },
             {
@@ -598,6 +616,7 @@ slides:
                     { title: 'MADA steps: TNA, formwork, ribs, tiling', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/mada_steps' },
                     { title: 'Catalan & Guastavino vault & stair tiling gallery (17 topologies)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
                     { title: 'Parametric stereotomy: PoliBrick, Brick Pattern & 9 Guastavino stairs', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
+                    { title: 'MILP optimal brick-pairing & Rhino/GH materialisation (Du, Van Mele & Block, 2023)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/chayou_pattern' },
                   ] },
                 ],
               },
