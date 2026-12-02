@@ -369,7 +369,7 @@ slides:
                   { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
                 ],
                 rows: [3, 2],
-                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
+                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta 2019, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
               },
             },
             {
@@ -547,18 +547,27 @@ slides:
               references: {
                 title: 'References',
                 groups: [
-                  { title: 'Books', items: [
+                  { title: 'Books & Treatises', items: [
                     { title: 'Guastavino Vaulting: The Art of Structural Tile', source: 'Ochsendorf, 2010', url: 'library.html#/b/guastavino-vaulting-ochsendorf' },
                     { title: 'The Old World Builds the New: The Guastavino Company', source: 'Parks and Neumann, 1996', url: 'library.html#/b/guastavino-catalan-vault-parks-neumann' },
                     { title: 'Guastavino Co. (1885–1962): Catalogue of Works', source: 'Tarragó (ed.), 2002', url: 'library.html#/b/guastavino-catalogue-tarrago' },
+                    { title: 'Las bóvedas de Guastavino en América', source: 'Huerta (ed.), Instituto Juan de Herrera, 2001', url: 'https://isbnsearch.org/isbn/9788497280075' },
+                    { title: 'Construcción de bóvedas tabicadas', source: 'Truñó; ed. Huerta, González & Redondo, 2004', url: 'https://isbnsearch.org/isbn/9788497281300' },
+                    { title: 'Arcos, bóvedas y cúpulas: geometría y equilibrio', source: 'Huerta, Instituto Juan de Herrera, 2004', url: 'https://isbnsearch.org/isbn/9788497281294' },
                     { title: 'Shell Structures for Architecture, ch. 6–7: Force density, TNA', source: 'Linkwitz, Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz' },
                   ] },
-                  { title: 'Thrust Network Analysis', items: [
+                  { title: 'Thrust Network Analysis & Tiling Algorithms', items: [
                     { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
                     { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
                     { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
+                    { title: 'A Heat Method for Generalized Signed Distance', source: 'Feng and Crane, ACM Trans. Graph. (SIGGRAPH), 2024', url: 'https://doi.org/10.1145/3658220' },
+                    { title: 'Boundary First Flattening (BFF)', source: 'Sawhney and Crane, ACM Trans. Graph., 2017', url: 'https://doi.org/10.1145/3132705' },
+                    { title: 'PoliBrick plugin as a parametric tool for digital stereotomy modelling', source: 'Pourfouladi, Pingaro and Valente, Computers & Structures, 2025', url: 'https://doi.org/10.1016/j.compstruc.2025.107722' },
+                    { title: 'Brick Patterning on Free-Form Surfaces', source: 'Rajabzadeh and Sassone, Nexus Network Journal, 2017', url: 'https://doi.org/10.1007/s00004-016-0305-9' },
                   ] },
-                  { title: 'Tile vaulting and the MADA vault', items: [
+                  { title: 'Tile vaulting, Huerta & the MADA vault', items: [
+                    { title: 'Guastavino Tile Vaults: The Long Migration of a Building Technique', source: 'Huerta, in Migration und Baukultur, Birkhäuser, 2019', url: 'https://doi.org/10.1515/9783035618419-013' },
+                    { title: 'The Mechanics of Timbrel Vaults: A Historical Outline', source: 'Huerta, in Essays on the History of Mechanics, Birkhäuser, 2003', url: 'https://doi.org/10.1007/978-3-0348-8091-6_5' },
                     { title: 'Ribbed tile vaulting: innovation through two design-build workshops', source: 'Block et al., FABRICATE 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-ribbed-tile-vaulting-innovation-through-two-design-build-wor/paper.md' },
                     { title: 'Pass me the mixing bucket: the Ribbed Catalan studio', source: 'Bayl-Smith et al., 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-bayl-smith-pass-me-the-mixing-bucket-the-ribbed-catalan-studio-as-a-des/paper.md' },
                     { title: 'Tile vaulted systems for low-cost construction in Africa', source: 'Block et al., 2010', url: 'library.html#/b/brg-publications/papers/paper-2010-block-tile-vaulted-systems-for-low-cost-construction-in-africa/paper.md' },
@@ -571,6 +580,7 @@ slides:
                     { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                     { title: 'MADA steps: TNA, formwork, ribs, tiling', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/mada_steps' },
                     { title: 'Catalan & Guastavino vault & stair tiling gallery (17 topologies)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
+                    { title: 'Parametric stereotomy: PoliBrick, Brick Pattern & 9 Guastavino stairs', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
                   ] },
                 ],
               },
