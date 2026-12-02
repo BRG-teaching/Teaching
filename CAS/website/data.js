@@ -363,7 +363,7 @@ slides:
                 title: 'Tile vaulting: historical references',
                 items: [
                   { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason, tile stair, ca. 1951' },
-                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 378, caption: 'Guastavino apartments, New York, 1883' },
+                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 368, caption: 'Guastavino apartments, New York, 1883' },
                   { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on an arch, Boston, 1889' },
                   { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
                 ],
