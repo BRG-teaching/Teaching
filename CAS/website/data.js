@@ -426,9 +426,9 @@ slides:
             },
             {
               key: 'mada-layers-angles',
-              alt: 'MADA ribbed tile vault brick layers inspected from four angles: 3/4 front perspective, underside soffit view showing ribs and crossing infills, exploded 3-layer stack, and macro close-up of the opening and flat floor foot.',
+              alt: 'MADA ribbed tile vault brick layers inspected from four uncropped angles: 3/4 front perspective, underside soffit view showing ribs and crossing infills, exploded 3-layer stack, and high plan view showing both openings and all five flat floor feet.',
               step: {
-                title: 'MADA pavilion brick layers — multi-angle, soffit, exploded stack & close-up',
+                title: 'MADA pavilion brick layers — multi-angle, soffit, exploded stack & high plan view',
                 image: 'presentations/tna/catalan/09_mada_layers_angles.jpg',
               },
             },
