@@ -416,11 +416,19 @@ slides:
             { key: 'mada-step-tiles_all', alt: 'MADA vault: all tiles.', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg' } },
             {
               key: 'mada-mesh-abc',
-              alt: 'MADA ribbed tile vault mesh workflow: (a) CGAL triangulated mesh, (b) Signed Heat scalar field from red foot borders with course stripes, (c) 3-layer collision-free masonry tiling.',
+              alt: 'MADA ribbed tile vault mesh workflow: (a) welded CGAL triangulated mesh (3 loops, 0 open-edge slits), (b) Signed Heat scalar field from red foot borders with course stripes, (c) 3-layer collision-free masonry tiling.',
               step: {
-                title: 'MADA vault (mesh workflow): triangulated mesh, Signed Heat field & controls, 3-layer tiling',
+                title: 'MADA vault (mesh workflow): welded mesh, Signed Heat field & controls, 3-layer tiling',
                 image: 'presentations/tna/catalan/04_mada_mesh_abc.jpg',
                 link: { label: '04_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/04_tiling.py' },
+              },
+            },
+            {
+              key: 'mada-layers-angles',
+              alt: 'MADA ribbed tile vault brick layers inspected from four angles: 3/4 front perspective, underside soffit view showing ribs and crossing infills, exploded 3-layer stack, and macro close-up of the opening and flat floor foot.',
+              step: {
+                title: 'MADA pavilion brick layers — multi-angle, soffit, exploded stack & close-up',
+                image: 'presentations/tna/catalan/09_mada_layers_angles.jpg',
               },
             },
             {
@@ -478,6 +486,32 @@ slides:
               step: {
                 title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
                 image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg',
+              },
+            },
+            {
+              key: 'tiling-algorithms-comparison',
+              alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Rajabzadeh & Sassone geodesic brick marching.',
+              step: {
+                title: 'Surface-tiling algorithms compared — BFF, Signed Heat, PoliBrick & Geodesic Marching',
+                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg',
+                link: { label: '06_bff_comparison.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/06_bff_comparison.py' },
+              },
+            },
+            {
+              key: 'single-brick-laying-steps',
+              alt: 'Step-by-step geometric process of laying a single brick on a curved surface: tangent frame alignment, yaw and tangent-plane parallel transport, arc-length stagger and radial layers, AABB and SAT collision check, bisecting cutting plane, and border clipping.',
+              step: {
+                title: 'Single-brick laying geometry — 6 steps from tangent frame to border clipping',
+                image: 'presentations/tna/catalan/11_single_brick_laying_steps.jpg',
+                link: { label: 'stereotomy/', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
+              },
+            },
+            {
+              key: 'tiling-geometric-edge-cases',
+              alt: 'Four geometric edge cases in curved masonry tiling: positive vs negative Gaussian curvature convergence and divergence, groin seam gaps vs 45-degree mitre clipping, skewed edge slivers vs border-aligned starts, and inward intrados pinching vs outward extrados fan-out.',
+              step: {
+                title: 'Geometric edge cases — curvature, seam mitres, border alignment & thick-brick fan-out',
+                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg',
               },
             },
             {
