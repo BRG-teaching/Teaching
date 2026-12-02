@@ -32,7 +32,9 @@ window.CAS_LIBRARY = {
     'graphic-statics-foeppl': 'gs',
     'graphic-statics-pirard': 'gs',
     'space-trusses-foeppl': 'gs',
+    'geometry-of-equilibrium-baker-mcrobie': 'gs',
     'force-density-linkwitz': 'ff',
+    'beyond-bending-block': 'tna',
     'stability-of-revetments-poncelet': 'tna',
     'stability-of-vaults-poncelet': 'tna',
     'joinery-compendium-bauer-pauli': 'mat',
@@ -43,6 +45,7 @@ window.CAS_LIBRARY = {
     'framed-structures-bow': 'sd',
     'graphic-statics-student-course': 'sd',
     'statics-zillich-stiegler-part-3': 'sd',
+    'theory-of-elasticity-timoshenko-goodier': 'sd',
   },
 
   // Reviewed computational methods; all other books keep their bibliographic covers.
