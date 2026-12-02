@@ -414,6 +414,39 @@ slides:
             { key: 'mada-step-tiles_layer_2', alt: 'MADA vault: tile layer 2.', step: { title: 'Tile layer 2', image: 'presentations/tna/steps/11_tiles_layer_2.jpg' } },
             { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg' } },
             { key: 'mada-step-tiles_all', alt: 'MADA vault: all tiles.', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg' } },
+            {
+              key: 'tna-references',
+              alt: 'References: books, papers and code on tile vaulting, Thrust Network Analysis and the MADA vault, each a link.',
+              references: {
+                title: 'References',
+                groups: [
+                  { title: 'Books', items: [
+                    { title: 'Guastavino Vaulting: The Art of Structural Tile', source: 'Ochsendorf, 2010', url: 'library.html#/b/guastavino-vaulting-ochsendorf' },
+                    { title: 'The Old World Builds the New: The Guastavino Company', source: 'Parks and Neumann, 1996', url: 'library.html#/b/guastavino-catalan-vault-parks-neumann' },
+                    { title: 'Guastavino Co. (1885–1962): Catalogue of Works', source: 'Tarragó (ed.), 2002', url: 'library.html#/b/guastavino-catalogue-tarrago' },
+                    { title: 'Shell Structures for Architecture, ch. 6–7: Force density, TNA', source: 'Linkwitz, Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz' },
+                  ] },
+                  { title: 'Thrust Network Analysis', items: [
+                    { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
+                    { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
+                    { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
+                  ] },
+                  { title: 'Tile vaulting and the MADA vault', items: [
+                    { title: 'Ribbed tile vaulting: innovation through two design-build workshops', source: 'Block et al., FABRICATE 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-ribbed-tile-vaulting-innovation-through-two-design-build-wor/paper.md' },
+                    { title: 'Pass me the mixing bucket: the Ribbed Catalan studio', source: 'Bayl-Smith et al., 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-bayl-smith-pass-me-the-mixing-bucket-the-ribbed-catalan-studio-as-a-des/paper.md' },
+                    { title: 'Tile vaulted systems for low-cost construction in Africa', source: 'Block et al., 2010', url: 'library.html#/b/brg-publications/papers/paper-2010-block-tile-vaulted-systems-for-low-cost-construction-in-africa/paper.md' },
+                    { title: 'The Catalan vault: a historical structural principle with a bright future', source: 'Block and Rippmann, 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-block-the-catalan-vault-a-historical-structural-principle-with-a-b/paper.md' },
+                    { title: 'Innovative funicular tile vaulting: a prototype in Switzerland', source: 'Davis et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-davis-innovative-funicular-tile-vaulting-a-prototype-in-switzerlan/paper.md' },
+                    { title: 'Tile vaulting in the 21st century', source: 'López López et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-lopez-lopez-d-tile-vaulting-in-the-21st-century/paper.md' },
+                    { title: 'The combination of tile vaults with reinforcement and concrete', source: 'López López et al., 2019', url: 'library.html#/b/brg-publications/papers/paper-2019-lopez-lopez-the-combination-of-tile-vaults-with-reinforcement-and-concre/paper.md' },
+                  ] },
+                  { title: 'Code', items: [
+                    { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                    { title: 'MADA steps: TNA, formwork, ribs, tiling', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/mada_steps' },
+                  ] },
+                ],
+              },
+            },
           ],
         },
         items: [

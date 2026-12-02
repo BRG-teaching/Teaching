@@ -290,6 +290,20 @@ const onKeydown = (event) => {
           </div>
           <p class="gallery-credit">{{ slides[current].gallery.credit }}</p>
         </div>
+        <div v-else-if="slides[current].references" class="references-slide" :aria-label="slides[current].alt">
+          <h3>{{ slides[current].references.title }}</h3>
+          <div class="references-columns">
+            <section v-for="group in slides[current].references.groups" :key="group.title">
+              <h4>{{ group.title }}</h4>
+              <ul>
+                <li v-for="item in group.items" :key="item.url">
+                  <a :href="item.url" target="_blank" rel="noopener">{{ item.title }}</a>
+                  <span>{{ item.source }}</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
         <figure v-else-if="slides[current].step" class="step-slide" :aria-label="slides[current].alt">
           <figcaption>
             {{ slides[current].step.title }}
