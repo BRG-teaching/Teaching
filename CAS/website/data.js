@@ -543,6 +543,15 @@ slides:
               },
             },
             {
+              key: 'sota-curved-tiling',
+              alt: 'State-of-the-art curved-surface stereotomy family in C++23 Laika and COMPAS: tapered cut-stone voussoirs on catenary sail vault, Abeille topological interlocking blocks, equal-edge-length Chebyshev net on freeform dome, Lloyd-relaxed hexagonal Voronoi masonry on mixed-curvature wave shell, asymptotic courses on hypar saddle, and principal-curvature courses.',
+              step: {
+                title: 'State-of-the-art curved stereotomy — voussoirs, Abeille interlocking, Chebyshev, Voronoi & curvature nets',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg',
+                link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
+              },
+            },
+            {
               key: 'tiling-geometric-edge-cases',
               alt: 'Four geometric edge cases in curved masonry tiling: positive vs negative Gaussian curvature convergence and divergence, groin seam gaps vs 45-degree mitre clipping, skewed edge slivers vs border-aligned starts, and inward intrados pinching vs outward extrados fan-out.',
               step: {
@@ -573,6 +582,13 @@ slides:
                     { title: 'Boundary First Flattening (BFF)', source: 'Sawhney and Crane, ACM Trans. Graph., 2017', url: 'https://doi.org/10.1145/3132705' },
                     { title: 'PoliBrick plugin as a parametric tool for digital stereotomy modelling', source: 'Pourfouladi, Pingaro and Valente, Computers & Structures, 2025', url: 'https://doi.org/10.1016/j.compstruc.2025.107722' },
                     { title: 'Brick Patterning on Free-Form Surfaces', source: 'Rajabzadeh and Sassone, Nexus Network Journal, 2017', url: 'https://doi.org/10.1007/s00004-016-0305-9' },
+                    { title: 'Computational Tessellation of Freeform, Cut-Stone Vaults', source: 'Rippmann and Block, Nexus Network Journal, 2018', url: 'https://doi.org/10.1007/s00004-018-0383-y' },
+                    { title: 'Designing Unreinforced Masonry Models', source: 'Panozzo, Block and Sorkine-Hornung, ACM Trans. Graph. (SIGGRAPH), 2013', url: 'https://doi.org/10.1145/2461912.2461958' },
+                    { title: 'Design and Structural Optimization of Topological Interlocking Assemblies', source: 'Wang, Song, Isvoranu and Pauly, ACM Trans. Graph. (SIGGRAPH Asia), 2019', url: 'https://doi.org/10.1145/3355089.3356489' },
+                    { title: 'Stripe Patterns on Surfaces', source: 'Knöppel, Crane, Pinkall and Schröder, ACM Trans. Graph. (SIGGRAPH), 2015', url: 'https://doi.org/10.1145/2767000' },
+                    { title: 'Wire Mesh Design (Chebyshev Nets)', source: 'Garg et al., ACM Trans. Graph. (SIGGRAPH), 2014', url: 'https://doi.org/10.1145/2601097.2601106' },
+                    { title: 'Tile patterning on free-form surfaces that reduces tile cutting', source: 'Du, Van Mele and Block, IASS, 2023', url: 'https://www.researchgate.net/publication/372692059' },
+                    { title: 'Similarity-driven topology finding of surface patterns for structural design', source: 'Oval, Mesnil, Van Mele, Baverel and Block, Computer-Aided Design, 2024', url: 'https://doi.org/10.1016/j.cad.2024.103711' },
                   ] },
                   { title: 'Tile vaulting, Huerta & the MADA vault', items: [
                     { title: 'Guastavino Tile Vaults: The Long Migration of a Building Technique', source: 'Huerta, in Migration und Baukultur, Birkhäuser, 2019', url: 'https://doi.org/10.1515/9783035618419-013' },
