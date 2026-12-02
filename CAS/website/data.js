@@ -534,6 +534,15 @@ slides:
               },
             },
             {
+              key: 'stereotomy-cpp-family',
+              alt: 'C++23 Laika stereotomy family and COMPAS API from simple bonds to multi-layer vaults: Flemish bond, RK2 geodesic stretcher with SpecialBricks cuts, hypar saddle herringbone, Novi Ligure 2-layer alphabetic grammar, 4-web cross groin bisect mitres, and closed-ring dome.',
+              step: {
+                title: 'C++23 Laika stereotomy family & COMPAS API — simple bonds to multi-layer vaults',
+                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg',
+                link: { label: 'compas_bridge.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/compas_bridge.py' },
+              },
+            },
+            {
               key: 'tiling-geometric-edge-cases',
               alt: 'Four geometric edge cases in curved masonry tiling: positive vs negative Gaussian curvature convergence and divergence, groin seam gaps vs 45-degree mitre clipping, skewed edge slivers vs border-aligned starts, and inward intrados pinching vs outward extrados fan-out.',
               step: {
