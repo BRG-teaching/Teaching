@@ -378,6 +378,48 @@ a.apps-single-laptop:hover { transform: translateX(-50%) scale(1.008); }
 .presentation-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .presentation-dots button { width: 12px; height: 12px; padding: 0; border: 2px solid var(--c); border-radius: 50%; background: var(--paper); cursor: pointer; }
 .presentation-dots button.active { background: var(--c); }
+/* Enforce pure black text across all presentation slides (white only on solid emphasis fills). */
+.presentation-dialog,
+.presentation-dialog .presentation-header > span,
+.presentation-dialog .presentation-close,
+.presentation-dialog .presentation-controls > button,
+.presentation-dialog .step-slide figcaption,
+.presentation-dialog .step-slide figcaption a,
+.presentation-dialog .gallery-slide h3,
+.presentation-dialog .gallery-row figcaption,
+.presentation-dialog .gallery-credit,
+.presentation-dialog .references-slide h3,
+.presentation-dialog .references-columns h4,
+.presentation-dialog .references-columns a,
+.presentation-dialog .references-columns span,
+.presentation-dialog .case-points h3,
+.presentation-dialog .case-points li,
+.presentation-dialog .case-figure figcaption,
+.presentation-dialog .case-code-head,
+.presentation-dialog .case-code pre,
+.presentation-dialog .apps-node strong,
+.presentation-dialog .apps-demo-label,
+.presentation-dialog .idraw-item,
+.presentation-dialog .idraw-item-num,
+.presentation-dialog .idraw-item-ext,
+.presentation-dialog .idraw-yaml-head strong,
+.presentation-dialog .idraw-yaml-code,
+.presentation-dialog .idraw-click-hint,
+.presentation-dialog .books-lead,
+.presentation-dialog .books-ellipsis,
+.presentation-dialog .books-card strong,
+.presentation-dialog .books-card span,
+.presentation-dialog .books-pipe-box strong,
+.presentation-dialog .books-pipe-step span,
+.presentation-dialog .papers-pill strong,
+.presentation-dialog .papers-pill span { color: #000; opacity: 1; }
+.presentation-dialog .apps-node.emphasis strong,
+.presentation-dialog .books-pipe-box.emphasis strong,
+.presentation-dialog .papers-pill.emphasis strong,
+.presentation-dialog .papers-pill.emphasis span,
+.presentation-dialog .idraw-list-head,
+.presentation-dialog .idraw-list-head strong,
+.presentation-dialog .idraw-list-head span { color: #fff; }
 @media (max-width: 520px) {
   .presentation-controls > button span { display: none; }
   .presentation-dots { gap: 6px; }
