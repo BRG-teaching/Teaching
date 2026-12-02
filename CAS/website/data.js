@@ -358,18 +358,14 @@ slides:
           slides: [
             {
               key: 'history-references',
-              alt: 'Historical references of tile vaulting: vault types, the Batlló mill, a Guastavino apartment building section, the Boston Public Library, the Aymerich factory and Luis Moya in Madrid.',
+              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, and Guastavino on a new arch at the Boston Public Library.',
               gallery: {
                 title: 'Tile vaulting: historical references',
                 items: [
-                  { image: 'presentations/tna/history/three-vault-types.jpg', caption: 'On centering, pitched brick, tile vault without centering' },
-                  { image: 'presentations/tna/history/batllo-mill.jpg', caption: 'Batlló mill, Barcelona, 1868, Guastavino: five tile-vaulted floors' },
-                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', caption: 'Apartments, New York, 1883, Guastavino: tile floors cellar to roof' },
-                  { image: 'presentations/tna/history/boston-public-library.jpg', caption: 'Guastavino on a fresh arch, Boston Public Library, 1889' },
-                  { image: 'presentations/tna/history/aymerich-factory.jpg', caption: 'Aymerich, Amat i Jover factory, Terrassa, 1908, Muncunill' },
-                  { image: 'presentations/tna/history/moya-san-agustin.jpg', caption: 'San Agustín, Madrid, 1947, Luis Moya: tile-vaulted structure' },
+                  { image: 'presentations/tna/history/catalan-stair.jpg', ratio: 0.69, caption: 'Catalan mason building a tile stair, ca. 1951', credit: 'Truñó, in López López et al. 2019' },
+                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', ratio: 1.33, caption: 'New York apartments, 1883: tile floors from cellar to roof', credit: 'Guastavino, Brickbuilder 1901, in Tarragó 2002' },
+                  { image: 'presentations/tna/history/boston-public-library.jpg', ratio: 1.22, caption: 'Guastavino on a new arch, Boston Public Library, 1889', credit: 'Ochsendorf, Guastavino Vaulting 2010, Fig. 2.9' },
                 ],
-                credit: 'Ochsendorf, Guastavino Vaulting, 2010, Figs. 1.3, 2.9, 7.32, 7.34. Tarragó (ed.), Guastavino Co., 2002, Figs. 25A, 26 (Brickbuilder 1901).',
               },
             },
             {
