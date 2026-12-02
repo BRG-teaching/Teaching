@@ -36,17 +36,28 @@ const layoutGallery = () => {
   const GALLERY_CAPTION = width < 600 ? 50 : 44;
   const items = gallery.items.map((item) => ({ ...item, ratio: item.width / item.height }));
   let best = null;
+  const fixedMask = gallery.rows ? gallery.rows.slice(0, -1).reduce((acc, n) => ({ at: acc.at + n, mask: acc.mask | (1 << (acc.at + n - 1)) }), { at: 0, mask: 0 }).mask : null;
   for (let mask = 0; mask < 1 << (items.length - 1); mask++) {
+    if (fixedMask !== null && mask !== fixedMask) continue;
     const rows = [[items[0]]];
     for (let i = 1; i < items.length; i++) {
       if (mask & (1 << (i - 1))) rows.push([items[i]]);
       else rows[rows.length - 1].push(items[i]);
     }
-    const heights = rows.map((row) => (width - GALLERY_GAP * (row.length - 1)) / row.reduce((sum, item) => sum + item.ratio, 0));
-    const fixed = rows.length * GALLERY_CAPTION + GALLERY_GAP * (rows.length - 1);
-    const scale = Math.min(1, (height - fixed) / heights.reduce((sum, h) => sum + h, 0));
-    const area = Math.min(...rows.flatMap((row, r) => row.map((item) => (heights[r] * scale) ** 2 * item.ratio)));
-    if (!best || area > best.area) best = { area, rows: rows.map((row, r) => row.map((item) => ({ ...item, w: Math.floor(heights[r] * scale * item.ratio), h: Math.floor(heights[r] * scale) }))) };
+    // rows of one common height, a row that would get wider than the slide stays at the slide width
+    const maxHeights = rows.map((row) => (width - GALLERY_GAP * (row.length - 1)) / row.reduce((sum, item) => sum + item.ratio, 0));
+    const available = height - rows.length * GALLERY_CAPTION - GALLERY_GAP * (rows.length - 1);
+    const rowHeights = (target) => maxHeights.map((maxHeight) => Math.min(maxHeight, target));
+    let low = 0;
+    let high = height;
+    for (let step = 0; step < 40; step++) {
+      const mid = (low + high) / 2;
+      if (rowHeights(mid).reduce((sum, h) => sum + h, 0) <= available) low = mid;
+      else high = mid;
+    }
+    const heights = rowHeights(low);
+    const area = Math.min(...rows.flatMap((row, r) => row.map((item) => heights[r] ** 2 * item.ratio)));
+    if (!best || area > best.area) best = { area, rows: rows.map((row, r) => row.map((item) => ({ ...item, w: Math.floor(heights[r] * item.ratio), h: Math.floor(heights[r]) }))) };
   }
   galleryRows.value = best.rows;
 };

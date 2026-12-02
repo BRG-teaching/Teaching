@@ -358,16 +358,17 @@ slides:
           slides: [
             {
               key: 'history-references',
-              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, and the tile vaults of the Aymerich factory in Terrassa.',
+              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, and the Guastavino Rib and Dome System cross section of 1902.',
               gallery: {
                 title: 'Tile vaulting: historical references',
                 items: [
-                  { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason building a tile stair, ca. 1951' },
-                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 372, caption: 'New York apartments, 1883, Guastavino: tile floors cellar to roof' },
-                  { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on a new arch, Boston Public Library, 1889' },
-                  { image: 'presentations/tna/history/aymerich-factory.jpg', width: 920, height: 673, caption: 'Aymerich, Amat i Jover factory, Terrassa, 1908' },
+                  { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason, tile stair, ca. 1951' },
+                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 378, caption: 'Guastavino apartments, New York, 1883' },
+                  { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on an arch, Boston, 1889' },
+                  { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
                 ],
-                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Figs. 2.9 and 7.32.',
+                rows: [3, 1],
+                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010.',
               },
             },
             {
