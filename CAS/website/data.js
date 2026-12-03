@@ -705,7 +705,7 @@ slides:
               alt: 'Animated sweep of the course source on the two-lobed MADA shell: west wall, one foot, both south feet, all five feet, the skylight rims, one fan per foot, and four arm edges sharp and smoothed. Flat 140 x 65 x 20 mm tiles follow the courses, laid past the outline and cut at it and at the floor.',
               step: {
                 title: 'Animated sweep — where the courses start, flat tiles cut at the outline and the floor',
-                image: 'presentations/tna/catalan/21_gif_sdf_sources_sweep.gif?v=20',
+                image: 'presentations/tna/catalan/21_gif_sdf_sources_sweep.gif?v=21',
                 link: { label: 'generate_parameter_gifs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/generate_parameter_gifs.py' },
               },
             },
@@ -714,7 +714,7 @@ slides:
               alt: 'Animated sweep of Boundary First Flattening on a sail vault: free and straightened boundary, tile grid at 0, 22.5 and 45 degrees. The flattened patch runs past the outline; flat 140 x 65 x 20 mm tiles are laid on it, mapped back and cut at the outline. The grid pitch keeps every joint at least 6 mm, so joints open to about 29 mm where the map compresses.',
               step: {
                 title: 'Animated sweep — flatten, tile, map back: flat tiles cut at the outline',
-                image: 'presentations/tna/catalan/22_gif_bff_flattening_params.gif?v=20',
+                image: 'presentations/tna/catalan/22_gif_bff_flattening_params.gif?v=21',
                 link: { label: 'bff.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/bff.py' },
               },
             },
