@@ -334,6 +334,25 @@ slides:
               },
             },
             {
+              key: 'fd-formfinder-gitbook',
+              alt: 'The COMPAS FormFinder manual on GitBook, shown on a clickable laptop, with direct links to its theory, tutorial and examples pages.',
+              interactiveDrawing: {
+                methodTitle: 'COMPAS FormFinder GitBook',
+                methodSub: 'manual',
+                presentations: [
+                  { title: 'Force density method: theory', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/theoretical-background/force-densities-method' },
+                  { title: 'Tutorial', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/introduction/tutorial', active: true },
+                  { title: 'Examples: tensile, prestressed', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/examples-basic/tensile-form-active/mechanically-prestressed' },
+                  { title: 'Examples: compressive', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/examples-basic/compressive-form-active' },
+                  { title: 'Advanced: curve and line constraints', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/examples-advanced/curve-constraints-geometry-generation' },
+                ],
+                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                gif: 'presentations/fd/fofin/formfinder-screen.jpg',
+                url: 'https://blockresearchgroup.gitbook.io/compas-fofin',
+                hint: 'blockresearchgroup.gitbook.io/compas-fofin ↗',
+              },
+            },
+            {
               key: 'fd-topologies',
               alt: 'Topologies form found with force densities in COMPAS FormFinder: a hypar, a conical net, a wave, hanging catenary cables, a corrugated catenary arch, and a shell found with curve constraints.',
               gallery: {
