@@ -940,7 +940,7 @@ slides:
                 gallery: {
                   title: 'From form finding to assembly',
                   items: [
-                    { image: 'presentations/armadillo/armadillo-workflow.jpg', width: 2048, height: 1152, caption: 'Form finding, tessellation, voussoirs, structural analysis, fabrication, assembly' },
+                    { image: 'presentations/armadillo/armadillo-workflow.jpg', width: 2048, height: 1152, caption: '' },
                   ],
                   rows: [1],
                   credit: 'Rippmann et al., The Armadillo vault: computational design and digital fabrication of a freeform stone shell, AAG 2016, Fig. 2.',
