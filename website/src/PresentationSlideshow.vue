@@ -176,7 +176,7 @@ const onKeydown = (event) => {
                 </a>
               </nav>
             </div>
-            <div class="idraw-yaml">
+            <div v-if="slides[current].interactiveDrawing.yaml" class="idraw-yaml">
               <div class="idraw-yaml-head"><strong>{{ slides[current].interactiveDrawing.specTitle }}</strong></div>
               <pre class="idraw-yaml-code">{{ slides[current].interactiveDrawing.yaml }}</pre>
             </div>

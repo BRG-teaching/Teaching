@@ -334,16 +334,22 @@ slides:
               },
             },
             {
-              key: 'fd-method',
-              alt: 'The force density method from the COMPAS FormFinder manual: force per length pictured as a tug of war team, a free node with four edge forces in equilibrium, and the same node with a residual force.',
-              gallery: {
-                title: 'q = F / L makes equilibrium linear',
-                items: [
-                  { image: 'presentations/fd/fofin/tug-of-war.jpg', width: 755, height: 421, caption: 'Force per length' },
-                  { image: 'presentations/fd/fofin/node-equilibrium.jpg', width: 755, height: 612, caption: 'Equilibrium: Σ F = 0' },
-                  { image: 'presentations/fd/fofin/node-residual.jpg', width: 755, height: 607, caption: 'Residual R: solve Σ q (xj − x0) = 0' },
+              key: 'fd-interactive',
+              alt: 'Interactive Force Density presentations (5 clickable decks) displayed beside a large clickable laptop.',
+              interactiveDrawing: {
+                methodTitle: 'FD · Interactive Drawings',
+                methodSub: '5 decks',
+                presentations: [
+                  { title: 'Static Equilibrium (Cosines)', url: 'https://petrasvestartas.github.io/session/?stage=equilibrium' },
+                  { title: 'Single-Node & 5-Node Equations', url: 'https://petrasvestartas.github.io/session/?stage=force-density', active: true },
+                  { title: 'Force Density Matrices', url: 'https://petrasvestartas.github.io/session/?stage=force-density-matrices' },
+                  { title: 'Jacobian & Matrix Derivation', url: 'https://petrasvestartas.github.io/session/?stage=force-density-derivation' },
+                  { title: 'Materialization & Cut Lengths', url: 'https://petrasvestartas.github.io/session/?stage=force-density-materialization' },
                 ],
-                credit: 'COMPAS FormFinder manual, Block Research Group, 2025.',
+                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                gif: 'presentations/mcp/fd-interactive.gif?v=1',
+                url: 'https://petrasvestartas.github.io/session/?stage=force-density',
+                hint: 'Click to open FD interactive viewer ↗',
               },
             },
             {
