@@ -658,10 +658,10 @@ slides:
             },
             {
               key: 'sota-curved-tiling',
-              alt: 'State-of-the-art curved-surface stereotomy family in C++23 Laika and COMPAS: tapered cut-stone voussoirs on catenary sail vault, Abeille topological interlocking blocks, equal-edge-length Chebyshev net on freeform dome, Lloyd-relaxed hexagonal Voronoi masonry on mixed-curvature wave shell, asymptotic courses on hypar saddle, and principal-curvature courses.',
+              alt: 'Curved stereotomy: tapered cut-stone voussoirs, Abeille interlocking blocks and a hexagonal Voronoi wave shell, beside three flat-tile vaults in 140 x 65 x 20 mm tiles laid past the outline and cut at it: a sail vault in stack bond at 45 degrees, a hypar with courses along its straight lines, and an elliptic dome with long-axis courses.',
               step: {
-                title: 'State-of-the-art curved stereotomy — voussoirs, Abeille interlocking, Chebyshev, Voronoi & curvature nets',
-                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=18',
+                title: 'Curved stereotomy — voussoirs, Abeille, Voronoi, and flat tiles on sail, hypar and elliptic dome',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=20',
                 link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
               },
             },
