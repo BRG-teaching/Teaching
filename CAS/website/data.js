@@ -909,16 +909,14 @@ slides:
               },
               {
                 key: 'armadillo-history',
-                alt: 'Historical references for cut-stone vaults: Willis’s drawing of the Lady Chapel vaults, Gothic construction with ropes and counterweights, and Poncelet’s graphic analysis of a vault.',
+                alt: 'Historical reference for cut-stone vaults: Willis’s drawing of the Henry VII Lady Chapel vaults.',
                 gallery: {
                   title: 'Cut-stone vaults',
                   items: [
                     { image: 'presentations/armadillo/willis-lady-chapel.jpg', width: 2020, height: 1579, caption: 'Henry VII Lady Chapel vaults, Willis, 1842' },
-                    { image: 'presentations/armadillo/fitchen-ropes.jpg', width: 1000, height: 837, caption: 'Building without centering, after Fitchen' },
-                    { image: 'presentations/armadillo/poncelet-half-vault.jpg', width: 1004, height: 989, caption: 'Stability of a vault, Poncelet, 1835' },
                   ],
-                  rows: [1, 2],
-                  credit: 'Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017, pp. 91 and 94. Poncelet, Solution graphique … stabilité des voûtes, 1835, Pl. III, Fig. 1.',
+                  rows: [1],
+                  credit: 'Willis, 1842, in Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017.',
                 },
               },
               {
@@ -937,29 +935,15 @@ slides:
                 },
               },
               {
-                key: 'armadillo-geometry',
-                alt: 'The Armadillo vault as built: plan, section, and the steel ties that take its thrust.',
+                key: 'armadillo-workflow',
+                alt: 'Design-to-fabrication workflow of the Armadillo vault: form finding with form and force diagrams, tessellation, voussoir geometry and structural analysis, then CAM, fabrication, assembly on falsework and decentering.',
                 gallery: {
-                  title: 'Geometry',
+                  title: 'From form finding to assembly',
                   items: [
-                    { image: 'presentations/armadillo/armadillo-plan.jpg', width: 1028, height: 813, caption: 'Plan' },
-                    { image: 'presentations/armadillo/armadillo-ties.jpg', width: 1064, height: 910, caption: 'Steel ties (red) and inner triangle (green) take the thrust' },
-                    { image: 'presentations/armadillo/armadillo-section.jpg', width: 1045, height: 720, caption: 'Section' },
-                  ],
-                  rows: [2, 1],
-                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Figs. 2, 3 and 14.',
-                },
-              },
-              {
-                key: 'armadillo-form-force',
-                alt: 'Form diagram and force diagram of the Armadillo vault, with the resulting thickness and stress plots.',
-                gallery: {
-                  title: 'Form and force diagrams',
-                  items: [
-                    { image: 'presentations/armadillo/armadillo-form-force.jpg', width: 1110, height: 1029, caption: 'a form diagram (1 m), b force diagram (5 kN), c thickness 5–12 cm, d stress 0.006–0.096 MPa' },
+                    { image: 'presentations/armadillo/armadillo-workflow.jpg', width: 2048, height: 1152, caption: 'Form finding, tessellation, voussoirs, structural analysis, fabrication, assembly' },
                   ],
                   rows: [1],
-                  credit: 'Block et al., Armadillo vault: an extreme discrete stone shell, DETAIL 10/2016, Fig. 7.',
+                  credit: 'Rippmann et al., The Armadillo vault: computational design and digital fabrication of a freeform stone shell, AAG 2016, Fig. 2.',
                 },
               },
               {
@@ -968,27 +952,6 @@ slides:
                 step: {
                   title: 'TNA rebuild: thrust network and force diagram, coloured by horizontal force',
                   image: 'presentations/armadillo/armadillo-tna-compas-viewer.jpg?v=2',
-                  link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
-                },
-              },
-              {
-                key: 'armadillo-tessellation',
-                alt: 'From thrust surface to stones: force-aligned quad mesh, courses, cut lines and the final tessellation of 399 voussoirs.',
-                gallery: {
-                  title: 'Tessellation',
-                  items: [
-                    { image: 'presentations/armadillo/armadillo-tessellation.jpg', width: 1110, height: 1029, caption: 'a force-aligned quad mesh, b courses, c cut lines, d 399 voussoirs' },
-                  ],
-                  rows: [1],
-                  credit: 'Block et al., Armadillo vault: an extreme discrete stone shell, DETAIL 10/2016, Fig. 10.',
-                },
-              },
-              {
-                key: 'armadillo-tna-stones',
-                alt: 'The thrust network of our TNA rebuild inside the grey as-built stone shell of the Armadillo vault.',
-                step: {
-                  title: 'Thrust network inside the as-built stones',
-                  image: 'presentations/armadillo/armadillo-tna-stones.png',
                   link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
                 },
               },
