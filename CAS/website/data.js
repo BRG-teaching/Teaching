@@ -331,7 +331,7 @@ slides:
                   { title: 'Curve constraints', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/examples-advanced/curve-constraints-geometry-generation' },
                 ],
                 laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                gif: 'presentations/fd/fofin/formfinder-hilo.jpg',
+                gif: 'presentations/fd/fofin/formfinder-hilo.jpg?v=2',
                 url: 'https://blockresearchgroup.gitbook.io/compas-fofin',
                 hint: 'Open the manual ↗',
               },
