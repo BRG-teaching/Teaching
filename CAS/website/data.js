@@ -902,6 +902,38 @@ slides:
                 },
               },
               {
+                key: 'armadillo-rhinovault',
+                alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
+                interactiveDrawing: {
+                  methodTitle: 'Gitbooks',
+                  methodSub: 'tools',
+                  presentations: [
+                    { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
+                    { title: 'FormFinder · blockresearchgroup.gitbook.io/compas-fofin', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
+                  ],
+                  laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                  gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
+                  url: 'https://blockresearchgroup.gitbook.io/rhinovault',
+                  hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
+                },
+              },
+              {
+                key: 'armadillo-formfinder',
+                alt: 'The COMPAS FormFinder gitbook, shown on a large clickable laptop, with its web address.',
+                interactiveDrawing: {
+                  methodTitle: 'Gitbooks',
+                  methodSub: 'tools',
+                  presentations: [
+                    { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
+                    { title: 'FormFinder · blockresearchgroup.gitbook.io/compas-fofin', url: 'https://blockresearchgroup.gitbook.io/compas-fofin', active: true },
+                  ],
+                  laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                  gif: 'presentations/armadillo/gitbook-formfinder.jpg',
+                  url: 'https://blockresearchgroup.gitbook.io/compas-fofin',
+                  hint: 'blockresearchgroup.gitbook.io/compas-fofin ↗',
+                },
+              },
+              {
                 key: 'armadillo-geometry',
                 alt: 'The geometry of the Armadillo vault as built: plan, section, the thrust at its four supports, and the steel footings that raise and tie it.',
                 gallery: {
