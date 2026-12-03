@@ -338,14 +338,14 @@ slides:
             },
             {
               key: 'hilo-net',
-              alt: 'HiLo, NEST, Dübendorf, 2021: the cable net of the roof formwork on site, seen from a drone, and the same net rebuilt with compas_fd from the HiLo CAD model, every cable coloured by its force.',
+              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, and the cable net of its formwork rebuilt with compas_fd from the HiLo CAD model, every cable coloured by its force.',
               gallery: {
                 title: 'HiLo, NEST, Dübendorf, 2021',
                 items: [
-                  { image: 'presentations/fd/hilo/net-drone.jpg?v=2', width: 2048, height: 1366, caption: 'Cable net' },
+                  { image: 'presentations/fd/hilo/finished.jpg', width: 2048, height: 1152, caption: 'Finished unit' },
                   { image: 'presentations/fd/hilo/fd-scheme.png?v=3', width: 2069, height: 1221, caption: 'compas_fd: 0.9 to 108 kN' },
                 ],
-                credit: 'Photo: Juney Lee',
+                credit: 'Photo: Roman Keller',
               },
             },
             {
