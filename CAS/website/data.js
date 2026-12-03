@@ -675,12 +675,12 @@ slides:
               },
             },
             {
-              key: 'materialisation-chayou-mesh',
-              alt: 'Rhino/Grasshopper funnel-vault materialisation study: 551-vertex triangulated funnel shell, 287 custom CGAL-dual voussoirs from materialisation.gh, standardized 2:1 Chaoyu MILP running bond and herringbone with smooth-surface tapered extrusion, Signed-Heat geodesic courses, and 3DM hypar saddle MILP herringbone.',
+              key: 'funnel-brick-matching',
+              alt: 'The funnel vault of the materialisation study (3 x 3 m, one oculus) with the same brick matching: the surface grown past its outline, remeshed, quads paired into bricks (terracotta), half bats (sand) and closers (blue), every cell cut exactly at the outline and the oculus.',
               step: {
-                title: 'Funnel-vault materialisation — custom CGAL-dual voussoirs vs. standardized 2:1 MILP & Signed-Heat masonry',
-                image: 'presentations/tna/catalan/19_materialisation_chayou_mesh.jpg?v=18',
-                link: { label: '02_materialisation_3dm_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/chayou_pattern/02_materialisation_3dm_tiling.py' },
+                title: 'Brick matching on the funnel vault — run past the edge, cut at the outline and the oculus',
+                image: 'presentations/tna/catalan/19_funnel_brick_matching.jpg?v=19',
+                link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
               },
             },
             {
