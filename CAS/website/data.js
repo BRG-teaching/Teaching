@@ -607,7 +607,7 @@ slides:
               alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
               step: {
                 title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
-                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=16',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=17',
               },
             },
             {
