@@ -393,9 +393,9 @@ slides:
                 items: [
                   { image: 'presentations/fd/hilo/force-densities.jpg', width: 787, height: 892, caption: 'Eleven force densities, 1.9 to 19.6 kN/m' },
                   { image: 'presentations/fd/hilo/cable-net.jpg', width: 2001, height: 1029, caption: 'Cable net' },
-                  { image: 'presentations/fd/hilo/prototype.jpg', width: 1780, height: 1188, caption: 'Prototype' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png', width: 1405, height: 871, caption: 'Rebuilt with compas_fd, coloured by force: 0.2 to 19.7 kN' },
                 ],
-                credit: 'Veenendaal et al., Journal of the IASS, 2017: Fig. 8. Méndez Echenagucia et al., Structures, 2019: Figs. 5 and 14.',
+                credit: 'Veenendaal et al., Journal of the IASS, 2017: Fig. 8. Méndez Echenagucia et al., Structures, 2019: Fig. 5. Rebuild: brg_framework, fd example 16_hilo_roof.',
               },
             },
             {
@@ -406,9 +406,9 @@ slides:
                 items: [
                   { image: 'presentations/fd/knitcandela/formwork.jpg', width: 1845, height: 1059, caption: 'Cable net and knitted formwork' },
                   { image: 'presentations/fd/knitcandela/shell.jpg', width: 1893, height: 1896, caption: 'Finished shell' },
-                  { image: 'presentations/fd/knitcandela/top-view.jpg', width: 1314, height: 747, caption: 'Top view' },
+                  { image: 'presentations/fd/knitcandela/fd-scheme.png', width: 1073, height: 820, caption: 'Rebuilt with compas_fd, coloured by force: 0.1 to 1.1 kN' },
                 ],
-                credit: 'Popescu et al., Structures, 2021: Fig. 14 (photo Maria Verhulst). Popescu et al., FABRICATE 2020: Figs. 1 and 10 (top view, photo Leo Bieling).',
+                credit: 'Popescu et al., Structures, 2021: Fig. 14 (photo Maria Verhulst). Popescu et al., FABRICATE 2020: Fig. 1. Rebuild: brg_framework, fd example 17_knitcandela.',
               },
             },
             {
@@ -432,6 +432,8 @@ slides:
                   { title: 'Manual & code', items: [
                     { title: 'COMPAS FormFinder manual (gitbook)', source: 'Block Research Group', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
                     { title: 'compas_fd', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_fd' },
+                    { title: 'HiLo roof cable net, force density rebuild', source: 'brg_framework, GitHub', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/16_hilo_roof.md' },
+                    { title: 'KnitCandela cable net, force density rebuild', source: 'brg_framework, GitHub', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/17_knitcandela.md' },
                   ] },
                 ],
               },
