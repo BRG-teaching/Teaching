@@ -599,7 +599,7 @@ slides:
               alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
               step: {
                 title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
-                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=16',
+                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=17',
               },
             },
             {
