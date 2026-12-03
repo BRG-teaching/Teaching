@@ -907,11 +907,10 @@ slides:
                 key: 'armadillo-rhinovault',
                 alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
                 interactiveDrawing: {
-                  methodTitle: 'Gitbooks',
+                  methodTitle: 'RhinoVAULT gitbook',
                   methodSub: 'tools',
                   presentations: [
                     { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
-                    { title: 'FormFinder · blockresearchgroup.gitbook.io/compas-fofin', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
                   ],
                   laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
                   gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
@@ -920,34 +919,74 @@ slides:
                 },
               },
               {
-                key: 'armadillo-formfinder',
-                alt: 'The COMPAS FormFinder gitbook, shown on a large clickable laptop, with its web address.',
-                interactiveDrawing: {
-                  methodTitle: 'Gitbooks',
-                  methodSub: 'tools',
-                  presentations: [
-                    { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
-                    { title: 'FormFinder · blockresearchgroup.gitbook.io/compas-fofin', url: 'https://blockresearchgroup.gitbook.io/compas-fofin', active: true },
+                key: 'armadillo-design-options',
+                alt: 'Eighteen early RhinoVAULT design options for the Armadillo vault, each a white shell springing between the brick columns of the hall.',
+                gallery: {
+                  title: 'Design options in RhinoVAULT',
+                  items: [
+                    { image: 'presentations/armadillo/rhinovault-design-options.jpg', width: 999, height: 1500, caption: 'Early compression-only options between the columns' },
                   ],
-                  laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                  gif: 'presentations/armadillo/gitbook-formfinder.jpg',
-                  url: 'https://blockresearchgroup.gitbook.io/compas-fofin',
-                  hint: 'blockresearchgroup.gitbook.io/compas-fofin ↗',
+                  rows: [1],
+                  credit: 'Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017, p. 105.',
                 },
               },
               {
                 key: 'armadillo-geometry',
-                alt: 'The Armadillo vault as built: plan, section, the steel ties that take its thrust, and the levelled grout bed under its steel supports.',
+                alt: 'The Armadillo vault as built: plan, section, and the steel ties that take its thrust.',
                 gallery: {
                   title: 'Geometry',
                   items: [
                     { image: 'presentations/armadillo/armadillo-plan.jpg', width: 1028, height: 813, caption: 'Plan' },
                     { image: 'presentations/armadillo/armadillo-ties.jpg', width: 1064, height: 910, caption: 'Steel ties (red) and inner triangle (green) take the thrust' },
                     { image: 'presentations/armadillo/armadillo-section.jpg', width: 1045, height: 720, caption: 'Section' },
-                    { image: 'presentations/armadillo/armadillo-levelled-supports.jpg', width: 1063, height: 495, caption: 'Shims and grout level the floor under the steel supports' },
                   ],
-                  rows: [2, 2],
-                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Figs. 2, 3, 14 and 19.',
+                  rows: [2, 1],
+                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Figs. 2, 3 and 14.',
+                },
+              },
+              {
+                key: 'armadillo-form-force',
+                alt: 'Form diagram and force diagram of the Armadillo vault, with the resulting thickness and stress plots.',
+                gallery: {
+                  title: 'Form and force diagrams',
+                  items: [
+                    { image: 'presentations/armadillo/armadillo-form-force.jpg', width: 1110, height: 1029, caption: 'a form diagram, b force diagram, c thickness 5 to 12 cm, d stress below 0.1 MPa' },
+                  ],
+                  rows: [1],
+                  credit: 'Block et al., Armadillo vault: an extreme discrete stone shell, DETAIL 10/2016, Fig. 7.',
+                },
+              },
+              {
+                key: 'armadillo-tna-compas-viewer',
+                alt: 'compas_viewer showing the Armadillo thrust network over its form diagram, and the force diagram beside it, every edge coloured by its horizontal force.',
+                step: {
+                  title: 'The Armadillo thrust network in compas_viewer',
+                  image: 'presentations/armadillo/armadillo-tna-compas-viewer.jpg',
+                  link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
+                },
+              },
+              {
+                key: 'armadillo-tessellation',
+                alt: 'From thrust surface to stones: force-aligned quad mesh, courses, cut lines and the final tessellation of 399 voussoirs.',
+                gallery: {
+                  title: 'Tessellation',
+                  items: [
+                    { image: 'presentations/armadillo/armadillo-tessellation.jpg', width: 1110, height: 1029, caption: 'a force-aligned mesh, b courses, c cut lines, d 399 voussoirs' },
+                  ],
+                  rows: [1],
+                  credit: 'Block et al., Armadillo vault: an extreme discrete stone shell, DETAIL 10/2016, Fig. 10.',
+                },
+              },
+              {
+                key: 'armadillo-dem',
+                alt: 'Discrete element analysis of the Armadillo vault in 3DEC: self-weight, line load, point load and horizontal acceleration load cases.',
+                gallery: {
+                  title: 'Discrete element analysis',
+                  items: [
+                    { image: 'presentations/armadillo/armadillo-dem-load-cases.jpg', width: 1628, height: 982, caption: 'Self-weight, line load, point load and horizontal acceleration' },
+                  ],
+                  rows: [1],
+                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Fig. 11.',
                 },
               },
               {
@@ -973,6 +1012,11 @@ slides:
                       { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
                       { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
                       { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
+                    ] },
+                    { title: 'Code', items: [
+                      { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
+                      { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                      { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
                     ] },
                   ],
                 },
