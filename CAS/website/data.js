@@ -821,25 +821,25 @@ slides:
                   items: [
                     { image: 'presentations/armadillo/armadillo-plan.jpg', width: 1028, height: 813, caption: 'Plan' },
                     { image: 'presentations/armadillo/armadillo-section.jpg', width: 1045, height: 720, caption: 'Section' },
-                    { image: 'presentations/armadillo/armadillo-courses.jpg', width: 522, height: 437, caption: 'Courses' },
-                    { image: 'presentations/armadillo/armadillo-stones.jpg', width: 521, height: 436, caption: 'Voussoirs' },
+                    { image: 'presentations/armadillo/armadillo-thrust-network.jpg', width: 722, height: 752, caption: 'Thrust network' },
+                    { image: 'presentations/armadillo/armadillo-stresses.jpg', width: 863, height: 752, caption: 'Stresses' },
                   ],
                   rows: [2, 2],
-                  credit: 'Block et al. 2018, Figs. 2 and 3. Block et al. 2016, Fig. 10.',
+                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Figs. 2, 3, 6 and 7.',
                 },
               },
               {
                 key: 'armadillo-tna',
-                alt: 'Thrust Network Analysis: a thrust network above its form diagram beside the reciprocal force diagram; an arch with its thrust line and force polygon; a form diagram, force diagram and thrust network coloured by force.',
+                alt: 'Thrust Network Analysis: a thrust network above its form diagram beside the reciprocal force diagram; thrust lines of least and greatest thrust in an arch and in a cross vault.',
                 gallery: {
                   title: 'Form and force diagrams',
                   items: [
-                    { image: 'presentations/armadillo/sfa-fig7-05a.jpg', width: 1703, height: 800, caption: 'Thrust network G, form diagram Γ, force diagram Γ*' },
-                    { image: 'presentations/armadillo/sfa-fig7-03.jpg', width: 1547, height: 1012, caption: 'Arch: thrust line and force polygon' },
-                    { image: 'presentations/armadillo/sfa-fig7-02.jpg', width: 1874, height: 1279, caption: 'Form, force and thrust network' },
+                    { image: 'presentations/armadillo/tna-form-force-thrust.jpg', width: 899, height: 416, caption: 'Thrust network G, form diagram Γ, force diagram Γ*' },
+                    { image: 'presentations/armadillo/tno-arch.jpg', width: 2778, height: 1232, caption: 'Arch: least and greatest thrust' },
+                    { image: 'presentations/armadillo/tno-cross-vault.jpg', width: 4718, height: 1990, caption: 'Cross vault: least and greatest thrust' },
                   ],
                   rows: [1, 2],
-                  credit: 'Block, Lachauer and Rippmann, Thrust network analysis, in Shell Structures for Architecture, 2014, Figs. 7.5, 7.3 and 7.2.',
+                  credit: 'compas_tna documentation, Block Research Group. compas_tno documentation, Maia Avelino.',
                 },
               },
               {
@@ -875,6 +875,7 @@ slides:
                     ] },
                     { title: 'Code', items: [
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                      { title: 'compas_tno', source: 'Maia Avelino, Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tno' },
                     ] },
                   ],
                 },
