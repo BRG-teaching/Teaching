@@ -591,7 +591,7 @@ slides:
               alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
               step: {
                 title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
-                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=17',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=18',
               },
             },
             {
@@ -599,7 +599,7 @@ slides:
               alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
               step: {
                 title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
-                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=17',
+                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=18',
               },
             },
             {
@@ -607,7 +607,7 @@ slides:
               alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
               step: {
                 title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
-                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=17',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=18',
               },
             },
             {
@@ -615,7 +615,7 @@ slides:
               alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
               step: {
                 title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
-                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=17',
+                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=18',
               },
             },
             {
@@ -623,7 +623,7 @@ slides:
               alt: 'Complete 9-topology Guastavino and Catalan masonry staircase atlas: Patent 336,047 cellular ramp, St. Paul L-turn pendentive, Second Battery 3-flight spring-arch, Baker Hall racetrack balustrade, Batllo 360-degree square well, Union Club circular helicoid, St. John tight 540-degree spiral, Buffalo elliptical helicoid, and Bristol imperial bifurcated stair.',
               step: {
                 title: 'Guastavino & Catalan stair atlas — all 9 historical topologies (NURBS & 0-collision masonry)',
-                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=17',
+                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=18',
                 link: { label: 'guastavino_stairs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/guastavino_stairs.py' },
               },
             },
@@ -632,7 +632,7 @@ slides:
               alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) flat 280 x 140 x 15 mm tiles, laid past the outline and cut at it.',
               step: {
                 title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
-                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=25',
+                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=26',
               },
             },
             {
@@ -640,7 +640,7 @@ slides:
               alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Chebyshev geodesic brick marching.',
               step: {
                 title: 'Surface-tiling algorithms compared — BFF, Signed Heat, PoliBrick & Geodesic Marching',
-                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=23',
+                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=24',
                 link: { label: '06_bff_comparison.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/06_bff_comparison.py' },
               },
             },
@@ -667,7 +667,7 @@ slides:
               alt: 'Flat 140 x 65 x 20 mm tiles with 6 mm joints on six vaults: running bond on a sail vault and a barrel vault, herringbone on a hypar saddle, two crossed layers on a barrel, a groin vault with mitred groins and a dome in closed rings. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
               step: {
                 title: 'Flat tiles laid past the outline and cut at it — six vault types',
-                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=24',
+                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=25',
                 link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
               },
             },
@@ -676,7 +676,7 @@ slides:
               alt: 'Curved stereotomy: tapered cut-stone voussoirs, Abeille interlocking blocks and a hexagonal Voronoi wave shell, beside three flat-tile vaults in 140 x 65 x 20 mm tiles laid past the outline and cut at it: a sail vault in stack bond at 45 degrees, a hypar with courses along its straight lines, and an elliptic dome with long-axis courses.',
               step: {
                 title: 'Curved stereotomy — voussoirs, Abeille, Voronoi, and flat tiles on sail, hypar and elliptic dome',
-                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=24',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=25',
                 link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
               },
             },
@@ -703,7 +703,7 @@ slides:
               alt: 'Four geometric edge cases in flat-tile vaulting (140 x 65 x 20 mm tiles laid past the outline and cut at it): a sail vault and a hypar, groin webs not cut (tiles overlap) vs cut at 45-degree mitres, skewed courses leaving small slivers vs border-aligned courses, and thick curved bricks pinching on the intrados vs fanning on the extrados.',
               step: {
                 title: 'Geometric edge cases — curvature, groin mitres, course direction at the border & thick bricks',
-                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=22',
+                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=23',
               },
             },
             {
@@ -711,7 +711,7 @@ slides:
               alt: 'Animation of flat 140 x 65 x 20 mm tiles with 6 mm joints: (a) the course angle on a sail vault swept from 0 to 90 degrees, (b) half, third and stack bond, a grammar of whole and half tiles and herringbone on a barrel vault, (c) six vault types. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
               step: {
                 title: 'Animated sweep — course angle, bond and vault, every border cut at the outline',
-                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=24',
+                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=25',
                 link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
               },
             },
