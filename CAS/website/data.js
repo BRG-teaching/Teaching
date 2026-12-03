@@ -884,8 +884,9 @@ slides:
                   title: 'The Armadillo vault',
                   points: [
                     'Venice Biennale 2016, Block Research Group',
-                    '399 dry-laid limestone voussoirs, 16 m span, 5 to 12 cm thick',
-                    'Pure compression, form found with Thrust Network Analysis',
+                    '399 dry-laid limestone voussoirs, 75 m², spans over 15 m',
+                    '5 cm thick, 8 cm at the linear supports, 12 cm at the central one',
+                    'Compression only: best-fit Thrust Network Analysis under self-weight',
                   ],
                 },
               },
@@ -919,18 +920,6 @@ slides:
                 },
               },
               {
-                key: 'armadillo-design-options',
-                alt: 'Eighteen early RhinoVAULT design options for the Armadillo vault, each a white shell springing between the brick columns of the hall.',
-                gallery: {
-                  title: 'Design options in RhinoVAULT',
-                  items: [
-                    { image: 'presentations/armadillo/rhinovault-design-options.jpg', width: 999, height: 1500, caption: 'Early compression-only options between the columns' },
-                  ],
-                  rows: [1],
-                  credit: 'Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017, p. 105.',
-                },
-              },
-              {
                 key: 'armadillo-geometry',
                 alt: 'The Armadillo vault as built: plan, section, and the steel ties that take its thrust.',
                 gallery: {
@@ -950,7 +939,7 @@ slides:
                 gallery: {
                   title: 'Form and force diagrams',
                   items: [
-                    { image: 'presentations/armadillo/armadillo-form-force.jpg', width: 1110, height: 1029, caption: 'a form diagram, b force diagram, c thickness 5 to 12 cm, d stress below 0.1 MPa' },
+                    { image: 'presentations/armadillo/armadillo-form-force.jpg', width: 1110, height: 1029, caption: 'a form diagram (1 m), b force diagram (5 kN), c thickness 5–12 cm, d stress 0.006–0.096 MPa' },
                   ],
                   rows: [1],
                   credit: 'Block et al., Armadillo vault: an extreme discrete stone shell, DETAIL 10/2016, Fig. 7.',
@@ -960,8 +949,8 @@ slides:
                 key: 'armadillo-tna-compas-viewer',
                 alt: 'compas_viewer showing the Armadillo thrust network over its form diagram, and the force diagram beside it, every edge coloured by its horizontal force.',
                 step: {
-                  title: 'The Armadillo thrust network in compas_viewer',
-                  image: 'presentations/armadillo/armadillo-tna-compas-viewer.jpg',
+                  title: 'TNA rebuild: thrust network and force diagram, coloured by horizontal force',
+                  image: 'presentations/armadillo/armadillo-tna-compas-viewer.jpg?v=2',
                   link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
                 },
               },
@@ -971,31 +960,10 @@ slides:
                 gallery: {
                   title: 'Tessellation',
                   items: [
-                    { image: 'presentations/armadillo/armadillo-tessellation.jpg', width: 1110, height: 1029, caption: 'a force-aligned mesh, b courses, c cut lines, d 399 voussoirs' },
+                    { image: 'presentations/armadillo/armadillo-tessellation.jpg', width: 1110, height: 1029, caption: 'a force-aligned quad mesh, b courses, c cut lines, d 399 voussoirs' },
                   ],
                   rows: [1],
                   credit: 'Block et al., Armadillo vault: an extreme discrete stone shell, DETAIL 10/2016, Fig. 10.',
-                },
-              },
-              {
-                key: 'armadillo-dem',
-                alt: 'Discrete element analysis of the Armadillo vault in 3DEC: self-weight, line load, point load and horizontal acceleration load cases.',
-                gallery: {
-                  title: 'Discrete element analysis',
-                  items: [
-                    { image: 'presentations/armadillo/armadillo-dem-load-cases.jpg', width: 1628, height: 982, caption: 'Self-weight, line load, point load and horizontal acceleration' },
-                  ],
-                  rows: [1],
-                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Fig. 11.',
-                },
-              },
-              {
-                key: 'armadillo-tna-model',
-                alt: 'Our TNA rebuild of the Armadillo vault in compas_viewer: the thrust network beside its force diagram, every edge coloured by its horizontal force.',
-                step: {
-                  title: 'TNA model: thrust network and force diagram',
-                  image: 'presentations/armadillo/armadillo-tna-force.png',
-                  link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
                 },
               },
               {
