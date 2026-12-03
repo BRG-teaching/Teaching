@@ -309,7 +309,11 @@ const onKeydown = (event) => {
             {{ slides[current].step.title }}
             <a v-if="slides[current].step.link" :href="slides[current].step.link.url" target="_blank" rel="noopener">{{ slides[current].step.link.label }} ↗</a>
           </figcaption>
-          <img :src="slides[current].step.image" :alt="slides[current].alt">
+          <picture v-if="slides[current].step.imagePortrait">
+            <source media="(max-aspect-ratio: 1/1)" :srcset="slides[current].step.imagePortrait">
+            <img :src="slides[current].step.image" :alt="slides[current].alt">
+          </picture>
+          <img v-else :src="slides[current].step.image" :alt="slides[current].alt">
         </figure>
 
         <img v-else :src="slides[current].src" :alt="slides[current].alt">

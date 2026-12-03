@@ -315,6 +315,207 @@ slides:
       ],
       contents: {
         lead: 'Nets and membranes.',
+        presentation: {
+          label: 'Force density and HiLo presentation',
+          slides: [
+            {
+              key: 'fd-history',
+              alt: 'Historical references of the force density method: Frei Otto’s membrane at the Bundesgartenschau Kassel in 1955, a soap film form finding model by Frei Otto, the cable net roofs of the Munich Olympic Park of 1972, the first linear force density result for the Mannheim Multihalle by Gründig and Schek in 1974, and the Multihalle interior.',
+              gallery: {
+                title: 'Force density: historical references',
+                items: [
+                  { image: 'presentations/fd/history/kassel-1955.jpg', width: 755, height: 565, caption: 'Frei Otto, membrane, Bundesgartenschau Kassel, 1955' },
+                  { image: 'presentations/fd/history/otto-soap-film.jpg', width: 645, height: 395, caption: 'Frei Otto, soap film form finding model' },
+                  { image: 'presentations/fd/history/munich-olympic-roofs.jpg', width: 630, height: 422, caption: 'Munich Olympic roofs, 1972: the first nets found with force densities' },
+                  { image: 'presentations/fd/history/multihalle-linear-fd.jpg', width: 589, height: 594, caption: 'Multihalle, first linear force density result, Gründig and Schek, 1974' },
+                  { image: 'presentations/fd/history/multihalle-mannheim.jpg', width: 648, height: 436, caption: 'Multihalle Mannheim, 1975' },
+                ],
+                credit: 'Atelier Frei Otto, in the COMPAS FormFinder manual. Adriaenssens, Block, Veenendaal and Williams (eds.), Shell Structures for Architecture, 2014: Figs. 0.5, 4.9, 12.1 and 12.12.',
+              },
+            },
+            {
+              key: 'fd-one-node',
+              alt: 'One free node pulled by four bars and a load, with the equilibrium written with forces and with force densities, and the matrix form for a whole net.',
+              step: {
+                title: 'Force density: one node, one linear equation',
+                image: 'presentations/fd/fd_one_node.png',
+                imagePortrait: 'presentations/fd/fd_one_node_portrait.png',
+              },
+            },
+            {
+              key: 'fd-branch-node-matrix',
+              alt: 'A small net of four free and eight fixed nodes and its branch node matrix C split into the columns of the free nodes and of the fixed nodes.',
+              step: {
+                title: 'The branch node matrix C, split into free and fixed nodes',
+                image: 'presentations/fd/fd_branch_node_matrix.png',
+                imagePortrait: 'presentations/fd/fd_branch_node_matrix_portrait.png',
+              },
+            },
+            {
+              key: 'fd-procedure',
+              alt: 'The force density procedure as a flowchart, after Linkwitz: boundary conditions, topology, force densities, loads, solve, check, then materialize.',
+              step: {
+                title: 'The procedure, after Linkwitz 2014, Fig. 6.8',
+                image: 'presentations/fd/fd_procedure.png',
+                imagePortrait: 'presentations/fd/fd_procedure_portrait.png',
+              },
+            },
+            {
+              key: 'fd-ratios',
+              alt: 'Four cable nets between two high and two low corners, with edge to interior force density ratios of 5 to 1, 2 to 1, 1 to 1 and 1 to 2, every edge coloured by its force from blue to red.',
+              step: {
+                title: 'Edge to interior force density: 5 : 1, 2 : 1, 1 : 1, 1 : 2',
+                image: 'presentations/fd/fd_force_density_ratios.png',
+                imagePortrait: 'presentations/fd/fd_force_density_ratios_portrait.png',
+                link: { label: '01_force_density_ratios.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/fd/01_force_density_ratios.py' },
+              },
+            },
+            {
+              key: 'fd-loads',
+              alt: 'The same net under growing vertical loads of 0, 0.1, 0.2 and 0.5 per node, turning from a saddle into a dome, every edge coloured by its force.',
+              step: {
+                title: 'Loads turn the saddle into a dome: p = 0, 0.1, 0.2, 0.5',
+                image: 'presentations/fd/fd_loads.png',
+                imagePortrait: 'presentations/fd/fd_loads_portrait.png',
+                link: { label: '02_loads.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/fd/02_loads.py' },
+              },
+            },
+            {
+              key: 'fd-formfinder',
+              alt: 'COMPAS FormFinder in Rhino 8: a quad mesh grid, the first equilibrium with the anchors at the corners, the hypar after moving two anchors up, and the net after scaling the force densities of the boundary.',
+              gallery: {
+                title: 'COMPAS FormFinder in Rhino 8',
+                items: [
+                  { image: 'presentations/fd/fofin/meshgrid.jpg', width: 1800, height: 1165, caption: '1. A quad mesh from a mesh grid' },
+                  { image: 'presentations/fd/fofin/equilibrium.jpg', width: 1800, height: 1113, caption: '2. Anchors at the corners, first equilibrium' },
+                  { image: 'presentations/fd/fofin/hypar.jpg', width: 1800, height: 1113, caption: '3. Two anchors moved up: a hypar' },
+                  { image: 'presentations/fd/fofin/scale-q.jpg', width: 1800, height: 1165, caption: '4. Boundary force densities scaled' },
+                ],
+                credit: 'COMPAS FormFinder manual, Block Research Group, ETH Zurich: blockresearchgroup.gitbook.io/compas-fofin.',
+              },
+            },
+            {
+              key: 'fd-brg-prototypes',
+              alt: 'Block Research Group prototypes built on cable nets found with force densities: hypar shell prototypes at ETH Zurich in 2013, a cable net and fabric formed shell in Buda, Texas in 2014, the HiLo roof prototype at ETH Zurich in 2017, the KnitCandela shell in Mexico City in 2018, and the HiLo roof on NEST in 2021.',
+              gallery: {
+                title: 'BRG prototypes on cable nets found with force densities',
+                items: [
+                  { image: 'presentations/fd/prototypes/eth-hypar-2013.jpg', width: 733, height: 469, caption: 'Hypar shell on a cable net and fabric, ETH Zurich, 2013' },
+                  { image: 'presentations/fd/prototypes/buda-texas-2014.jpg', width: 1510, height: 844, caption: 'Cable net and fabric formed shell, Buda, Texas, 2014' },
+                  { image: 'presentations/fd/prototypes/hilo-prototype-2017.jpg', width: 653, height: 436, caption: 'HiLo roof prototype, ETH Zurich, 2017' },
+                  { image: 'presentations/fd/prototypes/knitcandela-2018.jpg', width: 677, height: 370, caption: 'KnitCandela, cable net and knitted formwork, Mexico City, 2018' },
+                  { image: 'presentations/fd/prototypes/hilo-roof-2021.jpg', width: 467, height: 316, caption: 'HiLo roof on NEST, Dübendorf, 2021' },
+                ],
+                credit: 'Veenendaal and Block 2014, Fig. 15. COMPAS FormFinder manual. Méndez Echenagucia et al. 2019, Fig. 14. Popescu et al. 2021. Van Mele et al. 2021, photo Juney Lee.',
+              },
+            },
+            {
+              key: 'hilo-case-study',
+              alt: 'The HiLo roof on the NEST building in Dübendorf, a thin doubly curved concrete shell on five supports, beside the points of how its cable net formwork was found with force densities.',
+              caseStudy: {
+                image: 'presentations/fd/prototypes/hilo-roof-2021.jpg',
+                imageAlt: 'The HiLo roof from inside: a thin, doubly curved concrete shell springing from slender supports, the scaffolding still around it.',
+                credit: 'NEST HiLo, Dübendorf, 2021. Photo: Juney Lee. Van Mele et al., DETAIL 2021.',
+                title: 'Force density in the HiLo roof',
+                points: [
+                  'NEST HiLo, Empa campus, Dübendorf: BRG and SuAT, ETH Zurich',
+                  'Thin concrete sandwich shell, about 7 by 17 m, five supports',
+                  'Formwork: a reusable cable net with fabric, no milled moulds',
+                  'Net found with force densities from eleven values, within 1 : 20',
+                  'Optimized for mass, buckling, net deviation and glazing',
+                  '953 nodes, 2015 cables and rods; prototype 2017, roof 2021',
+                ],
+              },
+            },
+            {
+              key: 'hilo-forces',
+              alt: 'HiLo design drawings: the force densities over the net interpolated from eleven values, the prestress of the cable net with the highest forces along the spine, and the cable and rod sizes chosen from the forces.',
+              gallery: {
+                title: 'HiLo: force densities, prestress and cable sizes',
+                items: [
+                  { image: 'presentations/fd/hilo/force-densities.jpg', width: 284, height: 322, caption: 'Force densities interpolated from eleven values, 1.9 to 19.6 kN/m' },
+                  { image: 'presentations/fd/hilo/prestress.jpg', width: 545, height: 304, caption: 'Prestress: highest along the spine' },
+                  { image: 'presentations/fd/hilo/cable-sizes.jpg', width: 545, height: 309, caption: 'Cables and rods sized from the forces' },
+                ],
+                credit: 'Veenendaal et al. 2017, Fig. 8. Méndez Echenagucia et al. 2019, Figs. 6 and 7.',
+              },
+            },
+            {
+              key: 'fd-interpolated',
+              alt: 'Two cable nets on the same ten anchors around a 17 by 8 m plan, low and high in turn: left with one uniform force density, right with force densities interpolated from five values, every edge coloured by its force.',
+              step: {
+                title: 'A few values steer the whole net, as in HiLo',
+                image: 'presentations/fd/fd_interpolated_force_densities.png',
+                imagePortrait: 'presentations/fd/fd_interpolated_force_densities_portrait.png',
+                link: { label: '03_interpolated_force_densities.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/fd/03_interpolated_force_densities.py' },
+              },
+            },
+            {
+              key: 'hilo-formwork',
+              alt: 'HiLo formwork: the five patches of the cable net with their dimensions, the layers of the formwork system from scaffolding to sprayed concrete, and the construction sequence of the prototype.',
+              gallery: {
+                title: 'HiLo: from the net to the formwork',
+                items: [
+                  { image: 'presentations/fd/hilo/patches.jpg', width: 673, height: 566, caption: 'Five net patches, 17.2 by 7.85 m' },
+                  { image: 'presentations/fd/hilo/construction.jpg', width: 697, height: 344, caption: 'Prototype: net, fabric, tension, reinforce, spray' },
+                ],
+                credit: 'Van Mele et al. 2021, drawing Block Research Group. Méndez Echenagucia et al. 2019, Fig. 11.',
+              },
+            },
+            {
+              key: 'knitcandela',
+              alt: 'KnitCandela in Mexico City, 2018: plan and elevation of the shell, the cable net and knitted formwork in the timber frame, the construction, and the finished shell.',
+              gallery: {
+                title: 'KnitCandela: a cable net and a knitted formwork',
+                items: [
+                  { image: 'presentations/fd/knitcandela/plan.jpg', width: 673, height: 282, caption: 'Plan and elevation, 50 m2 waffle shell' },
+                  { image: 'presentations/fd/knitcandela/cable-net.jpg', width: 286, height: 208, caption: 'Cable net in its timber frame' },
+                  { image: 'presentations/fd/knitcandela/construction.jpg', width: 692, height: 511, caption: 'Net tensioned, textile on, concrete applied' },
+                  { image: 'presentations/fd/knitcandela/knitcandela.jpg', width: 677, height: 370, caption: 'KnitCandela, MUAC, Mexico City, 2018' },
+                ],
+                credit: 'Popescu et al., Structures, 2021, Figs. 1 and 6 and photographs. Net form found with force densities in COMPAS.',
+              },
+            },
+            {
+              key: 'fd-references',
+              alt: 'References for the force density method, HiLo and the BRG prototypes, with links to the library, the papers, the manuals and the code.',
+              references: {
+                title: 'References',
+                groups: [
+                  { title: 'Books & Origins', items: [
+                    { title: 'Shell Structures for Architecture, ch. 6: Force density method, design of a timber shell', source: 'Linkwitz, in Adriaenssens, Block, Veenendaal and Williams (eds.), 2014', url: 'library.html#/b/force-density-linkwitz/01-force-density-method.md' },
+                    { title: 'Shell Structures for Architecture, ch. 12: Nonlinear force density method', source: 'Linkwitz and Veenendaal, 2014', url: 'library.html#/b/force-density-linkwitz/112-chapter-12-nonlinear-force-density-method.md' },
+                    { title: 'Shell Structures for Architecture, ch. 10: Comparison of form finding methods', source: 'Veenendaal and Block, 2014', url: 'library.html#/b/force-density-linkwitz/110-chapter-10-comparison-of-form-finding-methods.md' },
+                    { title: 'The force density method for form finding and computation of general networks', source: 'Schek, CMAME 3, 1974', url: 'https://doi.org/10.1016/0045-7825(74)90045-0' },
+                    { title: 'Einige Bemerkungen zur Berechnung von vorgespannten Seilnetzkonstruktionen', source: 'Linkwitz and Schek, Ingenieur-Archiv 40, 1971', url: 'https://doi.org/10.1007/BF00532146' },
+                    { title: 'Klaus Linkwitz and the invention of the force density method', source: 'Bletzinger, IASS, Hamburg, 2017', url: 'https://structurae.net/literature/conference-paper/klaus-linkwitz-and-the-invention-of-the-force-density-method' },
+                    { title: 'An overview and comparison of structural form finding methods for general networks', source: 'Veenendaal and Block, IJSS 49, 2012', url: 'https://doi.org/10.1016/j.ijsolstr.2012.08.008' },
+                  ] },
+                  { title: 'HiLo & BRG prototypes', items: [
+                    { title: 'NEST HiLo: investigating lightweight construction and adaptive energy systems', source: 'Block et al., Journal of Building Engineering, 2017', url: 'library.html#/b/brg-publications/papers/paper-2017-block-nest-hilo-investigating-lightweight-construction-and-adaptiv/paper.md' },
+                    { title: 'Structural design of the flexibly formed, mesh reinforced concrete sandwich shell roof of NEST HiLo', source: 'Veenendaal et al., Journal of the IASS, 2017', url: 'library.html#/b/brg-publications/papers/paper-2017-veenendaal-structural-design-of-the-flexibly-formed-mesh-reinforced-con/paper.md' },
+                    { title: 'Structural design of the cable net and fabric formed, ferrocement sandwich shell roof of NEST HiLo', source: 'Veenendaal et al., IASS, 2015', url: 'library.html#/b/brg-publications/papers/paper-2015-veenendaal-structural-design-of-the-cable-net-and-fabric-formed-ferroce/paper.md' },
+                    { title: 'A cable net and fabric formwork system for the construction of concrete shells: a full scale prototype', source: 'Méndez Echenagucia et al., Structures, 2019', url: 'library.html#/b/brg-publications/papers/paper-2019-mendez-echenagucia-a-cable-net-and-fabric-formwork-system-for-the-construction/paper.md' },
+                    { title: 'Light formwork for complex roof geometry', source: 'Van Mele et al., DETAIL, 2021', url: 'library.html#/b/brg-publications/papers/paper-2021-van-mele-light-formwork-for-complex-roof-geometry-leichte-schalung-fu/paper.md' },
+                    { title: 'Design process for prototype concrete shells using a hybrid cable net and fabric formwork', source: 'Veenendaal and Block, Engineering Structures, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-veenendaal-design-process-for-a-prototype-concrete-shells-using-a-hybri/paper.md' },
+                    { title: 'Controlling the geometry and forces of hybrid cable net and fabric formworks', source: 'Veenendaal et al., IASS-SLTE, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-veenendaal-controlling-the-geometry-and-forces-of-hybrid-cable-net-and/paper.md' },
+                    { title: 'Structural design, digital fabrication and construction of the KnitCandela shell', source: 'Popescu et al., Structures, 2021', url: 'library.html#/b/brg-publications/papers/paper-2021-popescu-structural-design-digital-fabrication-and-construction-of-th/paper.md' },
+                    { title: 'A low carbon, funicular concrete floor system: the HiLo floors', source: 'Ranaudo et al., IABSE, 2021', url: 'library.html#/b/brg-publications/papers/paper-2021-ranaudo-a-low-carbon-funicular-concrete-floor-system-design-and-engi/paper.md' },
+                  ] },
+                  { title: 'Manuals, code & interactive', items: [
+                    { title: 'COMPAS FormFinder manual (gitbook)', source: 'Block Research Group', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
+                    { title: 'compas-FoFin', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas-FoFin' },
+                    { title: 'compas_fd', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_fd' },
+                    { title: 'RhinoVAULT manual (gitbook), for TNA in chapter 5', source: 'Block Research Group', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
+                    { title: 'Force density examples: ratios and loads', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/fd' },
+                    { title: 'Force density matrices, interactive', source: 'session viewer', url: 'https://petrasvestartas.github.io/session/?stage=force-density-matrices' },
+                    { title: 'Materialization and cut lengths, interactive', source: 'session viewer', url: 'https://petrasvestartas.github.io/session/?stage=force-density-materialization' },
+                  ] },
+                ],
+              },
+            },
+          ],
+        },
         items: [
           'Force density method, Schek 1974: force-length ratios',
           'Boundary conditions and constraints',
