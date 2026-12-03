@@ -349,11 +349,11 @@ slides:
             },
             {
               key: 'hilo-net',
-              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: the net in plan, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
+              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
               gallery: {
                 title: 'HiLo form finding',
                 items: [
-                  { image: 'presentations/fd/hilo/fd-input.png?v=2', width: 2206, height: 1059, caption: 'Input: q 0.5 to 300 kN/m' },
+                  { image: 'presentations/fd/hilo/fd-before.png', width: 2152, height: 1275, caption: 'Input: q 0.5 to 300 kN/m' },
                   { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
                 ],
                 credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
