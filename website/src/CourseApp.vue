@@ -180,6 +180,7 @@ const ethCas = [
             </div>
             <ul class="sq">
               <li v-if="c[k].presentation" class="presentation-item"><PresentationSlideshow v-bind="c[k].presentation" /></li>
+              <li v-for="extra in c[k].presentations || []" :key="extra.label" class="presentation-item"><PresentationSlideshow v-bind="extra" /></li>
               <li v-for="t in c[k].items" :key="t"><template v-for="(seg, i) in segments(t)" :key="i"><a v-if="seg.url" :href="seg.url" :target="seg.url.startsWith('http') ? '_blank' : null" rel="noopener">{{ seg.text }}</a><template v-else>{{ seg.text }}</template></template></li>
             </ul>
           </div>

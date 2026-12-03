@@ -354,7 +354,7 @@ slides:
       contents: {
         lead: 'From thrust network to buildable vault.',
         presentation: {
-          label: 'Presentation',
+          label: 'MADA tile vault presentation',
           slides: [
             {
               key: 'history-references',
@@ -659,6 +659,130 @@ slides:
             },
           ],
         },
+        presentations: [
+          {
+            label: 'Armadillo vault presentation',
+            slides: [
+              {
+                key: 'armadillo-intro',
+                alt: 'The Armadillo vault, a thin cut-stone shell between the brick columns of the Corderie dell’Arsenale in Venice.',
+                caseStudy: {
+                  image: 'presentations/armadillo/armadillo-vault.jpg',
+                  imageAlt: 'The Armadillo vault: a pale limestone shell springing between old brick columns, with visitors walking under it.',
+                  credit: 'Armadillo vault, Venice Architecture Biennale, 2016. Photo: Iwan Baan. Block et al. 2017, Fig. 1.',
+                  title: 'The Armadillo vault',
+                  points: [
+                    '“Beyond Bending”, Venice Architecture Biennale 2016',
+                    '399 limestone voussoirs, laid dry without mortar',
+                    'Spans 16 m, only 5 to 12 cm thick',
+                    'Pure compression; steel ties take the thrust at the supports',
+                    'Form found with Thrust Network Analysis',
+                    'Block Research Group, Ochsendorf DeJong & Block, Escobedo Group',
+                  ],
+                },
+              },
+              {
+                key: 'armadillo-history',
+                alt: 'Historical references for cut-stone vaults: tracing voussoir joints, skew arches, stone domes, and Poncelet’s graphic analysis of a vault.',
+                gallery: {
+                  title: 'Cut-stone vaults: historical references',
+                  items: [
+                    { image: 'presentations/armadillo/villard-challes-joints.jpg', width: 507, height: 248, caption: 'Tracing voussoir joints, Villard de Honnecourt and Milliet de Challes' },
+                    { image: 'presentations/armadillo/culley-skew-arches.jpg', width: 507, height: 304, caption: 'Stone courses of skew arches, Culley, 1886' },
+                    { image: 'presentations/armadillo/historic-stone-domes.jpg', width: 508, height: 247, caption: 'Staggered courses in French stone domes, 1749 to 1914' },
+                    { image: 'presentations/armadillo/poncelet-half-vault.jpg', width: 2466, height: 2484, caption: 'Stability of a vault, Poncelet, 1835' },
+                  ],
+                  rows: [2, 2],
+                  credit: 'Rippmann and Block 2018, Figs. 1, 2 and 4. Poncelet, Solution graphique … stabilité des voûtes, 1835, Fig. 1 (redrawn in the Library).',
+                },
+              },
+              {
+                key: 'armadillo-geometry',
+                alt: 'The geometry of the Armadillo vault: plan, section, course lines and stone tessellation.',
+                gallery: {
+                  title: 'Armadillo vault: geometry',
+                  items: [
+                    { image: 'presentations/armadillo/armadillo-plan.jpg', width: 1028, height: 813, caption: 'Plan in the Corderie dell’Arsenale, six supports, two openings' },
+                    { image: 'presentations/armadillo/armadillo-section.jpg', width: 1045, height: 720, caption: 'Section through the centre, 14.26 m between supports' },
+                    { image: 'presentations/armadillo/armadillo-courses.jpg', width: 522, height: 437, caption: 'Course lines, perpendicular to the flow of force' },
+                    { image: 'presentations/armadillo/armadillo-stones.jpg', width: 521, height: 436, caption: 'Staggered voussoirs along the courses' },
+                  ],
+                  rows: [2, 2],
+                  credit: 'Block et al. 2018, Figs. 2 and 3. Block et al. 2016, Fig. 10.',
+                },
+              },
+              {
+                key: 'armadillo-form-force-history',
+                alt: 'Form and force diagrams: Lévy’s barrel vault with its line of thrust and force polygon, and the form and force diagrams of the Armadillo vault.',
+                gallery: {
+                  title: 'Form and force diagrams: from the arch to the shell',
+                  items: [
+                    { image: 'presentations/armadillo/levy-barrel-vault.jpg', width: 2145, height: 1357, caption: 'Form: the line of thrust in an arch, Lévy, 1888' },
+                    { image: 'presentations/armadillo/levy-force-polygon.jpg', width: 654, height: 885, caption: 'Force: one polygon, one thrust q' },
+                    { image: 'presentations/armadillo/armadillo-form-diagram.jpg', width: 525, height: 445, caption: 'Armadillo form diagram: the thrust network in plan' },
+                    { image: 'presentations/armadillo/armadillo-force-diagram.jpg', width: 548, height: 431, caption: 'Its force diagram: parallel edges, lengths are forces' },
+                  ],
+                  rows: [2, 2],
+                  credit: 'Lévy, La statique graphique, part IV, 1888, Figs. 1 and 1 ter. Block et al. 2016, Fig. 7.',
+                },
+              },
+              {
+                key: 'armadillo-form-force',
+                alt: 'How the form diagram of the Armadillo vault was laid out: patches, quad mesh, triangulation.',
+                caseStudy: {
+                  image: 'presentations/armadillo/armadillo-patches.jpg',
+                  imageAlt: 'Three plans of the Armadillo vault: patches per support, a quad mesh on each patch, and the triangulated pattern.',
+                  credit: 'Patches per support (a), quad mesh (b) and triangulated pattern (c). Van Mele et al. 2016, Fig. 3.',
+                  title: 'Making the form and force diagrams',
+                  points: [
+                    'Patches per support, a quad mesh, then triangles',
+                    'Form diagram: the plan of the thrust network',
+                    'Force diagram: one edge per form edge, kept parallel',
+                    'Its edge lengths are the horizontal forces',
+                    'Heights follow from vertical equilibrium',
+                    'Best fit to the target surface sets the thrusts',
+                  ],
+                },
+              },
+              {
+                key: 'armadillo-references',
+                alt: 'References: books, papers and code on cut-stone vaults, Thrust Network Analysis and the Armadillo vault, each a link.',
+                references: {
+                  title: 'References',
+                  groups: [
+                    { title: 'Books', items: [
+                      { title: 'Solution graphique … sur la stabilité des voûtes', source: 'Poncelet, 1835', url: 'library.html#/b/stability-of-vaults-poncelet' },
+                      { title: 'La statique graphique, part IV: masonry structures', source: 'Lévy, 1888', url: 'library.html#/b/graphic-statics-levy-part-4' },
+                      { title: 'Shell Structures for Architecture, ch. 6–7: Force density, TNA', source: 'Linkwitz, Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz' },
+                    ] },
+                    { title: 'Thrust Network Analysis', items: [
+                      { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
+                      { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
+                      { title: 'Best-fit Thrust Network Analysis', source: 'Van Mele et al., 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-van-mele-best-fit-thrust-network-analysis-rationalization-of-freeform/paper.md' },
+                      { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
+                    ] },
+                    { title: 'The Armadillo vault', items: [
+                      { title: 'The Armadillo vault: computational design and digital fabrication of a freeform stone shell', source: 'Rippmann et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-rippmann-the-armadillo-vault-computational-design-and-digital-fabrica/paper.md' },
+                      { title: 'Form finding and structural analysis of a freeform stone vault', source: 'Van Mele et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-van-mele-form-finding-and-structural-analysis-of-a-freeform-stone-vau/paper.md' },
+                      { title: 'Computer-controlled fabrication of a freeform stone vault', source: 'Calvo Barentin et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-calvo-barentin-computer-controlled-fabrication-of-a-freeform-stone-vault/paper.md' },
+                      { title: 'Armadillo vault: an extreme discrete stone shell', source: 'Block et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-block-armadillo-vault-an-extreme-discrete-stone-shell/paper.md' },
+                      { title: 'The Armadillo vault: balancing computation and traditional craft', source: 'Block et al., 2017', url: 'library.html#/b/brg-publications/papers/paper-2017-block-the-armadillo-vault-balancing-computation-and-traditional-cr/paper.md' },
+                      { title: 'Structural design, fabrication and construction of the Armadillo vault', source: 'Block et al., 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
+                    ] },
+                    { title: 'Stereotomy', items: [
+                      { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
+                      { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
+                      { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
+                    ] },
+                    { title: 'Code', items: [
+                      { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                    ] },
+                  ],
+                },
+              },
+            ],
+          },
+        ],
         items: [
           'Thrust networks: horizontal equilibrium of the form diagram',
           'Vertical equilibrium and force densities',
