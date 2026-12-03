@@ -623,7 +623,7 @@ slides:
               alt: 'Complete 9-topology Guastavino and Catalan masonry staircase atlas: Patent 336,047 cellular ramp, St. Paul L-turn pendentive, Second Battery 3-flight spring-arch, Baker Hall racetrack balustrade, Batllo 360-degree square well, Union Club circular helicoid, St. John tight 540-degree spiral, Buffalo elliptical helicoid, and Bristol imperial bifurcated stair.',
               step: {
                 title: 'Guastavino & Catalan stair atlas — all 9 historical topologies (NURBS & 0-collision masonry)',
-                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=16',
+                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=17',
                 link: { label: 'guastavino_stairs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/guastavino_stairs.py' },
               },
             },
