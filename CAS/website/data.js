@@ -685,10 +685,10 @@ slides:
             },
             {
               key: 'tiling-geometric-edge-cases',
-              alt: 'Four geometric edge cases in curved masonry tiling: positive vs negative Gaussian curvature convergence and divergence, groin seam gaps vs 45-degree mitre clipping, skewed edge slivers vs border-aligned starts, and inward intrados pinching vs outward extrados fan-out.',
+              alt: 'Four geometric edge cases in flat-tile vaulting (140 x 65 x 20 mm tiles laid past the outline and cut at it): a sail vault and a hypar, groin webs not cut (tiles overlap) vs cut at 45-degree mitres, skewed courses leaving small slivers vs border-aligned courses, and thick curved bricks pinching on the intrados vs fanning on the extrados.',
               step: {
-                title: 'Geometric edge cases — curvature, seam mitres, border alignment & thick-brick fan-out',
-                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=15',
+                title: 'Geometric edge cases — curvature, groin mitres, course direction at the border & thick bricks',
+                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=20',
               },
             },
             {
