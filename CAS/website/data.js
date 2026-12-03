@@ -990,6 +990,24 @@ slides:
                 },
               },
               {
+                key: 'armadillo-tna-model',
+                alt: 'Our TNA rebuild of the Armadillo vault in compas_viewer: the thrust network beside its force diagram, every edge coloured by its horizontal force.',
+                step: {
+                  title: 'TNA model: thrust network and force diagram',
+                  image: 'presentations/armadillo/armadillo-tna-force.png',
+                  link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
+                },
+              },
+              {
+                key: 'armadillo-tna-stones',
+                alt: 'The thrust network of our TNA rebuild inside the grey as-built stone shell of the Armadillo vault.',
+                step: {
+                  title: 'Thrust network inside the as-built stones',
+                  image: 'presentations/armadillo/armadillo-tna-stones.png',
+                  link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/01_tna_form_finding.py' },
+                },
+              },
+              {
                 key: 'armadillo-references',
                 alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
                 references: {
