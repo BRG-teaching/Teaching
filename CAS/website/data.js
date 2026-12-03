@@ -326,7 +326,7 @@ slides:
                 items: [
                   { image: 'presentations/fd/history/kassel-1955.jpg', width: 755, height: 565, caption: 'Frei Otto, membrane, Bundesgartenschau Kassel, 1955' },
                   { image: 'presentations/fd/history/otto-soap-film.jpg', width: 645, height: 395, caption: 'Frei Otto, soap film form finding model' },
-                  { image: 'presentations/fd/history/munich-olympic-roofs.jpg', width: 630, height: 422, caption: 'Munich Olympic roofs, 1972: the first nets found with force densities' },
+                  { image: 'presentations/fd/history/munich-olympic-roofs.jpg', width: 630, height: 422, caption: 'Munich Olympic roofs, 1972: force densities were invented for them' },
                   { image: 'presentations/fd/history/multihalle-linear-fd.jpg', width: 589, height: 594, caption: 'Multihalle, first linear force density result, Gründig and Schek, 1974' },
                   { image: 'presentations/fd/history/multihalle-mannheim.jpg', width: 648, height: 436, caption: 'Multihalle Mannheim, 1975' },
                 ],
@@ -339,6 +339,7 @@ slides:
               step: {
                 title: 'Force density: one node, one linear equation',
                 image: 'presentations/fd/fd_one_node.png',
+                link: { label: 'interactive', url: 'https://petrasvestartas.github.io/session/?stage=force-density' },
                 imagePortrait: 'presentations/fd/fd_one_node_portrait.png',
               },
             },
@@ -348,6 +349,7 @@ slides:
               step: {
                 title: 'The branch node matrix C, split into free and fixed nodes',
                 image: 'presentations/fd/fd_branch_node_matrix.png',
+                link: { label: 'interactive', url: 'https://petrasvestartas.github.io/session/?stage=force-density-matrices' },
                 imagePortrait: 'presentations/fd/fd_branch_node_matrix_portrait.png',
               },
             },
@@ -357,6 +359,7 @@ slides:
               step: {
                 title: 'The procedure, after Linkwitz 2014, Fig. 6.8',
                 image: 'presentations/fd/fd_procedure.png',
+                link: { label: 'materialization, interactive', url: 'https://petrasvestartas.github.io/session/?stage=force-density-materialization' },
                 imagePortrait: 'presentations/fd/fd_procedure_portrait.png',
               },
             },
@@ -364,7 +367,7 @@ slides:
               key: 'fd-ratios',
               alt: 'Four cable nets between two high and two low corners, with edge to interior force density ratios of 5 to 1, 2 to 1, 1 to 1 and 1 to 2, every edge coloured by its force from blue to red.',
               step: {
-                title: 'Edge to interior force density: 5 : 1, 2 : 1, 1 : 1, 1 : 2',
+                title: 'Edge to interior force density',
                 image: 'presentations/fd/fd_force_density_ratios.png',
                 imagePortrait: 'presentations/fd/fd_force_density_ratios_portrait.png',
                 link: { label: '01_force_density_ratios.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/fd/01_force_density_ratios.py' },
@@ -374,7 +377,7 @@ slides:
               key: 'fd-loads',
               alt: 'The same net under growing vertical loads of 0, 0.1, 0.2 and 0.5 per node, turning from a saddle into a dome, every edge coloured by its force.',
               step: {
-                title: 'Loads turn the saddle into a dome: p = 0, 0.1, 0.2, 0.5',
+                title: 'Loads turn the saddle into a dome',
                 image: 'presentations/fd/fd_loads.png',
                 imagePortrait: 'presentations/fd/fd_loads_portrait.png',
                 link: { label: '02_loads.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/fd/02_loads.py' },
