@@ -360,6 +360,21 @@ slides:
               },
             },
             {
+              key: 'hilo-pattern',
+              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one patch per support, bounded by the main ties of the spine between the five singular nodes and the high points. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
+              gallery: {
+                title: 'HiLo pattern',
+                rows: [3],
+                phoneRows: [1, 1, 1],
+                items: [
+                  { image: 'presentations/fd/hilo/pattern-patches.png', width: 2152, height: 1275, caption: 'Five patches' },
+                  { image: 'presentations/fd/hilo/pattern-coarse.png', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
+                  { image: 'presentations/fd/hilo/pattern-full.png', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
+                ],
+                credit: 'After Veenendaal, Bakker, Block 2015',
+              },
+            },
+            {
               key: 'hilo-construction',
               alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
               gallery: {

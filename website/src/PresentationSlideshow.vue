@@ -36,7 +36,9 @@ const layoutGallery = () => {
   const GALLERY_CAPTION = width < 600 ? 50 : 44;
   const items = gallery.items.map((item) => ({ ...item, ratio: item.width / item.height }));
   let best = null;
-  const fixedMask = gallery.rows ? gallery.rows.slice(0, -1).reduce((acc, n) => ({ at: acc.at + n, mask: acc.mask | (1 << (acc.at + n - 1)) }), { at: 0, mask: 0 }).mask : null;
+  // fixed rows: phoneRows on a phone-wide slide when given, rows otherwise
+  const fixedRows = (width < 600 && gallery.phoneRows) || gallery.rows;
+  const fixedMask = fixedRows ? fixedRows.slice(0, -1).reduce((acc, n) => ({ at: acc.at + n, mask: acc.mask | (1 << (acc.at + n - 1)) }), { at: 0, mask: 0 }).mask : null;
   for (let mask = 0; mask < 1 << (items.length - 1); mask++) {
     if (fixedMask !== null && mask !== fixedMask) continue;
     const rows = [[items[0]]];
