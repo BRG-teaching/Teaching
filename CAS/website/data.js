@@ -1119,6 +1119,21 @@ slides:
                 },
               },
               {
+                key: 'striatus-construction',
+                alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the finished bridge in the Giardini, Venice.',
+                gallery: {
+                  title: 'Striatus: construction',
+                  rows: [2, 2],
+                  items: [
+                    { image: 'presentations/striatus/striatus-printing.jpg', width: 2048, height: 1080, caption: 'Printed block, incremental3D' },
+                    { image: 'presentations/striatus/striatus-assembly.jpg', width: 2048, height: 1152, caption: 'Dry assembly on the waffle scaffold' },
+                    { image: 'presentations/striatus/striatus-assembly-above.jpg', width: 1920, height: 1080, caption: 'Assembly from above' },
+                    { image: 'presentations/striatus/striatus-finished.jpg', width: 2048, height: 1365, caption: 'Striatus, Venice 2021' },
+                  ],
+                  credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above), naaro (finished).',
+                },
+              },
+              {
                 key: 'phoenix-intro',
                 alt: 'The Phoenix bridge in Lyon, a shallower 3D-printed concrete footbridge with steel handrails, beside the schematic comparison of Striatus and Phoenix.',
                 gallery: {
