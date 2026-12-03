@@ -690,12 +690,12 @@ slides:
               },
             },
             {
-              key: 'funnel-brick-matching',
-              alt: 'The funnel vault of the materialisation study (3 x 3 m, one oculus) with the same brick matching: the surface grown past its outline, remeshed, quads paired into bricks (terracotta), half bats (sand) and closers (blue), every cell cut exactly at the outline and the oculus.',
+              key: 'funnel-oculus-courses',
+              alt: 'The funnel vault of the materialisation study (3 x 3 m, an oculus whose rim comes down to the floor) in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid in courses around the oculus: a course every 71 mm of geodesic distance from the rim, whole tiles in running bond along every course, the joints opened as wedges where the throat folds so no two tiles touch, and only the tiles that cross the outline, the oculus or the floor cut, across their own plane.',
               step: {
-                title: 'Brick matching on the funnel vault — run past the edge, cut at the outline and the oculus',
-                image: 'presentations/tna/catalan/19_funnel_brick_matching.jpg?v=19',
-                link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
+                title: 'The funnel vault in courses around the oculus — whole tiles, cut only at the edges',
+                image: 'presentations/tna/catalan/19_funnel_oculus_courses.jpg?v=25',
+                link: { label: 'flat_tiles.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/flat_tiles.py' },
               },
             },
             {
