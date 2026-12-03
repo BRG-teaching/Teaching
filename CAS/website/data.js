@@ -320,7 +320,7 @@ slides:
           slides: [
             {
               key: 'fd-formfinder-gitbook',
-              alt: 'The COMPAS FormFinder manual on GitBook, shown on a clickable laptop, with direct links to its theory, tutorial and examples pages.',
+              alt: 'COMPAS FormFinder in Rhino on a clickable laptop, its viewport showing the HiLo cable net coloured by force, with direct links to the theory, tutorial and examples pages of its GitBook manual.',
               interactiveDrawing: {
                 methodTitle: 'COMPAS FormFinder',
                 presentations: [
@@ -331,7 +331,7 @@ slides:
                   { title: 'Curve constraints', url: 'https://blockresearchgroup.gitbook.io/compas-fofin/examples-advanced/curve-constraints-geometry-generation' },
                 ],
                 laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                gif: 'presentations/fd/fofin/formfinder-screen.jpg',
+                gif: 'presentations/fd/fofin/formfinder-hilo.jpg',
                 url: 'https://blockresearchgroup.gitbook.io/compas-fofin',
                 hint: 'Open the manual ↗',
               },
