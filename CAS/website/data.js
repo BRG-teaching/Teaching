@@ -920,7 +920,7 @@ slides:
                 alt: 'Best-fit thrust network inside the grey as-built stones of the Armadillo vault, beside its force diagram, drawn as in RhinoVAULT: pipes with section and colour by horizontal force.',
                 step: {
                   title: 'Best-fit thrust network inside the stones, and its force diagram',
-                  image: 'presentations/armadillo/armadillo-best-fit-tna.jpg?v=5',
+                  image: 'presentations/armadillo/armadillo-best-fit-tna.jpg?v=6',
                   link: { label: '03_best_fit_tna.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/03_best_fit_tna.py' },
                 },
               },
