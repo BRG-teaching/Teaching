@@ -629,10 +629,10 @@ slides:
             },
             {
               key: 'catalan-freeform-domes-abc',
-              alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) flat 140 x 65 x 20 mm tiles, laid past the outline and cut at it.',
+              alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) flat 280 x 140 x 15 mm tiles, laid past the outline and cut at it.',
               step: {
                 title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
-                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=21',
+                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=22',
               },
             },
             {
