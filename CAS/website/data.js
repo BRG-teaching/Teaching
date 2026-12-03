@@ -399,6 +399,23 @@ slides:
               },
             },
             {
+              key: 'hilo-construction',
+              alt: 'HiLo construction: a cable net mock-up, the 2017 prototype shell on props, the cable net on the NEST roof seen from above, the tensioned fabric on the net, the roof shell with its formwork removed, and the finished unit.',
+              gallery: {
+                title: 'HiLo: construction',
+                rows: [3, 3],
+                items: [
+                  { image: 'presentations/fd/hilo/net-mockup.jpg', width: 1920, height: 1080, caption: 'Cable net mock-up' },
+                  { image: 'presentations/fd/hilo/prototype-shell.jpg', width: 2000, height: 1335, caption: 'Prototype shell, 2017' },
+                  { image: 'presentations/fd/hilo/net-drone.jpg', width: 2000, height: 1334, caption: 'Cable net on the NEST roof' },
+                  { image: 'presentations/fd/hilo/fabric-formwork.jpg', width: 1730, height: 1153, caption: 'Fabric on the tensioned net' },
+                  { image: 'presentations/fd/hilo/roof-shell.jpg', width: 2000, height: 1333, caption: 'Roof shell, formwork removed' },
+                  { image: 'presentations/fd/hilo/finished.jpg', width: 2000, height: 1125, caption: 'HiLo, 2021' },
+                ],
+                credit: 'Block Research Group, ETH Zurich. Photos: Michael Lyrenmann (prototype shell), Juney Lee (net from above).',
+              },
+            },
+            {
               key: 'knitcandela',
               alt: 'KnitCandela, Mexico City, 2018: the tensioned cable net and knitted textile formwork on minimal scaffolding, the finished shell in the MUAC courtyard, and a top view showing its radial symmetry.',
               gallery: {
