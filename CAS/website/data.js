@@ -958,16 +958,15 @@ slides:
             slides: [
               {
                 key: 'striatus-intro',
-                alt: 'Three compression-only structures of the Block Research Group: the Armadillo vault in cut stone, Venice 2016, the Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
+                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
                 gallery: {
                   title: 'Striatus and Phoenix: unreinforced, dry-assembled, 3D-printed concrete',
                   items: [
-                    { image: 'presentations/armadillo/armadillo-vault.jpg', width: 1625, height: 1040, caption: 'Armadillo vault, cut stone, Venice 2016' },
                     { image: 'presentations/striatus/striatus-bridge.jpg', width: 2250, height: 1266, caption: 'Striatus, 53 printed blocks, 16 m span, steel ties, Venice 2021' },
                     { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
                   ],
-                  rows: [3],
-                  credit: 'Block Research Group and ZHA CODE, with incremental3D and Holcim. Photos: Iwan Baan, Naaro, Alessandro Dell’Endice.',
+                  rows: [2],
+                  credit: 'Block Research Group and ZHA CODE, with incremental3D and Holcim. Photos: Naaro, Alessandro Dell’Endice.',
                 },
               },
               {
@@ -999,12 +998,28 @@ slides:
                 },
               },
               {
+                key: 'striatus-skeleton',
+                alt: 'The Striatus form diagram made with compas_skeleton: the spine graph in black and the coarse mesh in grey under the subdivided form diagram, the thrust network above it and the force diagram beside it, every edge coloured by its horizontal force.',
+                caseStudy: {
+                  image: 'presentations/striatus/striatus-skeleton.png',
+                  imageAlt: 'Spine graph, coarse mesh, form diagram, thrust network and force diagram of Striatus from compas_skeleton and compas_tna.',
+                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/03_skeleton.py.',
+                  title: 'compas_skeleton: from spine graph to form diagram',
+                  points: [
+                    'Skeleton(lines): 7 spine lines, 3 branch nodes, 5 feet',
+                    'node_width offsets the loops around the graph: 14-quad coarse mesh',
+                    'density: creased subdivision, 224-quad form diagram',
+                    'TNA: feet as supports, relax_boundary_openings, horizontal_nodal, vertical_from_zmax (2.2 m rise)',
+                  ],
+                },
+              },
+              {
                 key: 'striatus-tna-model',
                 alt: 'Our TNA rebuild of Striatus in compas_viewer: the thrust network, form diagram and force diagram coloured by horizontal force from 0 to 27.6 kN, and the 16 deck blocks cut from the deck as built above the same blocks rebuilt from the thrust network.',
                 gallery: {
                   title: 'TNA rebuild: thrust network and blocks',
                   items: [
-                    { image: 'presentations/striatus/striatus-tna-force.png?v=2', width: 1967, height: 791, caption: 'Thrust network, form and force diagrams, 0 to 27.6 kN; 0.11 m RMS from the deck as built' },
+                    { image: 'presentations/striatus/striatus-tna-force.png?v=3', width: 1825, height: 717, caption: 'As-built plan: thrust network, form and force diagrams, 0.11 m RMS from the deck as built' },
                     { image: 'presentations/striatus/striatus-blocks-rebuilt.png', width: 2175, height: 1184, caption: 'Deck blocks as built (top) and rebuilt from the thrust network (bottom), 0.135 m RMS' },
                   ],
                   rows: [2],
@@ -1045,6 +1060,7 @@ slides:
                     { title: 'Code', items: [
                       { title: 'examples/striatus', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/striatus' },
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                      { title: 'compas_skeleton', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_skeleton' },
                     ] },
                   ],
                 },
