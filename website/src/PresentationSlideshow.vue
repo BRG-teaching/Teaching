@@ -70,6 +70,13 @@ watch(galleryBox, (box, old) => {
 watch(current, () => nextTick(layoutGallery));
 onBeforeUnmount(() => galleryObserver?.disconnect());
 
+// a step video plays muted in a loop; a click pauses it or plays it on
+const toggleVideo = (event) => {
+  const video = event.currentTarget;
+  if (video.paused) video.play();
+  else video.pause();
+};
+
 const onKeydown = (event) => {
   if (event.key === 'ArrowLeft') {
     event.preventDefault();
@@ -313,6 +320,9 @@ const onKeydown = (event) => {
             <source media="(max-aspect-ratio: 1/1)" :srcset="slides[current].step.imagePortrait">
             <img :src="slides[current].step.image" :alt="slides[current].alt">
           </picture>
+          <video v-else-if="slides[current].step.video" :key="slides[current].step.video" :src="slides[current].step.video"
+                 :poster="slides[current].step.image" :aria-label="slides[current].alt" autoplay loop muted playsinline
+                 @click="toggleVideo"></video>
           <img v-else :src="slides[current].step.image" :alt="slides[current].alt">
         </figure>
 
