@@ -682,10 +682,10 @@ slides:
             },
             {
               key: 'mada-brick-matching',
-              alt: 'The top layer of the MADA vault as bricks matched on a quad mesh: the layer surface grown past its outline, remeshed at 73 mm by Instant Meshes, neighbouring quads paired into bricks by an integer program (terracotta), unpaired quads as half bats (sand) and closers (blue), every cell cut exactly at the outline and the openings.',
+              alt: 'The top layer of the MADA vault in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; every tile that crosses the outline or an opening is cut exactly at it.',
               step: {
                 title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
-                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=19',
+                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=25',
                 link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
               },
             },
@@ -734,11 +734,11 @@ slides:
               },
             },
             {
-              key: 'gif-mada-remeshing-sweep',
-              alt: 'Animation: the remeshing size swept from 70 to 76 mm and the brick matching run again for every size; the whole bond of the MADA top layer rearranges while the outline cut stays clean.',
+              key: 'gif-mada-brick-matching',
+              alt: 'Animation: Instant Meshes started again from a new random point sixty times on the MADA top layer; each time the quads are paired into bricks and flat 140 x 65 x 20 mm tiles with 6 mm joints are laid on them and cut exactly at the outline and the openings. The bond rearranges, the tile stays the same.',
               step: {
-                title: 'Remeshing size swept — the bond rearranges, the edges stay cut',
-                image: 'presentations/tna/catalan/23_gif_mada_remeshing_sweep.gif?v=19',
+                title: 'Sixty random starts — the bond rearranges, the tile stays the same',
+                image: 'presentations/tna/catalan/23_gif_mada_brick_matching.gif?v=25',
                 link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
               },
             },
