@@ -693,11 +693,11 @@ slides:
             },
             {
               key: 'gif-cpp-stereotomy-params',
-              alt: 'Animated sensitivity sweep of C++23 stereotomy parameters in orthographic view: (a) course yaw angle from 0 to 90 degrees, (b) bond grammar, brick unit dimensions and mortar joint width, and (c) groin vault collision culling modes and helicoidal, principal-curvature and asymptotic streamlines.',
+              alt: 'Animation of flat 140 x 65 x 20 mm tiles with 6 mm joints: (a) the course angle on a sail vault swept from 0 to 90 degrees, (b) half, third and stack bond, a grammar of whole and half tiles and herringbone on a barrel vault, (c) six vault types. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
               step: {
-                title: 'Animated parameter sweep (C++23 stereotomy) — course yaw, bond grammar, unit scale & collision culling',
-                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=18',
-                link: { label: 'generate_parameter_gifs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/generate_parameter_gifs.py' },
+                title: 'Animated sweep — course angle, bond and vault, every border cut at the outline',
+                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=20',
+                link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
               },
             },
             {
