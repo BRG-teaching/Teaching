@@ -1079,8 +1079,8 @@ slides:
                 gallery: {
                   title: 'Geometry',
                   items: [
-                    { image: 'presentations/striatus/striatus-plan-elevations.jpg', width: 746, height: 345, caption: 'a plan 16.6 × 11.7 m, b–d elevation and sections' },
-                    { image: 'presentations/striatus/striatus-structural-principles.jpg', width: 746, height: 421, caption: 'a deck arches, b–c leaning balustrade arches held by the deck, d–e thrust and tension ties' },
+                    { image: 'presentations/striatus/striatus-plan-elevations.jpg?v=2', width: 2400, height: 1136, caption: 'a plan 16.6 × 11.7 m, b–d elevation and sections' },
+                    { image: 'presentations/striatus/striatus-structural-principles.jpg?v=2', width: 2400, height: 1397, caption: 'a deck arches, b–c leaning balustrade arches held by the deck, d–e thrust and tension ties' },
                     { image: 'presentations/striatus/striatus-supports-ties.jpg', width: 542, height: 369, caption: 'Five steel footings tied along the spine' },
                   ],
                   rows: [1, 2],
@@ -1093,7 +1093,7 @@ slides:
                 gallery: {
                   title: 'Form and force diagrams',
                   items: [
-                    { image: 'presentations/striatus/striatus-shape-design.jpg', width: 756, height: 297, caption: 'a spine graph, b coarse mesh, c–f subdivided and form-found mesh, g with balustrades' },
+                    { image: 'presentations/striatus/striatus-shape-design.jpg?v=2', width: 2400, height: 986, caption: 'a spine graph, b coarse mesh, c–f subdivided and form-found mesh, g with balustrades' },
                     { image: 'presentations/striatus/striatus-tna-form-force.jpg', width: 607, height: 285, caption: 'a thrust network, b form diagram, c force diagram' },
                   ],
                   rows: [1, 1],
