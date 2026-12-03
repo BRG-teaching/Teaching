@@ -887,17 +887,16 @@ slides:
               },
               {
                 key: 'armadillo-history',
-                alt: 'Historical references for cut-stone vaults: tracing voussoir joints, skew arches, stone domes, and Poncelet’s graphic analysis of a vault.',
+                alt: 'Historical references for cut-stone vaults: Willis’s drawing of the Lady Chapel vaults, Gothic construction with ropes and counterweights, and Poncelet’s graphic analysis of a vault.',
                 gallery: {
                   title: 'Cut-stone vaults: historical references',
                   items: [
-                    { image: 'presentations/armadillo/villard-challes-joints.jpg', width: 507, height: 248, caption: 'Tracing voussoir joints, Villard de Honnecourt and Milliet de Challes' },
-                    { image: 'presentations/armadillo/culley-skew-arches.jpg', width: 507, height: 304, caption: 'Stone courses of skew arches, Culley, 1886' },
-                    { image: 'presentations/armadillo/historic-stone-domes.jpg', width: 508, height: 247, caption: 'Staggered courses in French stone domes, 1749 to 1914' },
-                    { image: 'presentations/armadillo/poncelet-half-vault.jpg', width: 2466, height: 2484, caption: 'Stability of a vault, Poncelet, 1835' },
+                    { image: 'presentations/armadillo/willis-lady-chapel.jpg', width: 2020, height: 1579, caption: 'Voussoirs of the Henry VII Lady Chapel vaults, 1519, drawn by Willis, 1842' },
+                    { image: 'presentations/armadillo/fitchen-ropes.jpg', width: 1000, height: 837, caption: 'Laying stone courses with ropes and counterweights, after Fitchen' },
+                    { image: 'presentations/armadillo/poncelet-half-vault.jpg', width: 1004, height: 989, caption: 'Stability of a vault, Poncelet, 1835, Fig. 1' },
                   ],
-                  rows: [2, 2],
-                  credit: 'Rippmann and Block 2018, Figs. 1, 2 and 4. Poncelet, Solution graphique … stabilité des voûtes, 1835, Fig. 1 (redrawn in the Library).',
+                  rows: [1, 2],
+                  credit: 'Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017, pp. 91 and 94. Poncelet, Solution graphique … stabilité des voûtes, 1835, Pl. III, Fig. 1 (original scan).',
                 },
               },
               {
@@ -921,27 +920,27 @@ slides:
                 gallery: {
                   title: 'Form and force diagrams: from the arch to the shell',
                   items: [
-                    { image: 'presentations/armadillo/levy-barrel-vault.jpg', width: 2145, height: 1357, caption: 'Form: the line of thrust in an arch, Lévy, 1888' },
-                    { image: 'presentations/armadillo/levy-force-polygon.jpg', width: 654, height: 885, caption: 'Force: one polygon, one thrust q' },
+                    { image: 'presentations/armadillo/levy-barrel-vault.jpg', width: 1028, height: 862, caption: 'Form: the line of thrust in an arch, Lévy, 1888' },
+                    { image: 'presentations/armadillo/levy-force-polygon.jpg', width: 387, height: 481, caption: 'Force: one polygon, one thrust q' },
                     { image: 'presentations/armadillo/armadillo-form-diagram.jpg', width: 525, height: 445, caption: 'Armadillo form diagram: the thrust network in plan' },
                     { image: 'presentations/armadillo/armadillo-force-diagram.jpg', width: 548, height: 431, caption: 'Its force diagram: parallel edges, lengths are forces' },
                   ],
                   rows: [2, 2],
-                  credit: 'Lévy, La statique graphique, part IV, 1888, Figs. 1 and 1 ter. Block et al. 2016, Fig. 7.',
+                  credit: 'Lévy, La statique graphique, part IV, 1888, p. 2, Figs. 1 and 1 ter (original scan). Block et al. 2016, Fig. 7.',
                 },
               },
               {
                 key: 'armadillo-form-force',
-                alt: 'How the form diagram of the Armadillo vault was laid out: patches, quad mesh, triangulation.',
+                alt: 'Form and force diagrams of Thrust Network Analysis: a form diagram with numbered nodes and lettered spaces, and its reciprocal force diagram.',
                 caseStudy: {
-                  image: 'presentations/armadillo/armadillo-patches.jpg',
-                  imageAlt: 'Three plans of the Armadillo vault: patches per support, a quad mesh on each patch, and the triangulated pattern.',
-                  credit: 'Patches per support (a), quad mesh (b) and triangulated pattern (c). Van Mele et al. 2016, Fig. 3.',
+                  image: 'presentations/armadillo/tna-form-force.jpg',
+                  imageAlt: 'A form diagram of nodes and edges with lettered spaces, and beside it the reciprocal force diagram whose closed polygons balance each node.',
+                  credit: 'Form diagram Γ and force diagram Γ*: node 10 is balanced by the closed polygon of the same edges. Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017, p. 72.',
                   title: 'Making the form and force diagrams',
                   points: [
-                    'Patches per support, a quad mesh, then triangles',
                     'Form diagram: the plan of the thrust network',
                     'Force diagram: one edge per form edge, kept parallel',
+                    'Each node of the form closes a polygon of forces',
                     'Its edge lengths are the horizontal forces',
                     'Heights follow from vertical equilibrium',
                     'Best fit to the target surface sets the thrusts',
@@ -955,6 +954,7 @@ slides:
                   title: 'References',
                   groups: [
                     { title: 'Books', items: [
+                      { title: 'Beyond Bending: reimagining compression shells', source: 'Block, Van Mele, Rippmann, Paulson, 2017', url: 'library.html#/b/beyond-bending-block' },
                       { title: 'Solution graphique … sur la stabilité des voûtes', source: 'Poncelet, 1835', url: 'library.html#/b/stability-of-vaults-poncelet' },
                       { title: 'La statique graphique, part IV: masonry structures', source: 'Lévy, 1888', url: 'library.html#/b/graphic-statics-levy-part-4' },
                       { title: 'Shell Structures for Architecture, ch. 6–7: Force density, TNA', source: 'Linkwitz, Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz' },
