@@ -615,7 +615,7 @@ slides:
               alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
               step: {
                 title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
-                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=16',
+                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=17',
               },
             },
             {
