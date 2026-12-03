@@ -649,11 +649,11 @@ slides:
             },
             {
               key: 'stereotomy-cpp-family',
-              alt: 'C++23 Laika stereotomy family and COMPAS API from simple bonds to multi-layer vaults: Flemish bond, running stretcher bond, hypar saddle herringbone, Novi Ligure 2-layer alphabetic grammar, 4-web cross groin bisect mitres, and closed-ring dome.',
+              alt: 'Flat 140 x 65 x 20 mm tiles with 6 mm joints on six vaults: running bond on a sail vault and a barrel vault, herringbone on a hypar saddle, two crossed layers on a barrel, a groin vault with mitred groins and a dome in closed rings. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
               step: {
-                title: 'C++23 Laika stereotomy family & COMPAS API — simple bonds to multi-layer vaults',
-                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=18',
-                link: { label: 'compas_bridge.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/compas_bridge.py' },
+                title: 'Flat tiles laid past the outline and cut at it — six vault types',
+                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=20',
+                link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
               },
             },
             {
