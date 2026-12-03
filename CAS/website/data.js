@@ -711,10 +711,10 @@ slides:
             },
             {
               key: 'gif-bff-flattening-params',
-              alt: 'Animated sensitivity sweep of Boundary First Flattening (BFF) parameters: continuous boundary-curvature straightening from free conformal boundary to rectangular domain, 2D UV grid orientation, conformal area-distortion heatmap, and course-aligned joint trim repair.',
+              alt: 'Animated sweep of Boundary First Flattening on a sail vault: free and straightened boundary, tile grid at 0, 22.5 and 45 degrees. The flattened patch runs past the outline; flat 140 x 65 x 20 mm tiles are laid on it, mapped back and cut at the outline. The grid pitch keeps every joint at least 6 mm, so joints open to about 29 mm where the map compresses.',
               step: {
-                title: 'Animated flattening sensitivity (BFF conformal) — boundary straightening, UV orientation & 3D clash repair',
-                image: 'presentations/tna/catalan/22_gif_bff_flattening_params.gif?v=18',
+                title: 'Animated sweep — flatten, tile, map back: flat tiles cut at the outline',
+                image: 'presentations/tna/catalan/22_gif_bff_flattening_params.gif?v=20',
                 link: { label: 'bff.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/bff.py' },
               },
             },
