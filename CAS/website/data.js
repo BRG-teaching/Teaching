@@ -387,15 +387,15 @@ slides:
             },
             {
               key: 'hilo-net',
-              alt: 'HiLo: the force densities interpolated from eleven values, the resulting cable net pattern, and the finished roof prototype.',
+              alt: 'HiLo: the force densities interpolated from eleven values, the cable net pattern, and the net rebuilt with compas_fd from the HiLo CAD model, every cable coloured by its force.',
               gallery: {
                 title: 'HiLo: the net',
                 items: [
                   { image: 'presentations/fd/hilo/force-densities.jpg', width: 787, height: 892, caption: 'Eleven force densities, 1.9 to 19.6 kN/m' },
                   { image: 'presentations/fd/hilo/cable-net.jpg', width: 2001, height: 1029, caption: 'Cable net' },
-                  { image: 'presentations/fd/hilo/fd-scheme.png', width: 1405, height: 871, caption: 'Rebuilt with compas_fd, coloured by force: 0.2 to 19.7 kN' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png?v=2', width: 1846, height: 1078, caption: 'Rebuilt with compas_fd, coloured by force: 0.9 to 107.6 kN' },
                 ],
-                credit: 'Veenendaal et al., Journal of the IASS, 2017: Fig. 8. Méndez Echenagucia et al., Structures, 2019: Fig. 5. Rebuild: brg_framework, fd example 16_hilo_roof.',
+                credit: 'Veenendaal et al., Journal of the IASS, 2017: Fig. 8. Méndez Echenagucia et al., Structures, 2019: Fig. 5. Rebuild from the HiLo CAD model: brg_framework, fd example 16_hilo_roof.',
               },
             },
             {
