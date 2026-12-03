@@ -640,7 +640,7 @@ slides:
               alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Chebyshev geodesic brick marching.',
               step: {
                 title: 'Surface-tiling algorithms compared — BFF, Signed Heat, PoliBrick & Geodesic Marching',
-                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=21',
+                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=22',
                 link: { label: '06_bff_comparison.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/06_bff_comparison.py' },
               },
             },
@@ -667,7 +667,7 @@ slides:
               alt: 'Flat 140 x 65 x 20 mm tiles with 6 mm joints on six vaults: running bond on a sail vault and a barrel vault, herringbone on a hypar saddle, two crossed layers on a barrel, a groin vault with mitred groins and a dome in closed rings. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
               step: {
                 title: 'Flat tiles laid past the outline and cut at it — six vault types',
-                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=21',
+                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=22',
                 link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
               },
             },
@@ -676,7 +676,7 @@ slides:
               alt: 'Curved stereotomy: tapered cut-stone voussoirs, Abeille interlocking blocks and a hexagonal Voronoi wave shell, beside three flat-tile vaults in 140 x 65 x 20 mm tiles laid past the outline and cut at it: a sail vault in stack bond at 45 degrees, a hypar with courses along its straight lines, and an elliptic dome with long-axis courses.',
               step: {
                 title: 'Curved stereotomy — voussoirs, Abeille, Voronoi, and flat tiles on sail, hypar and elliptic dome',
-                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=21',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=22',
                 link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
               },
             },
@@ -711,7 +711,7 @@ slides:
               alt: 'Animation of flat 140 x 65 x 20 mm tiles with 6 mm joints: (a) the course angle on a sail vault swept from 0 to 90 degrees, (b) half, third and stack bond, a grammar of whole and half tiles and herringbone on a barrel vault, (c) six vault types. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
               step: {
                 title: 'Animated sweep — course angle, bond and vault, every border cut at the outline',
-                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=21',
+                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=22',
                 link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
               },
             },
