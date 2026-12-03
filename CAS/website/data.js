@@ -334,25 +334,6 @@ slides:
               },
             },
             {
-              key: 'fd-interactive',
-              alt: 'Interactive Force Density presentations (5 clickable decks) displayed beside a large clickable laptop.',
-              interactiveDrawing: {
-                methodTitle: 'FD · Interactive Drawings',
-                methodSub: '5 decks',
-                presentations: [
-                  { title: 'Static Equilibrium (Cosines)', url: 'https://petrasvestartas.github.io/session/?stage=equilibrium' },
-                  { title: 'Single-Node & 5-Node Equations', url: 'https://petrasvestartas.github.io/session/?stage=force-density', active: true },
-                  { title: 'Force Density Matrices', url: 'https://petrasvestartas.github.io/session/?stage=force-density-matrices' },
-                  { title: 'Jacobian & Matrix Derivation', url: 'https://petrasvestartas.github.io/session/?stage=force-density-derivation' },
-                  { title: 'Materialization & Cut Lengths', url: 'https://petrasvestartas.github.io/session/?stage=force-density-materialization' },
-                ],
-                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                gif: 'presentations/mcp/fd-interactive.gif?v=1',
-                url: 'https://petrasvestartas.github.io/session/?stage=force-density',
-                hint: 'Click to open FD interactive viewer ↗',
-              },
-            },
-            {
               key: 'fd-topologies',
               alt: 'Topologies form found with force densities in COMPAS FormFinder: a hypar, a conical net, a wave, hanging catenary cables, a corrugated catenary arch, and a shell found with curve constraints.',
               gallery: {
@@ -400,14 +381,15 @@ slides:
             },
             {
               key: 'knitcandela',
-              alt: 'KnitCandela, Mexico City, 2018: the cable net and knitted textile prestressed in a frame, and the finished shell.',
+              alt: 'KnitCandela, Mexico City, 2018: the tensioned cable net and knitted textile formwork on minimal scaffolding, the finished shell in the MUAC courtyard, and a top view showing its radial symmetry.',
               gallery: {
                 title: 'KnitCandela, Mexico City, 2018',
                 items: [
-                  { image: 'presentations/fd/knitcandela/frame.jpg', width: 778, height: 565, caption: 'Cable net and knitted formwork' },
-                  { image: 'presentations/fd/knitcandela/photo.jpg', width: 1846, height: 1007, caption: 'Finished shell' },
+                  { image: 'presentations/fd/knitcandela/formwork.jpg', width: 1845, height: 1059, caption: 'Cable net and knitted formwork' },
+                  { image: 'presentations/fd/knitcandela/shell.jpg', width: 1893, height: 1896, caption: 'Finished shell' },
+                  { image: 'presentations/fd/knitcandela/top-view.jpg', width: 1314, height: 747, caption: 'Top view' },
                 ],
-                credit: 'Popescu et al., Structures, 2021: Figs. 6 and 15 (photo Angelica Ibarra).',
+                credit: 'Popescu et al., Structures, 2021: Fig. 14 (photo Maria Verhulst). Popescu et al., FABRICATE 2020: Figs. 1 and 10 (top view, photo Leo Bieling).',
               },
             },
             {
@@ -426,6 +408,7 @@ slides:
                     { title: 'Structural design of the flexibly formed, mesh reinforced concrete sandwich shell roof of NEST HiLo', source: 'Veenendaal et al., Journal of the IASS, 2017', url: 'library.html#/b/brg-publications/papers/paper-2017-veenendaal-structural-design-of-the-flexibly-formed-mesh-reinforced-con/paper.md' },
                     { title: 'A cable net and fabric formwork system for the construction of concrete shells: a full scale prototype', source: 'Méndez Echenagucia et al., Structures, 2019', url: 'library.html#/b/brg-publications/papers/paper-2019-mendez-echenagucia-a-cable-net-and-fabric-formwork-system-for-the-construction/paper.md' },
                     { title: 'Structural design, digital fabrication and construction of the KnitCandela shell', source: 'Popescu et al., Structures, 2021', url: 'library.html#/b/brg-publications/papers/paper-2021-popescu-structural-design-digital-fabrication-and-construction-of-th/paper.md' },
+                    { title: 'KnitCandela: challenging the construction, logistics, waste and economy of concrete shell formworks', source: 'Popescu et al., FABRICATE, 2020', url: 'library.html#/b/brg-publications/papers/paper-2020-popescu-knitcandela-challenging-the-construction-logistics-waste-and/paper.md' },
                   ] },
                   { title: 'Manual & code', items: [
                     { title: 'COMPAS FormFinder manual (gitbook)', source: 'Block Research Group', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
@@ -436,6 +419,32 @@ slides:
             },
           ],
         },
+        presentations: [
+          {
+            label: 'Force density method, interactive',
+            slides: [
+                {
+                  key: 'fd-interactive',
+                  alt: 'Interactive Force Density presentations (5 clickable decks) displayed beside a large clickable laptop.',
+                  interactiveDrawing: {
+                    methodTitle: 'FD · Interactive Drawings',
+                    methodSub: '5 decks',
+                    presentations: [
+                      { title: 'Static Equilibrium (Cosines)', url: 'https://petrasvestartas.github.io/session/?stage=equilibrium' },
+                      { title: 'Single-Node & 5-Node Equations', url: 'https://petrasvestartas.github.io/session/?stage=force-density', active: true },
+                      { title: 'Force Density Matrices', url: 'https://petrasvestartas.github.io/session/?stage=force-density-matrices' },
+                      { title: 'Jacobian & Matrix Derivation', url: 'https://petrasvestartas.github.io/session/?stage=force-density-derivation' },
+                      { title: 'Materialization & Cut Lengths', url: 'https://petrasvestartas.github.io/session/?stage=force-density-materialization' },
+                    ],
+                    laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                    gif: 'presentations/mcp/fd-interactive.gif?v=1',
+                    url: 'https://petrasvestartas.github.io/session/?stage=force-density',
+                    hint: 'Click to open FD interactive viewer ↗',
+                  },
+                },
+            ],
+          },
+        ],
         items: [
           'Force density method, Schek 1974: force-length ratios',
           'Boundary conditions and constraints',
