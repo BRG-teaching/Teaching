@@ -936,31 +936,16 @@ slides:
             slides: [
               {
                 key: 'striatus-intro',
-                alt: 'The Striatus bridge in the Giardini della Marinaressa in Venice: a grey arched footbridge of 3D-printed concrete blocks with wooden steps, among trees.',
-                caseStudy: {
-                  image: 'presentations/striatus/striatus-bridge.jpg',
-                  imageAlt: 'Striatus: a light grey 3D-printed concrete arch bridge with leaning balustrade arches, standing on a lawn in Venice.',
-                  credit: 'Striatus, Giardini della Marinaressa, Venice, 2021. Photo: Naaro. Dell’Endice et al. 2024, Fig. 3.',
-                  title: 'The Striatus bridge',
-                  points: [
-                    'Venice 2021, Block Research Group and ZHA CODE, with incremental3D and Holcim',
-                    '53 dry-assembled, unreinforced 3D-printed concrete blocks, 16 m span',
-                    'Pure compression, form found with best-fit TNA; steel ties take the thrust',
-                  ],
-                },
-              },
-              {
-                key: 'striatus-history',
-                alt: 'Three compression-only structures of the Block Research Group: the Armadillo vault in stone, 2016, the Striatus bridge in printed concrete, 2021, and the Phoenix bridge, 2023.',
+                alt: 'Three compression-only structures of the Block Research Group: the Armadillo vault in cut stone, Venice 2016, the Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
                 gallery: {
-                  title: 'From stone to printed concrete',
+                  title: 'Striatus and Phoenix: unreinforced, dry-assembled, 3D-printed concrete',
                   items: [
                     { image: 'presentations/armadillo/armadillo-vault.jpg', width: 1625, height: 1040, caption: 'Armadillo vault, cut stone, Venice 2016' },
-                    { image: 'presentations/striatus/striatus-bridge.jpg', width: 2250, height: 1266, caption: 'Striatus, printed concrete, Venice 2021' },
-                    { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, recycled Striatus concrete, Lyon 2023' },
+                    { image: 'presentations/striatus/striatus-bridge.jpg', width: 2250, height: 1266, caption: 'Striatus, 53 printed blocks, 16 m span, steel ties, Venice 2021' },
+                    { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
                   ],
                   rows: [3],
-                  credit: 'Photos: Iwan Baan (Block et al. 2017, Fig. 1), Naaro (Dell’Endice et al. 2024, Fig. 3), Alessandro Dell’Endice.',
+                  credit: 'Block Research Group and ZHA CODE, with incremental3D and Holcim. Photos: Iwan Baan, Naaro, Alessandro Dell’Endice.',
                 },
               },
               {
@@ -993,15 +978,15 @@ slides:
               },
               {
                 key: 'striatus-tna-model',
-                alt: 'Our TNA rebuild of the Striatus deck in compas_viewer: the thrust network inside the grey as-built blocks, and the thrust network, form diagram and force diagram, every edge coloured by its horizontal force from 0 to 27.6 kN.',
+                alt: 'Our TNA rebuild of Striatus in compas_viewer: the thrust network, form diagram and force diagram coloured by horizontal force from 0 to 27.6 kN, and the 16 deck blocks cut from the deck as built above the same blocks rebuilt from the thrust network.',
                 gallery: {
-                  title: 'TNA rebuild: 0.11 m RMS from the deck as built',
+                  title: 'TNA rebuild: thrust network and blocks',
                   items: [
-                    { image: 'presentations/striatus/striatus-tna-blocks.png?v=2', width: 2575, height: 1192, caption: 'Thrust network inside the as-built blocks' },
-                    { image: 'presentations/striatus/striatus-tna-force.png?v=2', width: 1967, height: 791, caption: 'Thrust network, form diagram and force diagram, 0 to 27.6 kN' },
+                    { image: 'presentations/striatus/striatus-tna-force.png?v=2', width: 1967, height: 791, caption: 'Thrust network, form and force diagrams, 0 to 27.6 kN; 0.11 m RMS from the deck as built' },
+                    { image: 'presentations/striatus/striatus-blocks-rebuilt.png', width: 2175, height: 1184, caption: 'Deck blocks as built (top) and rebuilt from the thrust network (bottom), 0.135 m RMS' },
                   ],
-                  rows: [1, 1],
-                  credit: 'compas_tna, compas_viewer. Code: template_tiling, examples/striatus/01_tna_form_finding.py.',
+                  rows: [2],
+                  credit: 'compas_tna, compas_viewer. Code: template_tiling, examples/striatus/01_tna_form_finding.py and 02_blocks.py.',
                 },
               },
               {
@@ -1028,6 +1013,7 @@ slides:
                     { title: 'Striatus and Phoenix', items: [
                       { title: 'The Striatus bridge: computational design and robotic fabrication of an unreinforced, 3D-concrete-printed, masonry arch bridge', source: 'Bhooshan et al., 2022', url: 'library.html#/b/brg-publications/papers/paper-2022-bhooshan-the-striatus-bridge-computational-design-and-robotic-fabrica/paper.md' },
                       { title: 'Structural design and engineering of Striatus, an unreinforced 3D-concrete-printed masonry arch bridge', source: 'Dell’Endice et al., 2023', url: 'library.html#/b/brg-publications/papers/paper-2023-dell-endice-a-structural-design-and-engineering-of-striatus-an-unreinforce/paper.md' },
+                      { title: 'Equilibrium-aware shape design for concrete printing', source: 'Bhooshan et al., Design Modelling Symposium 2017', url: 'library.html#/b/brg-publications/papers/paper-2018-bhooshan-equilibrium-aware-shape-design-for-concrete-printing/paper.md' },
                       { title: 'The Phoenix bridge: improving circularity of 3D-concrete-printed unreinforced masonry structures', source: 'Dell’Endice et al., 2024', url: 'library.html#/b/brg-publications/papers/paper-2024-dellendice-the-phoenix-bridge-improving-circularity-of-3d-concrete-prin/paper.md' },
                     ] },
                     { title: 'Thrust Network Analysis', items: [
