@@ -337,27 +337,49 @@ slides:
               },
             },
             {
-              key: 'hilo-net',
-              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, and the cable net of its formwork rebuilt with compas_fd from the HiLo CAD model, every cable coloured by its force.',
+              key: 'hilo',
+              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building.',
               gallery: {
                 title: 'HiLo, NEST, Dübendorf, 2021',
                 items: [
                   { image: 'presentations/fd/hilo/finished.jpg', width: 2048, height: 1152, caption: 'Finished unit' },
-                  { image: 'presentations/fd/hilo/fd-scheme.png?v=3', width: 2069, height: 1221, caption: 'compas_fd: 0.9 to 108 kN' },
                 ],
                 credit: 'Photo: Roman Keller',
               },
             },
             {
+              key: 'hilo-net',
+              alt: 'HiLo form finding with compas_fd. Input: the plan of the cable net, every segment coloured by its force density from 0.5 to 300 kN/m, and the 198 anchors in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
+              gallery: {
+                title: 'HiLo form finding',
+                items: [
+                  { image: 'presentations/fd/hilo/fd-input.png', width: 2206, height: 1059, caption: 'Input: q 0.5 to 300 kN/m' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png?v=3', width: 2069, height: 1221, caption: 'Output: 0.9 to 108 kN' },
+                ],
+                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
+              },
+            },
+            {
               key: 'knitcandela',
-              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard, and its cable net rebuilt with compas_fd, every cable coloured by its force.',
+              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard.',
               gallery: {
                 title: 'KnitCandela, Mexico City, 2018',
                 items: [
                   { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
-                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=2', width: 1988, height: 1532, caption: 'compas_fd: 0.1 to 1.1 kN' },
                 ],
                 credit: 'Photo: Angelica Ibarra',
+              },
+            },
+            {
+              key: 'knitcandela-net',
+              alt: 'KnitCandela form finding with compas_fd. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
+              gallery: {
+                title: 'KnitCandela form finding',
+                items: [
+                  { image: 'presentations/fd/knitcandela/fd-input.png', width: 1988, height: 1532, caption: 'Input: q 0.5 and 3 kN/m' },
+                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=2', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
+                ],
+                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
               },
             },
             {
