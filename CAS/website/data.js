@@ -409,7 +409,7 @@ slides:
                   { image: 'presentations/fd/prototypes/knitcandela-2018.jpg', width: 677, height: 370, caption: 'KnitCandela, cable net and knitted formwork, Mexico City, 2018' },
                   { image: 'presentations/fd/prototypes/hilo-roof-2021.jpg', width: 467, height: 316, caption: 'HiLo roof on NEST, Dübendorf, 2021' },
                 ],
-                credit: 'Veenendaal and Block 2014, Fig. 15. COMPAS FormFinder manual. Méndez Echenagucia et al. 2019, Fig. 14. Popescu et al. 2021. Van Mele et al. 2021, photo Juney Lee.',
+                credit: 'Veenendaal and Block 2014, Fig. 15. COMPAS FormFinder manual. Méndez Echenagucia et al. 2019, Fig. 14. Popescu et al. 2021, Fig. 15, photo Angelica Ibarra. Van Mele et al. 2021, photo Juney Lee.',
               },
             },
             {
@@ -472,11 +472,11 @@ slides:
                 title: 'KnitCandela: a cable net and a knitted formwork',
                 items: [
                   { image: 'presentations/fd/knitcandela/plan.jpg', width: 673, height: 282, caption: 'Plan and elevation, 50 m2 waffle shell' },
-                  { image: 'presentations/fd/knitcandela/cable-net.jpg', width: 286, height: 208, caption: 'Cable net in its timber frame' },
-                  { image: 'presentations/fd/knitcandela/construction.jpg', width: 692, height: 511, caption: 'Net tensioned, textile on, concrete applied' },
+                  { image: 'presentations/fd/knitcandela/cable-net.jpg', width: 286, height: 208, caption: 'Net and textile prestressed in a steel and timber frame' },
+                  { image: 'presentations/fd/knitcandela/construction.jpg', width: 692, height: 511, caption: 'Net and textile hoisted and tensioned in the frame' },
                   { image: 'presentations/fd/knitcandela/knitcandela.jpg', width: 677, height: 370, caption: 'KnitCandela, MUAC, Mexico City, 2018' },
                 ],
-                credit: 'Popescu et al., Structures, 2021, Figs. 1 and 6 and photographs. Net form found with force densities in COMPAS.',
+                credit: 'Popescu et al., Structures, 2021, Figs. 1, 6, 12 and 15, photo Angelica Ibarra. The net was form found with force densities in COMPAS.',
               },
             },
             {
