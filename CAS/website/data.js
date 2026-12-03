@@ -702,11 +702,11 @@ slides:
             },
             {
               key: 'gif-sdf-sources-sweep',
-              alt: 'Animated sweep of Signed Distance and Signed Heat source placements on the two-lobed MADA shell: single west wall, single foot, dual south feet, all five supports (global Signed Heat), skylight opening rims, partitioned 5-support Voronoi fans, sharp 4-arm guides, and C2 vector-diffused 4-arm guides.',
+              alt: 'Animated sweep of the course source on the two-lobed MADA shell: west wall, one foot, both south feet, all five feet, the skylight rims, one fan per foot, and four arm edges sharp and smoothed. Flat 140 x 65 x 20 mm tiles follow the courses, laid past the outline and cut at it and at the floor.',
               step: {
-                title: 'Animated source sensitivity (Signed Distance & Signed Heat) — boundary guides, seams & C2 eikonal smoothing',
-                image: 'presentations/tna/catalan/21_gif_sdf_sources_sweep.gif?v=18',
-                link: { label: 'signed_distance.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/signed_distance.py' },
+                title: 'Animated sweep — where the courses start, flat tiles cut at the outline and the floor',
+                image: 'presentations/tna/catalan/21_gif_sdf_sources_sweep.gif?v=20',
+                link: { label: 'generate_parameter_gifs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/generate_parameter_gifs.py' },
               },
             },
             {
