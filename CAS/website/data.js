@@ -682,10 +682,10 @@ slides:
             },
             {
               key: 'mada-brick-matching',
-              alt: 'The top layer of the MADA vault in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; every tile that crosses the outline or an opening is cut exactly at it.',
+              alt: 'The top layer of the MADA vault in flat 240 x 115 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; every tile rests on its own bed, every tile that crosses the outline, an opening or a valley is cut exactly at it, and no two tiles touch.',
               step: {
                 title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
-                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=26',
+                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=27',
                 link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
               },
             },
@@ -735,11 +735,11 @@ slides:
             },
             {
               key: 'movie-mada-brick-matching',
-              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints turns once around. Every 2.5 seconds Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, cut exactly at the outline and the openings. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
+              alt: 'Video: the MADA top layer in flat 240 x 115 x 20 mm tiles with 6 mm joints turns slowly across its front. Every second Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, cut exactly at the outline, the openings and the valleys, no two touching. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
               step: {
-                title: 'Twelve random starts — the bond rearranges, the tile stays the same',
-                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=26',
-                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=26',
+                title: 'Twenty-four random starts — the bond rearranges, the tile stays the same',
+                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=27',
+                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=27',
                 link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
               },
             },
