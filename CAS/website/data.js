@@ -791,6 +791,66 @@ slides:
         },
         presentations: [
           {
+            label: 'Thrust Network Analysis presentation',
+            slides: [
+              {
+                key: 'tna-interactive',
+                alt: 'Interactive Thrust Network Analysis presentations (5 clickable decks) displayed beside a large clickable laptop.',
+                interactiveDrawing: {
+                  methodTitle: 'TNA · Interactive Drawings',
+                  methodSub: '5 decks',
+                  presentations: [
+                    { title: 'Single-Node Thrust Equilibrium', url: 'https://petrasvestartas.github.io/session/?stage=thrust-network_analysis_one_node' },
+                    { title: 'Horizontal Equilibrium (Γ & Γ*)', url: 'https://petrasvestartas.github.io/session/?stage=thrust-network_analysis_horizontal_equilibrium', active: true },
+                    { title: 'Five Horizontal Equilibrium Methods', url: 'https://petrasvestartas.github.io/session/?stage=thrust-network_analysis_horizontal_methods' },
+                    { title: 'Vertical Equilibrium & Heights', url: 'https://petrasvestartas.github.io/session/?stage=thrust-network_analysis_vertical_equilibrium' },
+                    { title: 'Compression Plans & 3D Vaults', url: 'https://petrasvestartas.github.io/session/?stage=thrust-network_analysis_geometries' },
+                  ],
+                  laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                  gif: 'presentations/mcp/tna-interactive.gif?v=1',
+                  url: 'https://petrasvestartas.github.io/session/?stage=thrust-network_analysis_horizontal_equilibrium',
+                  hint: 'Click to open TNA interactive viewer ↗',
+                },
+              },
+              {
+                key: 'tna-diagrams',
+                alt: 'Thrust Network Analysis: a thrust network above its form diagram beside the reciprocal force diagram; thrust lines of least and greatest thrust in an arch and in a cross vault.',
+                gallery: {
+                  title: 'Form and force diagrams',
+                  items: [
+                    { image: 'presentations/armadillo/tna-form-force-thrust.jpg', width: 899, height: 416, caption: 'Thrust network G, form diagram Γ, force diagram Γ*' },
+                    { image: 'presentations/armadillo/tno-arch.jpg', width: 2778, height: 1232, caption: 'Arch: least and greatest thrust' },
+                    { image: 'presentations/armadillo/tno-cross-vault.jpg', width: 4718, height: 1990, caption: 'Cross vault: least and greatest thrust' },
+                  ],
+                  rows: [1, 2],
+                  credit: 'compas_tna documentation, Block Research Group. compas_tno documentation, Maia Avelino.',
+                },
+              },
+              {
+                key: 'tna-references',
+                alt: 'References: the book chapter, papers and code of Thrust Network Analysis, each a link.',
+                references: {
+                  title: 'References',
+                  groups: [
+                    { title: 'Book', items: [
+                      { title: 'Shell Structures for Architecture, ch. 7: Thrust network analysis', source: 'Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz/04-thrust-network-analysis.md' },
+                    ] },
+                    { title: 'Thrust Network Analysis', items: [
+                      { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
+                      { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
+                      { title: 'Best-fit Thrust Network Analysis', source: 'Van Mele et al., 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-van-mele-best-fit-thrust-network-analysis-rationalization-of-freeform/paper.md' },
+                      { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
+                    ] },
+                    { title: 'Code', items: [
+                      { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                      { title: 'compas_tno', source: 'Maia Avelino, Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tno' },
+                    ] },
+                  ],
+                },
+              },
+            ],
+          },
+          {
             label: 'Armadillo vault presentation',
             slides: [
               {
@@ -838,22 +898,8 @@ slides:
                 },
               },
               {
-                key: 'armadillo-tna',
-                alt: 'Thrust Network Analysis: a thrust network above its form diagram beside the reciprocal force diagram; thrust lines of least and greatest thrust in an arch and in a cross vault.',
-                gallery: {
-                  title: 'Form and force diagrams',
-                  items: [
-                    { image: 'presentations/armadillo/tna-form-force-thrust.jpg', width: 899, height: 416, caption: 'Thrust network G, form diagram Γ, force diagram Γ*' },
-                    { image: 'presentations/armadillo/tno-arch.jpg', width: 2778, height: 1232, caption: 'Arch: least and greatest thrust' },
-                    { image: 'presentations/armadillo/tno-cross-vault.jpg', width: 4718, height: 1990, caption: 'Cross vault: least and greatest thrust' },
-                  ],
-                  rows: [1, 2],
-                  credit: 'compas_tna documentation, Block Research Group. compas_tno documentation, Maia Avelino.',
-                },
-              },
-              {
                 key: 'armadillo-references',
-                alt: 'References: books, papers and code on cut-stone vaults, Thrust Network Analysis and the Armadillo vault, each a link.',
+                alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
                 references: {
                   title: 'References',
                   groups: [
@@ -861,13 +907,6 @@ slides:
                       { title: 'Beyond Bending: reimagining compression shells', source: 'Block, Van Mele, Rippmann, Paulson, 2017', url: 'library.html#/b/beyond-bending-block' },
                       { title: 'Solution graphique … sur la stabilité des voûtes', source: 'Poncelet, 1835', url: 'library.html#/b/stability-of-vaults-poncelet' },
                       { title: 'La statique graphique, part IV: masonry structures', source: 'Lévy, 1888', url: 'library.html#/b/graphic-statics-levy-part-4' },
-                      { title: 'Shell Structures for Architecture, ch. 7: Thrust network analysis', source: 'Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz/04-thrust-network-analysis.md' },
-                    ] },
-                    { title: 'Thrust Network Analysis', items: [
-                      { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
-                      { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
-                      { title: 'Best-fit Thrust Network Analysis', source: 'Van Mele et al., 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-van-mele-best-fit-thrust-network-analysis-rationalization-of-freeform/paper.md' },
-                      { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
                     ] },
                     { title: 'The Armadillo vault', items: [
                       { title: 'The Armadillo vault: computational design and digital fabrication of a freeform stone shell', source: 'Rippmann et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-rippmann-the-armadillo-vault-computational-design-and-digital-fabrica/paper.md' },
@@ -881,10 +920,6 @@ slides:
                       { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
                       { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
                       { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
-                    ] },
-                    { title: 'Code', items: [
-                      { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
-                      { title: 'compas_tno', source: 'Maia Avelino, Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tno' },
                     ] },
                   ],
                 },
