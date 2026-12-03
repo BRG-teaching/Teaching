@@ -349,12 +349,12 @@ slides:
             },
             {
               key: 'hilo-net',
-              alt: 'HiLo form finding with compas_fd. Input: the plan of the cable net, every segment coloured by its force density from 0.5 to 300 kN/m, and the 198 anchors in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
+              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: the net in plan, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
               gallery: {
                 title: 'HiLo form finding',
                 items: [
-                  { image: 'presentations/fd/hilo/fd-input.png', width: 2206, height: 1059, caption: 'Input: q 0.5 to 300 kN/m' },
-                  { image: 'presentations/fd/hilo/fd-scheme.png?v=3', width: 2069, height: 1221, caption: 'Output: 0.9 to 108 kN' },
+                  { image: 'presentations/fd/hilo/fd-input.png?v=2', width: 2206, height: 1059, caption: 'Input: q 0.5 to 300 kN/m' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
                 ],
                 credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
               },
@@ -372,12 +372,12 @@ slides:
             },
             {
               key: 'knitcandela-net',
-              alt: 'KnitCandela form finding with compas_fd. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
+              alt: 'KnitCandela form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
               gallery: {
                 title: 'KnitCandela form finding',
                 items: [
-                  { image: 'presentations/fd/knitcandela/fd-input.png', width: 1988, height: 1532, caption: 'Input: q 0.5 and 3 kN/m' },
-                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=2', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
+                  { image: 'presentations/fd/knitcandela/fd-input.png?v=2', width: 1988, height: 1532, caption: 'Input: q 0.5 and 3 kN/m' },
+                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=3', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
                 ],
                 credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
               },
