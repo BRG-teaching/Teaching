@@ -591,7 +591,7 @@ slides:
               alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
               step: {
                 title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
-                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=16',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=17',
               },
             },
             {
