@@ -888,6 +888,15 @@ slides:
                 },
               },
               {
+                key: 'armadillo-stones',
+                alt: 'The 399 as-built limestone voussoirs of the Armadillo vault in grey, loaded in compas_viewer from the compas_dem example.',
+                step: {
+                  title: 'The 399 as-built stones in compas_viewer',
+                  image: 'presentations/armadillo/armadillo-stones.jpg',
+                  link: { label: 'dem_armadillo.py', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
+                },
+              },
+              {
                 key: 'armadillo-references',
                 alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
                 references: {
@@ -915,6 +924,7 @@ slides:
                       { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                       { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
+                      { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
                     ] },
                   ],
                 },
