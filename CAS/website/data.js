@@ -935,17 +935,17 @@ slides:
               },
               {
                 key: 'armadillo-geometry',
-                alt: 'The geometry of the Armadillo vault as built: plan, section, the thrust at its four supports, and the steel footings that raise and tie it.',
+                alt: 'The Armadillo vault as built: plan, section, the steel ties that take its thrust, and the levelled grout bed under its steel supports.',
                 gallery: {
                   title: 'Geometry',
                   items: [
                     { image: 'presentations/armadillo/armadillo-plan.jpg', width: 1028, height: 813, caption: 'Plan' },
-                    { image: 'presentations/armadillo/armadillo-reactions.jpg', width: 693, height: 284, caption: 'As built: thrust at the four supports A to D' },
+                    { image: 'presentations/armadillo/armadillo-ties.jpg', width: 1064, height: 910, caption: 'Steel ties (red) and inner triangle (green) take the thrust' },
                     { image: 'presentations/armadillo/armadillo-section.jpg', width: 1045, height: 720, caption: 'Section' },
-                    { image: 'presentations/armadillo/armadillo-footings.jpg', width: 1040, height: 460, caption: 'Steel footings raise the springings; ties take the thrust' },
+                    { image: 'presentations/armadillo/armadillo-levelled-supports.jpg', width: 1063, height: 495, caption: 'Shims and grout level the floor under the steel supports' },
                   ],
                   rows: [2, 2],
-                  credit: 'Block et al. 2018, Figs. 2 and 3. Van Mele et al. 2016, Fig. 5. Block et al. 2017, Fig. 2, photo: Anna Maragkoudaki.',
+                  credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, 2018, Figs. 2, 3, 14 and 19.',
                 },
               },
               {
