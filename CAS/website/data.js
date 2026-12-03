@@ -666,12 +666,12 @@ slides:
               },
             },
             {
-              key: 'chayou-tiling-pattern',
-              alt: 'Chaoyu Du (IASS 2023) MILP optimal brick-pairing and template-tiling on freeform QuadriFlow shell: recovered 411-quad shell, MILP max-coverage (205 bricks + 1 half-brick), MILP running bond on DR shell (0 interior cuts), MILP herringbone on DR shell (0 interior cuts), geodesic stretcher courses, and C++23 Chebyshev stereotomy.',
+              key: 'mada-brick-matching',
+              alt: 'The top layer of the MADA vault as bricks matched on a quad mesh: the layer surface grown past its outline, remeshed at 73 mm by Instant Meshes, neighbouring quads paired into bricks by an integer program (terracotta), unpaired quads as half bats (sand) and closers (blue), every cell cut exactly at the outline and the openings.',
               step: {
-                title: 'MILP optimal brick-pairing (Du, Van Mele & Block, 2023) — QuadriFlow shell, running bond & herringbone',
-                image: 'presentations/tna/catalan/18_chayou_tiling_pattern.jpg?v=18',
-                link: { label: '01_chayou_tiling_pattern_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/chayou_pattern/01_chayou_tiling_pattern_gallery.py' },
+                title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
+                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=19',
+                link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
               },
             },
             {
@@ -719,12 +719,12 @@ slides:
               },
             },
             {
-              key: 'gif-essential-masonry-milp-params',
-              alt: 'Animated sweep of essential discrete and multi-layer masonry parameters: force-density Dynamic Relaxation inflation pressure and MILP pairing mode on Chaoyu QuadriFlow shell, quad cell resolution and flush boundary clipping on Rhino funnel vault, and 3-wythe Catalan assembly sequence.',
+              key: 'gif-mada-remeshing-sweep',
+              alt: 'Animation: the remeshing size swept from 70 to 76 mm and the brick matching run again for every size; the whole bond of the MADA top layer rearranges while the outline cut stays clean.',
               step: {
-                title: 'Animated masonry & MILP sensitivity — DR funicular pressure, pairing mode, quad scale & 3-wythe assembly',
-                image: 'presentations/tna/catalan/23_gif_essential_masonry_milp_params.gif?v=18',
-                link: { label: 'milp_pairing.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/chayou_pattern/milp_pairing.py' },
+                title: 'Remeshing size swept — the bond rearranges, the edges stay cut',
+                image: 'presentations/tna/catalan/23_gif_mada_remeshing_sweep.gif?v=19',
+                link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
               },
             },
             {
