@@ -1035,7 +1035,7 @@ slides:
                   title: 'TNA rebuild: thrust network and blocks',
                   items: [
                     { image: 'presentations/striatus/striatus-tna-force.png?v=3', width: 1825, height: 717, caption: 'As-built plan: thrust network, form and force diagrams, 0.11 m RMS from the deck as built' },
-                    { image: 'presentations/striatus/striatus-blocks-rebuilt.png?v=2', width: 2522, height: 1606, caption: 'Deck and balustrade blocks as built (top) and rebuilt on the thrust network (bottom), 0.13 m RMS' },
+                    { image: 'presentations/striatus/striatus-blocks-rebuilt.png?v=3', width: 2522, height: 1606, caption: 'The 53 printed blocks, 16 deck and 37 balustrade, as built (top) and rebuilt on the thrust network (bottom), 0.13 m RMS' },
                   ],
                   rows: [2],
                   credit: 'compas_tna, compas_viewer. Code: template_tiling, examples/striatus/01_tna_form_finding.py and 02_blocks.py.',
