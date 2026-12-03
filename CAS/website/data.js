@@ -893,11 +893,11 @@ slides:
             slides: [
               {
                 key: 'armadillo-intro',
-                alt: 'The Armadillo vault, a thin cut-stone shell between the brick columns of the Corderie dell’Arsenale in Venice.',
+                alt: 'The Armadillo vault under assembly: limestone voussoirs laid on falsework between the brick columns of the Corderie dell’Arsenale in Venice.',
                 caseStudy: {
-                  image: 'presentations/armadillo/armadillo-vault.jpg',
-                  imageAlt: 'The Armadillo vault: a pale limestone shell springing between old brick columns, with visitors walking under it.',
-                  credit: 'Armadillo vault, Venice Architecture Biennale, 2016. Photo: Iwan Baan. Block et al. 2017, Fig. 1.',
+                  image: 'presentations/armadillo/armadillo-assembly.jpg',
+                  imageAlt: 'Masons in hard hats placing limestone voussoirs on the timber falsework of the Armadillo vault, between brick columns.',
+                  credit: 'Armadillo vault under assembly on falsework, Venice, 2016. Block Research Group.',
                   title: 'The Armadillo vault',
                   points: [
                     'Venice Biennale 2016, Block Research Group',
