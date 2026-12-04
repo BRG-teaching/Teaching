@@ -1023,10 +1023,10 @@ slides:
               },
               {
                 key: 'armadillo-discretization-rhinovault',
-                alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Courses run across the force, each cut into blocks staggered against its neighbours, all in grey.',
+                alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
                 step: {
-                  title: 'Tiling 1 on RhinoVAULT vaults: courses → staggered voussoirs',
-                  image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=1',
+                  title: 'Tiling 1 on RhinoVAULT vaults: smooth courses → staggered voussoirs',
+                  image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=2',
                   link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
                 },
               },
