@@ -530,7 +530,7 @@ slides:
           slides: [
             {
               key: 'mada-ribbed-tile-vault',
-              alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, projection of the thrust network for the falsework, rib and fill surfaces, course fields, surface striping and tiling in flat tile layers.',
+              alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, form diagram creation with ribs straight in plan, projection of the thrust network for the falsework, rib and fill surfaces, surface striping, tiling in crossing flat tile layers, and the construction sequence.',
               caseStudy: {
                 image: 'presentations/tna/mada-vault.jpg',
                 imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
@@ -538,12 +538,13 @@ slides:
                 title: 'GOALS (what we learn)',
                 numbered: true,
                 points: [
-                  'Thrust Network Analysis: the compression-only form',
-                  'Projection of the thrust network for the falsework',
+                  'Thrust Network Analysis: form and force diagrams, a compression-only form',
+                  'Form diagram creation: ribs straight in plan, quad patches between them',
+                  'Projection of the thrust network for the falsework: stud walls under the ribs only',
                   'Rib and fill surfaces from the network',
-                  'Course fields on the surfaces',
-                  'Surface striping: courses one tile wide',
-                  'Tiling: flat tile layers, cut at the outline, no collisions',
+                  'Surface striping: course fields, courses one tile wide',
+                  'Tiling: flat tile layers crossing each other, cut at the outline',
+                  'Construction sequence: ribs on the falsework, fills without formwork, decentring',
                 ],
               },
             },
