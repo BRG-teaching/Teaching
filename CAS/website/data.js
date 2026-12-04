@@ -1136,6 +1136,18 @@ slides:
                 },
               },
               {
+                key: 'striatus-skeleton-topologies',
+                alt: 'Six thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X and a six-armed star, an H, and rings of three and four lines around an opening.',
+                gallery: {
+                  title: 'Other topologies from a skeleton',
+                  rows: [1],
+                  items: [
+                    { image: 'presentations/striatus/striatus-skeleton-topologies.png', width: 2422, height: 964, caption: 'Top: Y, X, star (one branch). Bottom: H (two branches), rings of three and four lines (an opening). Leaves become feet, loops become openings; same pipeline and 2.2 m rise as Striatus' },
+                  ],
+                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
+                },
+              },
+              {
                 key: 'striatus-references',
                 alt: 'References: papers on Striatus and Phoenix, the TNA book chapter, and the code, each a link.',
                 references: {
