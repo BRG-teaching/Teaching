@@ -984,11 +984,11 @@ slides:
               },
               {
                 key: 'armadillo-discretization-rhinovault',
-                alt: 'The same discretization on five form-found vaults from the RhinoVAULT manual (cross vault, fan vault, pillow vault, holes, funnel shell): strip ends in red and course lines on the thrust surface above, staggered voussoirs in grey below.',
+                alt: 'The same discretization on five vaults: a square vault on four corners and a column, a hall with two oculi, a pentagon with an oculus and a three-legged vault, all laid out by compas_singular and form found with compas_tna, and the Calgary 2025 workshop vault from the RhinoVAULT manual. Above: layout lines in red and bed joints on the thrust network; below: staggered voussoirs in grey.',
                 step: {
-                  title: 'Same method on RhinoVAULT examples: cross, fan, pillow, holes, funnel',
-                  image: 'presentations/armadillo/rhinovault-examples-voussoirs.jpg?v=1',
-                  link: { label: '08_courses_on_rhinovault_examples.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/08_courses_on_rhinovault_examples.py' },
+                  title: 'Same method on new topologies: compas_singular layouts and the Calgary vault',
+                  image: 'presentations/armadillo/compas-singular-vaults-voussoirs.jpg?v=1',
+                  link: { label: '09_courses_on_compas_singular_layouts.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/09_courses_on_compas_singular_layouts.py' },
                 },
               },
               {
@@ -1019,6 +1019,8 @@ slides:
                       { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
                       { title: 'Courses and voussoirs on RhinoVAULT examples', source: '08_courses_on_rhinovault_examples.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/08_courses_on_rhinovault_examples.py' },
                       { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
+                      { title: 'Courses and voussoirs on compas_singular layouts and the Calgary vault', source: '09_courses_on_compas_singular_layouts.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/09_courses_on_compas_singular_layouts.py' },
+                      { title: 'compas_singular (fork)', source: 'Oval, topology finding of patterns, GitHub', url: 'https://github.com/petrasvestartas/compas_singular' },
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                       { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
                       { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
