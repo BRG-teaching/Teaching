@@ -357,38 +357,41 @@ slides:
             },
             {
               key: 'fd-ratios',
-              alt: 'Force density method, one diagonal cable net on four corners, two high and two low, drawn as a mesh with its visible cables coloured by force (blue low, red high). Left: boundary cables five times the force density of the net, a wide saddle. Right: boundary cables half the force density of the net, the net pulled to the diagonal between the high corners. After Linkwitz 2014, Fig. 6.6.',
+              alt: 'The Hypar of the COMPAS FormFinder manual: a 10 by 10 mesh grid on its four corners, two of them raised, drawn as a mesh with its visible cables coloured by force (blue low, red high). Left: boundary edges with five times the force density of the net, stiff edge cables and a wide saddle. Right: boundary edges with half the force density of the net, the edges pulled in towards the diagonal.',
               gallery: {
-                title: 'Force density ratios',
+                title: 'Hypar: edge cables',
                 items: [
-                  { image: 'presentations/fd/basics/ratio-5-1.png', width: 2020, height: 1340, caption: 'Edge : net 5 : 1' },
-                  { image: 'presentations/fd/basics/ratio-1-2.png', width: 2020, height: 1340, caption: 'Edge : net 1 : 2' },
+                  { image: 'presentations/fd/basics/hypar-q-5.png', width: 2020, height: 1340, caption: 'Edge q x 5' },
+                  { image: 'presentations/fd/basics/hypar-q-05.png', width: 2020, height: 1340, caption: 'Edge q x 0.5' },
                 ],
-                credit: 'After Linkwitz 2014, Fig. 6.6',
+                credit: 'FormFinder Hypar; Linkwitz 2014, Fig. 6.6',
               },
             },
             {
               key: 'fd-loads',
-              alt: 'The same diagonal net with edge to net force density 5 : 1, coloured by force. Left: no load, an anticlastic saddle. Right: the same upward load on every free node, the net bulges into a synclastic dome, which read upside down is a compression shell. After Linkwitz 2014, Fig. 6.7.',
+              alt: 'The same Hypar with edge cables q x 5, coloured by force. Left: no load, an anticlastic saddle. Right: the same upward load on every free node, the net bulges into a synclastic dome, which read upside down is a compression shell.',
               gallery: {
-                title: 'Saddle to dome',
+                title: 'Hypar: saddle to dome',
                 items: [
-                  { image: 'presentations/fd/basics/load-none.png', width: 1994, height: 1520, caption: 'No load' },
-                  { image: 'presentations/fd/basics/load-dome.png', width: 1994, height: 1520, caption: 'Load' },
+                  { image: 'presentations/fd/basics/hypar-no-load.png', width: 2020, height: 1470, caption: 'No load' },
+                  { image: 'presentations/fd/basics/hypar-load.png', width: 2020, height: 1470, caption: 'Load' },
                 ],
-                credit: 'After Linkwitz 2014, Fig. 6.7',
+                credit: 'FormFinder Hypar; Linkwitz 2014, Fig. 6.7',
               },
             },
             {
               key: 'fd-interpolated',
-              alt: 'A quad net over a 17 by 8 m plan held at ten anchors on its boundary, low and high in turn, coloured by force. Left: one force density for the whole net. Right: force densities spread over the net from five values by inverse distance weighting, as the HiLo net was steered by a few values: the same anchors, a different roof.',
+              alt: 'The Wave of the COMPAS FormFinder manual: a 20 by 20 mesh grid on ten anchors, low and high in turn on two opposite sides, coloured by force. Left: one force density everywhere, no clear ridges and valleys. Middle: the five edge loops between opposite anchors q x 10, the ridge and valley wave of the manual. Right: force densities interpolated from five values over the whole net, as the HiLo net was steered by a few values.',
               gallery: {
-                title: 'Interpolated force densities',
+                title: 'Wave: force densities',
+                rows: [3],
+                phoneRows: [1, 1, 1],
                 items: [
-                  { image: 'presentations/fd/basics/q-uniform.png', width: 2136, height: 1623, caption: 'Uniform q' },
-                  { image: 'presentations/fd/basics/q-interpolated.png', width: 2136, height: 1623, caption: 'Interpolated q' },
+                  { image: 'presentations/fd/basics/wave-uniform.png', width: 2204, height: 1369, caption: 'Uniform q' },
+                  { image: 'presentations/fd/basics/wave-loops.png', width: 2204, height: 1369, caption: 'Edge loops q x 10' },
+                  { image: 'presentations/fd/basics/wave-interpolated.png', width: 2204, height: 1369, caption: 'Interpolated q' },
                 ],
-                credit: 'After Veenendaal, Bakker, Block 2017, Fig. 8',
+                credit: 'FormFinder Wave; Veenendaal, Bakker, Block 2017, Fig. 8',
               },
             },
             {
