@@ -974,6 +974,24 @@ slides:
                 },
               },
               {
+                key: 'armadillo-discretization',
+                alt: 'Discretization of the Armadillo thrust surface in three steps: a few given lines that bound the strips (red), course lines generated inside each strip as blends of its two ends (black), and the staggered voussoirs, all in grey.',
+                step: {
+                  title: 'Discretization: strips → course lines → staggered voussoirs',
+                  image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
+                  link: { label: '04_tessellation.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/04_tessellation.py' },
+                },
+              },
+              {
+                key: 'armadillo-discretization-rhinovault',
+                alt: 'The same discretization on five form-found vaults from the RhinoVAULT manual (cross vault, fan vault, pillow vault, holes, funnel shell): strip ends in red and course lines on the thrust surface above, staggered voussoirs in grey below.',
+                step: {
+                  title: 'Same method on RhinoVAULT examples: cross, fan, pillow, holes, funnel',
+                  image: 'presentations/armadillo/rhinovault-examples-voussoirs.jpg?v=1',
+                  link: { label: '08_courses_on_rhinovault_examples.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/08_courses_on_rhinovault_examples.py' },
+                },
+              },
+              {
                 key: 'armadillo-references',
                 alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
                 references: {
@@ -999,6 +1017,8 @@ slides:
                     ] },
                     { title: 'Code', items: [
                       { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
+                      { title: 'Courses and voussoirs on RhinoVAULT examples', source: '08_courses_on_rhinovault_examples.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/08_courses_on_rhinovault_examples.py' },
+                      { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                       { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
                       { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
