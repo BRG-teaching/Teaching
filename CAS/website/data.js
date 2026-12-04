@@ -375,6 +375,18 @@ slides:
               },
             },
             {
+              key: 'hilo-strips',
+              alt: 'HiLo membrane strips. Left: every patch of the net cut into strips one face wide along the cables that run into its support, 98 strips, in two alternating shades of the patch colour, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled, laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
+              gallery: {
+                title: 'HiLo membrane strips',
+                items: [
+                  { image: 'presentations/fd/hilo/strips-3d.png', width: 2152, height: 1275, caption: '98 strips' },
+                  { image: 'presentations/fd/hilo/strips-flat.png', width: 2152, height: 960, caption: 'Unrolled' },
+                ],
+                credit: 'After the HiLo roof membrane cutting pattern, 2021',
+              },
+            },
+            {
               key: 'hilo-construction',
               alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
               gallery: {
