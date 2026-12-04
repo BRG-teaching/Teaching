@@ -369,27 +369,27 @@ slides:
             },
             {
               key: 'hilo-pattern',
-              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one patch per support, bounded by the main ties of the spine between the five singular nodes and the high points. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
+              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one fan of straight strips per support, bounded by the main ties of the spine between the five singular nodes and the high points and, where the strips end, by short steps along the cables. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
               gallery: {
                 title: 'HiLo pattern',
                 rows: [3],
                 phoneRows: [1, 1, 1],
                 items: [
-                  { image: 'presentations/fd/hilo/pattern-patches.png', width: 2152, height: 1275, caption: 'Five patches' },
-                  { image: 'presentations/fd/hilo/pattern-coarse.png', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
-                  { image: 'presentations/fd/hilo/pattern-full.png', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
+                  { image: 'presentations/fd/hilo/pattern-patches.png?v=2', width: 2152, height: 1275, caption: 'Five patches' },
+                  { image: 'presentations/fd/hilo/pattern-coarse.png?v=2', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
+                  { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
                 ],
                 credit: 'After Veenendaal, Bakker, Block 2015',
               },
             },
             {
               key: 'hilo-strips',
-              alt: 'HiLo membrane strips. Left: every patch of the net cut into strips one face wide along the cables that run into its support, 98 strips, in two alternating shades of the patch colour, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled, laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
+              alt: 'HiLo membrane strips. Left: every patch of the net is a fan of straight strips one face wide that run out of its support, 95 strips with no pieces left over, in two alternating bright yellows, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled on its minimal triangulation, each quad split along its shorter diagonal and laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
               gallery: {
                 title: 'HiLo membrane strips',
                 items: [
-                  { image: 'presentations/fd/hilo/strips-3d.png', width: 2152, height: 1275, caption: '98 strips' },
-                  { image: 'presentations/fd/hilo/strips-flat.png', width: 2152, height: 960, caption: 'Unrolled' },
+                  { image: 'presentations/fd/hilo/strips-3d.png?v=2', width: 2152, height: 1275, caption: '95 strips' },
+                  { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
                 ],
                 credit: 'After the HiLo roof membrane cutting pattern, 2021',
               },
