@@ -606,7 +606,7 @@ slides:
               alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
               step: {
                 title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
-                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=20',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=21',
               },
             },
             {
@@ -614,7 +614,7 @@ slides:
               alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
               step: {
                 title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
-                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=19',
+                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=20',
               },
             },
             {
@@ -622,7 +622,7 @@ slides:
               alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
               step: {
                 title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
-                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=20',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=21',
               },
             },
             {
@@ -630,7 +630,7 @@ slides:
               alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
               step: {
                 title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
-                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=19',
+                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=20',
               },
             },
             {
@@ -647,7 +647,7 @@ slides:
               alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) flat 280 x 140 x 15 mm tiles, laid past the outline and cut at it.',
               step: {
                 title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
-                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=27',
+                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=28',
               },
             },
             {
