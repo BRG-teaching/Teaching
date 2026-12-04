@@ -356,6 +356,42 @@ slides:
               },
             },
             {
+              key: 'fd-ratios',
+              alt: 'Force density method, one diagonal cable net on four corners, two high and two low, drawn as a mesh with its visible cables coloured by force (blue low, red high). Left: boundary cables five times the force density of the net, a wide saddle. Right: boundary cables half the force density of the net, the net pulled to the diagonal between the high corners. After Linkwitz 2014, Fig. 6.6.',
+              gallery: {
+                title: 'Force density ratios',
+                items: [
+                  { image: 'presentations/fd/basics/ratio-5-1.png', width: 2020, height: 1340, caption: 'Edge : net 5 : 1' },
+                  { image: 'presentations/fd/basics/ratio-1-2.png', width: 2020, height: 1340, caption: 'Edge : net 1 : 2' },
+                ],
+                credit: 'After Linkwitz 2014, Fig. 6.6',
+              },
+            },
+            {
+              key: 'fd-loads',
+              alt: 'The same diagonal net with edge to net force density 5 : 1, coloured by force. Left: no load, an anticlastic saddle. Right: the same upward load on every free node, the net bulges into a synclastic dome, which read upside down is a compression shell. After Linkwitz 2014, Fig. 6.7.',
+              gallery: {
+                title: 'Saddle to dome',
+                items: [
+                  { image: 'presentations/fd/basics/load-none.png', width: 1994, height: 1520, caption: 'No load' },
+                  { image: 'presentations/fd/basics/load-dome.png', width: 1994, height: 1520, caption: 'Load' },
+                ],
+                credit: 'After Linkwitz 2014, Fig. 6.7',
+              },
+            },
+            {
+              key: 'fd-interpolated',
+              alt: 'A quad net over a 17 by 8 m plan held at ten anchors on its boundary, low and high in turn, coloured by force. Left: one force density for the whole net. Right: force densities spread over the net from five values by inverse distance weighting, as the HiLo net was steered by a few values: the same anchors, a different roof.',
+              gallery: {
+                title: 'Interpolated force densities',
+                items: [
+                  { image: 'presentations/fd/basics/q-uniform.png', width: 2136, height: 1623, caption: 'Uniform q' },
+                  { image: 'presentations/fd/basics/q-interpolated.png', width: 2136, height: 1623, caption: 'Interpolated q' },
+                ],
+                credit: 'After Veenendaal, Bakker, Block 2017, Fig. 8',
+              },
+            },
+            {
               key: 'hilo-net',
               alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
               gallery: {
