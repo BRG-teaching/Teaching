@@ -527,22 +527,6 @@ slides:
           label: 'MADA tile vault presentation',
           slides: [
             {
-              key: 'history-references',
-              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, tile rib arches under construction in Madrid around 1945, and the Guastavino Rib and Dome System cross section of 1902.',
-              gallery: {
-                title: 'Tile vaulting: historical references',
-                items: [
-                  { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason, tile stair, ca. 1951' },
-                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 368, caption: 'Guastavino apartments, New York, 1883' },
-                  { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on an arch, Boston, 1889' },
-                  { image: 'presentations/tna/history/moya-cross-arch-ribs.jpg', width: 877, height: 668, caption: 'Tile rib arches built first, Luis Moya, Madrid, ca. 1945' },
-                  { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
-                ],
-                rows: [3, 2],
-                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta 2019, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
-              },
-            },
-            {
               key: 'mada-ribbed-tile-vault',
               alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, projection of the thrust network for the falsework, rib and fill surfaces, course fields, surface striping and tiling in flat tile layers.',
               caseStudy: {
@@ -559,6 +543,22 @@ slides:
                   'Surface striping: courses one tile wide',
                   'Tiling: flat tile layers, cut at the outline, no collisions',
                 ],
+              },
+            },
+            {
+              key: 'history-references',
+              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, tile rib arches under construction in Madrid around 1945, and the Guastavino Rib and Dome System cross section of 1902.',
+              gallery: {
+                title: 'Tile vaulting: historical references',
+                items: [
+                  { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason, tile stair, ca. 1951' },
+                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 368, caption: 'Guastavino apartments, New York, 1883' },
+                  { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on an arch, Boston, 1889' },
+                  { image: 'presentations/tna/history/moya-cross-arch-ribs.jpg', width: 877, height: 668, caption: 'Tile rib arches built first, Luis Moya, Madrid, ca. 1945' },
+                  { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
+                ],
+                rows: [3, 2],
+                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta 2019, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
               },
             },
             {
@@ -718,7 +718,7 @@ slides:
               alt: 'The top layer of the MADA vault in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; every tile rests flat on its own bed, a tile that would rock is laid as two halves, a pocket too small for a closer is left to the mortar, every tile that crosses the outline, an opening or a valley is cut exactly at it, and no two tiles touch or lie over each other.',
               step: {
                 title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
-                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=29',
+                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=30',
                 link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
               },
             },
@@ -768,11 +768,11 @@ slides:
             },
             {
               key: 'movie-mada-brick-matching',
-              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints turns slowly across its front. Every second Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, cut exactly at the outline, the openings and the valleys, no two touching or lying over each other. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
+              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints, seen close in by a perspective camera that turns across its front and back. Every 0.6 seconds Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, cut exactly at the outline, the openings and the valleys, no two touching or lying over each other; each new tiling sweeps across the vault in a soft front. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
               step: {
                 title: 'Twenty-four random starts — the bond rearranges, the tile stays the same',
-                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=29',
-                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=29',
+                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=30',
+                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=30',
                 link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
               },
             },
