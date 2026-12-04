@@ -1009,15 +1009,20 @@ slides:
             slides: [
               {
                 key: 'striatus-intro',
-                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
-                gallery: {
-                  title: 'Striatus and Phoenix: unreinforced, dry-assembled, 3D-printed concrete',
-                  items: [
-                    { image: 'presentations/striatus/striatus-bridge.jpg', width: 2250, height: 1266, caption: 'Striatus, 53 printed blocks, 16 m span, steel ties, Venice 2021' },
-                    { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
+                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: practical application of thrust network analysis, form diagram creation using a skeleton, discretization, fabrication strategies, and tension ties with dry assembly for reuse.',
+                caseStudy: {
+                  image: 'presentations/striatus/striatus-bridge.jpg',
+                  imageAlt: 'Striatus in the Giardini della Marinaressa, Venice: 53 unreinforced 3D-printed concrete blocks, 16 m span.',
+                  credit: 'Striatus, Venice 2021. Block Research Group and ZHA CODE, with incremental3D and Holcim. Photo: Naaro.',
+                  title: 'GOALS (what we learn)',
+                  numbered: true,
+                  points: [
+                    'Practical application of the Thrust Network Analysis',
+                    'Form Diagram Creation using Skeleton',
+                    'Discretization: 16 deck and 37 staggered balustrade blocks',
+                    'Fabrication Strategies: printed layers perpendicular to the thrust',
+                    'Tension ties and dry assembly: blocks reused, concrete recycled (Phoenix)',
                   ],
-                  rows: [2],
-                  credit: 'Block Research Group and ZHA CODE, with incremental3D and Holcim. Photos: Naaro, Alessandro Dell’Endice.',
                 },
               },
               {
@@ -1079,17 +1084,17 @@ slides:
               },
               {
                 key: 'striatus-construction',
-                alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the finished bridge in the Giardini, Venice.',
+                alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
                 gallery: {
-                  title: 'Striatus: construction',
+                  title: 'Striatus: construction, and Phoenix',
                   rows: [2, 2],
                   items: [
                     { image: 'presentations/striatus/striatus-printing.jpg', width: 2048, height: 1080, caption: 'Printed block, incremental3D' },
                     { image: 'presentations/striatus/striatus-assembly.jpg', width: 2048, height: 1152, caption: 'Dry assembly on the waffle scaffold' },
                     { image: 'presentations/striatus/striatus-assembly-above.jpg', width: 1920, height: 1080, caption: 'Assembly from above' },
-                    { image: 'presentations/striatus/striatus-finished.jpg', width: 2048, height: 1365, caption: 'Striatus, Venice 2021' },
+                    { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
                   ],
-                  credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above), naaro (finished).',
+                  credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above, Phoenix).',
                 },
               },
               {
