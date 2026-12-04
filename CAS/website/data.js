@@ -330,7 +330,9 @@ slides:
                 points: [
                   'Practical application of the force density method',
                   'Pattern Creation',
+                  'Force Fitting to a Target Shape',
                   'Pattern Flattening',
+                  'Prestress and Cable Lengths before Casting',
                   'Fabrication Strategies',
                 ],
               },
