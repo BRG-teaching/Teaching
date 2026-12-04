@@ -330,7 +330,9 @@ slides:
                 points: [
                   'Practical application of the force density method',
                   'Pattern Creation',
+                  'Force Fitting to a Target Shape',
                   'Pattern Flattening',
+                  'Prestress and Cable Lengths before Casting',
                   'Fabrication Strategies',
                 ],
               },
@@ -367,27 +369,27 @@ slides:
             },
             {
               key: 'hilo-pattern',
-              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one patch per support, bounded by the main ties of the spine between the five singular nodes and the high points. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
+              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one fan of straight strips per support, bounded by the main ties of the spine between the five singular nodes and the high points and, where the strips end, by short steps along the cables. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
               gallery: {
                 title: 'HiLo pattern',
                 rows: [3],
                 phoneRows: [1, 1, 1],
                 items: [
-                  { image: 'presentations/fd/hilo/pattern-patches.png', width: 2152, height: 1275, caption: 'Five patches' },
-                  { image: 'presentations/fd/hilo/pattern-coarse.png', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
-                  { image: 'presentations/fd/hilo/pattern-full.png', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
+                  { image: 'presentations/fd/hilo/pattern-patches.png?v=2', width: 2152, height: 1275, caption: 'Five patches' },
+                  { image: 'presentations/fd/hilo/pattern-coarse.png?v=2', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
+                  { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
                 ],
                 credit: 'After Veenendaal, Bakker, Block 2015',
               },
             },
             {
               key: 'hilo-strips',
-              alt: 'HiLo membrane strips. Left: every patch of the net cut into strips one face wide along the cables that run into its support, 98 strips, in two alternating shades of the patch colour, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled, laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
+              alt: 'HiLo membrane strips. Left: every patch of the net is a fan of straight strips one face wide that run out of its support, 95 strips with no pieces left over, in two alternating bright yellows, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled on its minimal triangulation, each quad split along its shorter diagonal and laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
               gallery: {
                 title: 'HiLo membrane strips',
                 items: [
-                  { image: 'presentations/fd/hilo/strips-3d.png', width: 2152, height: 1275, caption: '98 strips' },
-                  { image: 'presentations/fd/hilo/strips-flat.png', width: 2152, height: 960, caption: 'Unrolled' },
+                  { image: 'presentations/fd/hilo/strips-3d.png?v=2', width: 2152, height: 1275, caption: '95 strips' },
+                  { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
                 ],
                 credit: 'After the HiLo roof membrane cutting pattern, 2021',
               },
@@ -527,6 +529,26 @@ slides:
           label: 'MADA tile vault presentation',
           slides: [
             {
+              key: 'mada-ribbed-tile-vault',
+              alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, form diagram creation with ribs straight in plan, projection of the thrust network for the falsework, rib and fill surfaces, surface striping, tiling in crossing flat tile layers, and the construction sequence.',
+              caseStudy: {
+                image: 'presentations/tna/mada-vault.jpg',
+                imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
+                credit: 'MADA vault, Melbourne, 2013. Photo: Peter Bennetts. Block et al., FABRICATE 2014.',
+                title: 'GOALS (what we learn)',
+                numbered: true,
+                points: [
+                  'Thrust Network Analysis: form and force diagrams, a compression-only form',
+                  'Form diagram creation: ribs straight in plan, quad patches between them',
+                  'Projection of the thrust network for the falsework: stud walls under the ribs only',
+                  'Rib and fill surfaces from the network',
+                  'Surface striping: course fields, courses one tile wide',
+                  'Tiling: flat tile layers crossing each other, cut at the outline',
+                  'Construction sequence: ribs on the falsework, fills without formwork, decentring',
+                ],
+              },
+            },
+            {
               key: 'history-references',
               alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, tile rib arches under construction in Madrid around 1945, and the Guastavino Rib and Dome System cross section of 1902.',
               gallery: {
@@ -540,25 +562,6 @@ slides:
                 ],
                 rows: [3, 2],
                 credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta 2019, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
-              },
-            },
-            {
-              key: 'mada-ribbed-tile-vault',
-              alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, projection of the thrust network for the falsework, rib and fill surfaces, course fields, surface striping and tiling in flat tile layers.',
-              caseStudy: {
-                image: 'presentations/tna/mada-vault.jpg',
-                imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
-                credit: 'MADA vault, Melbourne, 2013. Photo: Peter Bennetts. Block et al., FABRICATE 2014.',
-                title: 'GOALS (what we learn)',
-                numbered: true,
-                points: [
-                  'Thrust Network Analysis: the compression-only form',
-                  'Projection of the thrust network for the falsework',
-                  'Rib and fill surfaces from the network',
-                  'Course fields on the surfaces',
-                  'Surface striping: courses one tile wide',
-                  'Tiling: flat tile layers, cut at the outline, no collisions',
-                ],
               },
             },
             {
@@ -718,7 +721,7 @@ slides:
               alt: 'The top layer of the MADA vault in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; every tile rests flat on its own bed, a tile that would rock is laid as two halves, a pocket too small for a closer is left to the mortar, every tile that crosses the outline, an opening or a valley is cut exactly at it, and no two tiles touch or lie over each other.',
               step: {
                 title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
-                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=29',
+                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=30',
                 link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
               },
             },
@@ -768,11 +771,11 @@ slides:
             },
             {
               key: 'movie-mada-brick-matching',
-              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints turns slowly across its front. Every second Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, cut exactly at the outline, the openings and the valleys, no two touching or lying over each other. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
+              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints, seen close in by a perspective camera that turns across its front and back. Every 0.6 seconds Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, cut exactly at the outline, the openings and the valleys, no two touching or lying over each other; each new tiling sweeps across the vault in a soft front. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
               step: {
                 title: 'Twenty-four random starts — the bond rearranges, the tile stays the same',
-                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=29',
-                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=29',
+                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=30',
+                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=30',
                 link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
               },
             },
@@ -904,11 +907,12 @@ slides:
                   title: 'Goals: what we learn',
                   points: [
                     'Practical application of Thrust Network Analysis',
-                    'Form diagram creation',
-                    'Discretization',
-                    'Fabrication strategies',
-                    'Thrust network optimisation',
-                    'Structural assessment of the stone assembly',
+                    'Form diagram creation: force patterns, singularities, supports',
+                    'Thrust network optimisation: best fit to a target surface',
+                    'Thickness and stress: from thrust surface to stone envelope',
+                    'Discretization: courses along the force flow, staggered voussoirs',
+                    'Fabrication strategies: voussoir geometry, falsework, decentering',
+                    'Structural assessment: stability under other loads (DEM)',
                   ],
                 },
               },
@@ -1009,7 +1013,7 @@ slides:
             slides: [
               {
                 key: 'striatus-intro',
-                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: practical application of thrust network analysis, form diagram creation using a skeleton, discretization, fabrication strategies, and tension ties with dry assembly for reuse.',
+                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: thrust network analysis, form diagram creation using a skeleton, discretization into staggered blocks, structural verification of the blocks, fabrication strategies, and assembly and circularity.',
                 caseStudy: {
                   image: 'presentations/striatus/striatus-bridge.jpg',
                   imageAlt: 'Striatus in the Giardini della Marinaressa, Venice: 53 unreinforced 3D-printed concrete blocks, 16 m span.',
@@ -1017,11 +1021,12 @@ slides:
                   title: 'GOALS (what we learn)',
                   numbered: true,
                   points: [
-                    'Practical application of the Thrust Network Analysis',
-                    'Form Diagram Creation using Skeleton',
-                    'Discretization: 16 deck and 37 staggered balustrade blocks',
-                    'Fabrication Strategies: printed layers perpendicular to the thrust',
-                    'Tension ties and dry assembly: blocks reused, concrete recycled (Phoenix)',
+                    'Practical application of the Thrust Network Analysis: form finding and best fit',
+                    'Form Diagram Creation using Skeleton: graph, coarse mesh, subdivision',
+                    'Discretization: staggered deck and balustrade blocks, planar joints',
+                    'Structural Verification of the blocks: contact forces and friction (DEM)',
+                    'Fabrication Strategies: print layers perpendicular to the thrust, hollow sections',
+                    'Assembly and Circularity: falsework, tension ties, dry joints, reuse (Phoenix)',
                   ],
                 },
               },
