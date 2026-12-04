@@ -1010,7 +1010,7 @@ slides:
             slides: [
               {
                 key: 'striatus-intro',
-                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: practical application of thrust network analysis, form diagram creation using a skeleton, discretization, fabrication strategies, and tension ties with dry assembly for reuse.',
+                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: thrust network analysis, form diagram creation using a skeleton, discretization into staggered blocks, structural verification of the blocks, fabrication strategies, and assembly and circularity.',
                 caseStudy: {
                   image: 'presentations/striatus/striatus-bridge.jpg',
                   imageAlt: 'Striatus in the Giardini della Marinaressa, Venice: 53 unreinforced 3D-printed concrete blocks, 16 m span.',
@@ -1018,11 +1018,12 @@ slides:
                   title: 'GOALS (what we learn)',
                   numbered: true,
                   points: [
-                    'Practical application of the Thrust Network Analysis',
-                    'Form Diagram Creation using Skeleton',
-                    'Discretization: 16 deck and 37 staggered balustrade blocks',
-                    'Fabrication Strategies: printed layers perpendicular to the thrust',
-                    'Tension ties and dry assembly: blocks reused, concrete recycled (Phoenix)',
+                    'Practical application of the Thrust Network Analysis: form finding and best fit',
+                    'Form Diagram Creation using Skeleton: graph, coarse mesh, subdivision',
+                    'Discretization: staggered deck and balustrade blocks, planar joints',
+                    'Structural Verification of the blocks: contact forces and friction (DEM)',
+                    'Fabrication Strategies: print layers perpendicular to the thrust, hollow sections',
+                    'Assembly and Circularity: falsework, tension ties, dry joints, reuse (Phoenix)',
                   ],
                 },
               },
