@@ -319,6 +319,17 @@ slides:
           label: 'Force density and HiLo presentation',
           slides: [
             {
+              key: 'hilo',
+              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building.',
+              gallery: {
+                title: 'HiLo, NEST, Dübendorf, 2021',
+                items: [
+                  { image: 'presentations/fd/hilo/finished.jpg', width: 2048, height: 1152, caption: 'Finished unit' },
+                ],
+                credit: 'Photo: Roman Keller',
+              },
+            },
+            {
               key: 'fd-formfinder-gitbook',
               alt: 'COMPAS FormFinder in Rhino on a clickable laptop, its viewport showing the HiLo cable net coloured by force, with direct links to the theory, tutorial and examples pages of its GitBook manual.',
               interactiveDrawing: {
@@ -334,17 +345,6 @@ slides:
                 gif: 'presentations/fd/fofin/formfinder-hilo.jpg?v=2',
                 url: 'https://blockresearchgroup.gitbook.io/compas-fofin',
                 hint: 'Open the manual ↗',
-              },
-            },
-            {
-              key: 'hilo',
-              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building.',
-              gallery: {
-                title: 'HiLo, NEST, Dübendorf, 2021',
-                items: [
-                  { image: 'presentations/fd/hilo/finished.jpg', width: 2048, height: 1152, caption: 'Finished unit' },
-                ],
-                credit: 'Photo: Roman Keller',
               },
             },
             {
