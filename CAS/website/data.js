@@ -606,7 +606,7 @@ slides:
               alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
               step: {
                 title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
-                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=19',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=20',
               },
             },
             {
@@ -622,7 +622,7 @@ slides:
               alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
               step: {
                 title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
-                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=19',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=20',
               },
             },
             {
