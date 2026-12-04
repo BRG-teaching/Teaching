@@ -1088,6 +1088,19 @@ slides:
                 },
               },
               {
+                key: 'striatus-stereotomy-dem',
+                alt: 'How the Striatus blocks are cut and checked: walks of 4 edges along the spine of the deck and of each balustrade, the balustrade walks shifted by 2 so the blocks are staggered; then the discrete element model of the blocks with contact forces, displacements and a 45 kN load test.',
+                gallery: {
+                  title: 'Discretization and structural verification',
+                  rows: [1, 1],
+                  items: [
+                    { image: 'presentations/striatus/striatus-stereotomy.png', width: 2600, height: 1389, caption: 'Stereotomy: blocks every 4 edges along the spines, balustrades shifted by 2 (staggered), thickened, joints planarised' },
+                    { image: 'presentations/striatus/striatus-dem.png', width: 2600, height: 614, caption: 'Discrete element model: (a) contact forces at the joints, (b) self-weight displacements, (c) 45 kN load test' },
+                  ],
+                  credit: 'Bhooshan et al. 2022, Figs. 10 and 23. Dry joints with neoprene pads, friction angle 25°; shear checked at every interface (Dell’Endice et al. 2023).',
+                },
+              },
+              {
                 key: 'striatus-construction',
                 alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
                 gallery: {
