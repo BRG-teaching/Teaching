@@ -1023,11 +1023,20 @@ slides:
               },
               {
                 key: 'armadillo-discretization-rhinovault',
-                alt: 'The same discretization on five vaults: a square vault on four corners and a column, a hall with two oculi, a pentagon with an oculus and a three-legged vault, all laid out by compas_singular and form found with compas_tna, and the Calgary 2025 workshop vault from the RhinoVAULT manual. Above: layout lines in red and bed joints on the thrust network; below: staggered voussoirs in grey.',
+                alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Courses run across the force, each cut into blocks staggered against its neighbours, all in grey.',
                 step: {
-                  title: 'Same method on new topologies: compas_singular layouts and the Calgary vault',
-                  image: 'presentations/armadillo/compas-singular-vaults-voussoirs.jpg?v=1',
-                  link: { label: '09_courses_on_compas_singular_layouts.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/09_courses_on_compas_singular_layouts.py' },
+                  title: 'Tiling 1 on RhinoVAULT vaults: courses → staggered voussoirs',
+                  image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=1',
+                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                },
+              },
+              {
+                key: 'armadillo-discretization-dual',
+                alt: 'Dual-mesh blocks on the same four RhinoVAULT vaults, following the Materialization chapter of the RhinoVAULT manual: the thrust surface remeshed into triangles, its dual taken as the block pattern, corners on the supports, all in grey.',
+                step: {
+                  title: 'Tiling 2, RhinoVAULT Materialization: remesh → dual → blocks',
+                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=1',
+                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
                 },
               },
               {
@@ -1058,8 +1067,8 @@ slides:
                       { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
                       { title: 'Courses and voussoirs on RhinoVAULT examples', source: '08_courses_on_rhinovault_examples.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/08_courses_on_rhinovault_examples.py' },
                       { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
-                      { title: 'Courses and voussoirs on compas_singular layouts and the Calgary vault', source: '09_courses_on_compas_singular_layouts.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/09_courses_on_compas_singular_layouts.py' },
-                      { title: 'compas_singular (fork)', source: 'Oval, topology finding of patterns, GitHub', url: 'https://github.com/petrasvestartas/compas_singular' },
+                      { title: 'Two tilings of RhinoVAULT vaults: staggered courses and dual blocks', source: '10_two_tilings_of_rhinovault_vaults.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                      { title: 'RhinoVAULT manual: Materialization', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault/next-steps/materialization' },
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                       { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
                       { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
