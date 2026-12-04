@@ -276,9 +276,9 @@ const onKeydown = (event) => {
           </figure>
           <div class="case-points">
             <h3>{{ slides[current].caseStudy.title }}</h3>
-            <ul v-if="slides[current].caseStudy.points">
+            <component :is="slides[current].caseStudy.numbered ? 'ol' : 'ul'" v-if="slides[current].caseStudy.points">
               <li v-for="point in slides[current].caseStudy.points" :key="point">{{ point }}</li>
-            </ul>
+            </component>
             <div v-if="slides[current].caseStudy.code" class="case-code">
               <a class="case-code-head" :href="slides[current].caseStudy.codeUrl" target="_blank" rel="noopener">{{ slides[current].caseStudy.codeTitle }} ↗</a>
               <pre>{{ slides[current].caseStudy.code }}</pre>

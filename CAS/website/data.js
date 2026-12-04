@@ -320,13 +320,19 @@ slides:
           slides: [
             {
               key: 'hilo',
-              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building.',
-              gallery: {
-                title: 'HiLo, NEST, Dübendorf, 2021',
-                items: [
-                  { image: 'presentations/fd/hilo/finished.jpg', width: 2048, height: 1152, caption: 'Finished unit' },
+              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building, beside the goals of the project: practical application of the force density method, pattern creation, pattern flattening and fabrication strategies.',
+              caseStudy: {
+                image: 'presentations/fd/hilo/finished.jpg',
+                imageAlt: 'The finished HiLo unit with its thin concrete roof shell, on top of the NEST building.',
+                credit: 'HiLo, NEST, Dübendorf, 2021. Photo: Roman Keller.',
+                title: 'GOALS (what we learn)',
+                numbered: true,
+                points: [
+                  'Practical application of the force density method',
+                  'Pattern Creation',
+                  'Pattern Flattening',
+                  'Fabrication Strategies',
                 ],
-                credit: 'Photo: Roman Keller',
               },
             },
             {
