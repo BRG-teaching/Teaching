@@ -1199,26 +1199,26 @@ slides:
               },
               {
                 key: 'striatus-skeleton-bridges',
-                alt: 'The six skeleton topologies built as bridges the way Striatus was: deck blocks around the branch nodes and across the walkway, and balustrade blocks on the free edges, staggered against the deck.',
+                alt: 'The six skeleton topologies built as bridges the way Striatus was: a key block at every branch ringed by voussoirs, even deck blocks along the walkways, and balustrade blocks on the free edges, staggered against the deck.',
                 gallery: {
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=3', width: 2917, height: 1186, caption: 'Blocks follow the subdivided pattern: a straight-sided block at every branch, rows straight across the walkway; balustrades leaning in, cut halfway between the deck joints; footings and tension ties (black) as on Striatus' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=4', width: 2849, height: 1098, caption: 'Blocks of even size drawn in plan: a key block at every branch ringed by staggered voussoirs over the fans, the walkway halves cut every 1.25 m and staggered; balustrades leaning in, cut halfway between the deck joints; tension ties (black)' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
               },
               {
-                key: 'striatus-skeleton-stairs',
-                alt: 'Six stairs from the skeleton pipeline with their feet lifted to different heights: a turning flight, a Y up to a terrace, an X and a six-armed star spiralling up, a split H and a ring of three terraces, with level treads, landings, leaning balustrades and plinths under the lifted feet.',
+                key: 'striatus-skeleton-ramps',
+                alt: 'Six smooth ramps from the skeleton pipeline with their feet lifted to different heights: a curved ramp, a Y up to a terrace, an X and a six-armed star spiralling up, a split-level H and a ring of three terraces, cut into even blocks with leaning balustrades.',
                 gallery: {
-                  title: 'Stairs: supports at different heights',
+                  title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-stairs.png?v=1', width: 2826, height: 1191, caption: 'Same pipeline, each foot lifted in vertical equilibrium. Top: turning flight to 1.8 m, Y to a terrace, X spiral 0 to 1.8 m. Bottom: split H to 1.5 m, ring of three terraces, star spiral 0 to 2.0 m. Rising rows get level treads, flat nodes become landings' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=1', width: 3234, height: 888, caption: 'Same pipeline, each foot lifted in vertical equilibrium. Top: curved ramp to 2.4 m, Y to a terrace, X spiral 0 to 2.4 m. Bottom: split-level H to 2 m, ring of three terraces, star spiral 0 to 2.5 m. Smooth ramps of even blocks; lifted feet rest on their terraces' },
                   ],
-                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_stairs.py.',
+                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
               },
               {
