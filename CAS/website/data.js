@@ -1032,10 +1032,10 @@ slides:
               },
               {
                 key: 'armadillo-discretization-dual',
-                alt: 'Dual-mesh blocks on the same four RhinoVAULT vaults, following the Materialization chapter of the RhinoVAULT manual: an arch of large voussoirs along every free edge, from support to support, and the dual cells of the remeshed thrust surface filling the vault inside the arches, all in grey.',
+                alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
                 step: {
-                  title: 'Tiling 2, RhinoVAULT Materialization: edge arches + dual blocks',
-                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=2',
+                  title: 'Tiling 2 on RhinoVAULT vaults: uniform cells → planar blocks',
+                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=3',
                   link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
                 },
               },
