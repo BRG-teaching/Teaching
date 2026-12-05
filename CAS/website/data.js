@@ -1198,6 +1198,18 @@ slides:
                 },
               },
               {
+                key: 'striatus-skeleton-bridges',
+                alt: 'The six skeleton topologies built as bridges the way Striatus was: deck blocks around the branch nodes and across the walkway, and balustrade blocks on the free edges, staggered against the deck.',
+                gallery: {
+                  title: 'Skeleton topologies as bridges',
+                  rows: [1],
+                  items: [
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png', width: 2496, height: 1007, caption: 'Striatus stereotomy on each thrust network: one block per branch node, rows across the walkway, balustrades cut every 4 edges and shifted by 2' },
+                  ],
+                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
+                },
+              },
+              {
                 key: 'striatus-references',
                 alt: 'References: papers on Striatus and Phoenix, the TNA book chapter, and the code, each a link.',
                 references: {
