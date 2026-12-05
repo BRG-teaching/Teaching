@@ -1211,12 +1211,12 @@ slides:
               },
               {
                 key: 'striatus-skeleton-ramps',
-                alt: 'Six ramps from the skeleton pipeline with their feet lifted to different heights at stair pitch: two stairwells around an open well, a Y up to a terrace, an X spiral, a split-level H and a ring of three terraces, cut into even blocks with leaning balustrades and steel shoes.',
+                alt: 'Five ramps from the skeleton pipeline climbing into a building of three floors, the floors as flat slabs',
                 gallery: {
-                  title: 'Ramps: supports at different heights',
+                  title: 'Ramps into three floors',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=10', width: 3598, height: 1300, caption: 'Feet lifted in vertical equilibrium, rising gradually up to 5.4 m; smooth decks, balustrades stopping at the feet. Top: Y and X spirals, rising H. Bottom: ring of three legs, U stair, double U stair with a Y at every landing' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=11', width: 6243, height: 3046, caption: 'Ramps into a building of three floors (flat slabs at 3.5, 7 and 10.5 m): one foot on the ground, every other foot on a floor, the crown just above the top floor; walkways 3.5 m wide, balustrades stopping at the feet. Top: Y, X, H. Bottom: branching stair, a Y at every floor; branching tree' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
