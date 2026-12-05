@@ -1211,12 +1211,12 @@ slides:
               },
               {
                 key: 'striatus-skeleton-ramps',
-                alt: 'Five ramps from the skeleton pipeline climbing into a building of three floors, the floors as flat slabs',
+                alt: 'Three stairs from the skeleton pipeline jumping one floor at a time between two buildings, the floors as flat slabs',
                 gallery: {
-                  title: 'Ramps into three floors',
+                  title: 'Stairs between floors',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=11', width: 6243, height: 3046, caption: 'Ramps into a building of three floors (flat slabs at 3.5, 7 and 10.5 m): one foot on the ground, every other foot on a floor, the crown just above the top floor; walkways 3.5 m wide, balustrades stopping at the feet. Top: Y, X, H. Bottom: branching stair, a Y at every floor; branching tree' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=12', width: 3226, height: 990, caption: 'Stairs between two buildings across a 14 m gap, one floor (3.5 m) per flight: up from a floor on one side to a landing in the middle, on to the next floor on the other side, then back. Left to right: Y (one up, two out), lambda (two up, one out), X. Coarse form diagrams, soft edges so the walkway stays level; floors as slabs, no balustrades yet' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
