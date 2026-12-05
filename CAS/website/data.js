@@ -1204,9 +1204,21 @@ slides:
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=2', width: 2571, height: 1127, caption: 'Blocks follow the subdivided pattern: a straight-sided block at every branch, rows straight across the walkway, plumb balustrades cut halfway between the deck joints' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=3', width: 2917, height: 1186, caption: 'Blocks follow the subdivided pattern: a straight-sided block at every branch, rows straight across the walkway; balustrades leaning in, cut halfway between the deck joints; footings and tension ties (black) as on Striatus' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
+                },
+              },
+              {
+                key: 'striatus-skeleton-stairs',
+                alt: 'Six stairs from the skeleton pipeline with their feet lifted to different heights: a turning flight, a Y up to a terrace, an X and a six-armed star spiralling up, a split H and a ring of three terraces, with level treads, landings, leaning balustrades and plinths under the lifted feet.',
+                gallery: {
+                  title: 'Stairs: supports at different heights',
+                  rows: [1],
+                  items: [
+                    { image: 'presentations/striatus/striatus-skeleton-stairs.png?v=1', width: 2826, height: 1191, caption: 'Same pipeline, each foot lifted in vertical equilibrium. Top: turning flight to 1.8 m, Y to a terrace, X spiral 0 to 1.8 m. Bottom: split H to 1.5 m, ring of three terraces, star spiral 0 to 2.0 m. Rising rows get level treads, flat nodes become landings' },
+                  ],
+                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_stairs.py.',
                 },
               },
               {
