@@ -1204,19 +1204,19 @@ slides:
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=5', width: 2903, height: 1138, caption: 'Blocks of even size drawn in plan: a key block at every branch ringed by staggered voussoirs, the walkway halves cut every 1.25 m; every joint meets another in a T. Balustrades lean in, flush against the deck, and end in steel shoes at the feet; tension ties (black)' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=6', width: 2838, height: 1096, caption: 'Scaled so the widest foot is 1.5 m. Three blocks meet at every branch, ringed by staggered voussoirs with straight joints; walkways one block wide; every joint a T. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
               },
               {
                 key: 'striatus-skeleton-ramps',
-                alt: 'Six smooth ramps from the skeleton pipeline with their feet lifted to different heights: a curved ramp, a Y up to a terrace, an X and a six-armed star spiralling up, a split-level H and a ring of three terraces, cut into even blocks with leaning balustrades.',
+                alt: 'Six ramps from the skeleton pipeline with their feet lifted to different heights at stair pitch: two stairwells around an open well, a Y up to a terrace, an X spiral, a split-level H and a ring of three terraces, cut into even blocks with leaning balustrades and steel shoes.',
                 gallery: {
                   title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=2', width: 3309, height: 918, caption: 'Same pipeline, each foot lifted in vertical equilibrium. Top: curved ramp to 2.4 m, Y to a terrace, X spiral 0 to 2.4 m. Bottom: split-level H to 2 m, ring of three terraces, star spiral 0 to 2.5 m. Smooth ramps of even blocks; balustrades end in steel shoes' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=3', width: 3434, height: 982, caption: 'Feet lifted in vertical equilibrium at the pitch of an ordinary stair. Top: stairwell from the ground to an upper floor, Y to a terrace, X spiral. Bottom: split-level H, ring of three terraces, stairwell spiral from four levels' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
