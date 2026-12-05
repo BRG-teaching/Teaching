@@ -1216,7 +1216,7 @@ slides:
                   title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=7', width: 3185, height: 917, caption: 'Feet lifted in vertical equilibrium at the pitch of an ordinary stair, topped by ordinary 17 cm steps, open at the sides. Top: stairwell from the ground to an upper floor, Y to a terrace, X spiral. Bottom: split-level H, ring of three terraces, stairwell spiral from four levels' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=8', width: 3328, height: 939, caption: 'Feet lifted in vertical equilibrium, rising gradually, every one higher than the last, up to 5.4 m; the deck one smooth surface. Top: Y, X and star spirals. Bottom: rising H, rings of three and four legs' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
