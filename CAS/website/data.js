@@ -1032,10 +1032,10 @@ slides:
               },
               {
                 key: 'armadillo-discretization-dual',
-                alt: 'Dual-mesh blocks on the same four RhinoVAULT vaults, following the Materialization chapter of the RhinoVAULT manual: the thrust surface remeshed into triangles, its dual taken as the block pattern, corners on the supports, all in grey.',
+                alt: 'Dual-mesh blocks on the same four RhinoVAULT vaults, following the Materialization chapter of the RhinoVAULT manual: an arch of large voussoirs along every free edge, from support to support, and the dual cells of the remeshed thrust surface filling the vault inside the arches, all in grey.',
                 step: {
-                  title: 'Tiling 2, RhinoVAULT Materialization: remesh → dual → blocks',
-                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=1',
+                  title: 'Tiling 2, RhinoVAULT Materialization: edge arches + dual blocks',
+                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=2',
                   link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
                 },
               },
