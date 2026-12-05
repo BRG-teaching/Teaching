@@ -1035,7 +1035,7 @@ slides:
                 alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
                 step: {
                   title: 'Tiling 2 on RhinoVAULT vaults: uniform cells → planar blocks',
-                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=8',
+                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=9',
                   link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
                 },
               },
