@@ -1192,7 +1192,7 @@ slides:
                   title: 'Other topologies from a skeleton',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=3', width: 3332, height: 1300, caption: 'Top: Y, X, star (one branch). Bottom: H (two branches), rings of three and four lines (an opening). Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the walkways stay narrow; 2.2 m rise as Striatus' },
+                    { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=4', width: 3119, height: 1959, caption: 'Top: Y, X, star (one branch). Middle: H (two branches), rings of three and four lines (an opening). Bottom: open, uneven trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the walkways stay narrow; 2.2 m rise as Striatus' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
                 },
@@ -1204,7 +1204,7 @@ slides:
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=9', width: 2840, height: 1090, caption: 'Scaled so the widest foot is 1.5 m. Each line of the skeleton cut straight across into even blocks of about 2 m², its faces left and right of the spine; every joint straight between its corners, nodes of four or more joints opened into Y chains. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=10', width: 3069, height: 1811, caption: 'Scaled so the widest foot is 1.5 m. Each line of the skeleton cut straight across into even blocks of about 2 m², its faces left and right of the spine; every joint straight between its corners, nodes of four or more joints opened into Y chains. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
@@ -1216,7 +1216,7 @@ slides:
                   title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=6', width: 3423, height: 982, caption: 'Feet lifted in vertical equilibrium at the pitch of an ordinary stair. Top: stairwell from the ground to an upper floor, Y to a terrace, X spiral. Bottom: split-level H, ring of three terraces, stairwell spiral from four levels' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=7', width: 3185, height: 917, caption: 'Feet lifted in vertical equilibrium at the pitch of an ordinary stair, topped by ordinary 17 cm steps, open at the sides. Top: stairwell from the ground to an upper floor, Y to a terrace, X spiral. Bottom: split-level H, ring of three terraces, stairwell spiral from four levels' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
