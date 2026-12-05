@@ -1192,7 +1192,7 @@ slides:
                   title: 'Other topologies from a skeleton',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-topologies.png', width: 2422, height: 964, caption: 'Top: Y, X, star (one branch). Bottom: H (two branches), rings of three and four lines (an opening). Leaves become feet, loops become openings; same pipeline and 2.2 m rise as Striatus' },
+                    { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=2', width: 2411, height: 963, caption: 'Top: Y, X, star (one branch). Bottom: H (two branches), rings of three and four lines (an opening). Leaves become feet, loops become openings; same pipeline and 2.2 m rise as Striatus' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
                 },
@@ -1204,7 +1204,7 @@ slides:
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png', width: 2496, height: 1007, caption: 'Striatus stereotomy on each thrust network: one block per branch node, rows across the walkway, balustrades cut every 4 edges and shifted by 2' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=2', width: 2571, height: 1127, caption: 'Blocks follow the subdivided pattern: a straight-sided block at every branch, rows straight across the walkway, plumb balustrades cut halfway between the deck joints' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
