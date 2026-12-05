@@ -1204,7 +1204,7 @@ slides:
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=6', width: 2838, height: 1096, caption: 'Scaled so the widest foot is 1.5 m. Three blocks meet at every branch, ringed by staggered voussoirs with straight joints; walkways one block wide; every joint a T. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=7', width: 2838, height: 1096, caption: 'Scaled so the widest foot is 1.5 m. One block per segment of the skeleton, its faces left and right of the spine; every joint straight between its corners, nodes of four or more joints opened into Y chains. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
@@ -1216,7 +1216,7 @@ slides:
                   title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=3', width: 3434, height: 982, caption: 'Feet lifted in vertical equilibrium at the pitch of an ordinary stair. Top: stairwell from the ground to an upper floor, Y to a terrace, X spiral. Bottom: split-level H, ring of three terraces, stairwell spiral from four levels' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=4', width: 3434, height: 982, caption: 'Feet lifted in vertical equilibrium at the pitch of an ordinary stair. Top: stairwell from the ground to an upper floor, Y to a terrace, X spiral. Bottom: split-level H, ring of three terraces, stairwell spiral from four levels' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
