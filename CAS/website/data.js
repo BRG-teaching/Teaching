@@ -338,6 +338,21 @@ slides:
               },
             },
             {
+              key: 'hilo-construction',
+              alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
+              gallery: {
+                title: 'HiLo: construction',
+                rows: [2, 2],
+                items: [
+                  { image: 'presentations/fd/hilo/prototype-2017.jpg', width: 2048, height: 1152, caption: 'Full-scale prototype, 2017' },
+                  { image: 'presentations/fd/hilo/construction-net.jpg', width: 2048, height: 1153, caption: 'Cable net on the NEST roof' },
+                  { image: 'presentations/fd/hilo/construction-formwork.jpg', width: 1730, height: 1153, caption: 'Net, fabric and timber edge beams' },
+                  { image: 'presentations/fd/hilo/construction-shell.jpg', width: 2048, height: 1365, caption: 'Concrete shell, 2021' },
+                ],
+                credit: 'Photos: Block Research Group, ETH Zurich; concrete shell: Juney Lee.',
+              },
+            },
+            {
               key: 'fd-formfinder-gitbook',
               alt: 'COMPAS FormFinder in Rhino on a clickable laptop, its viewport showing the HiLo cable net coloured by force, with direct links to the theory, tutorial and examples pages of its GitBook manual.',
               interactiveDrawing: {
@@ -431,21 +446,6 @@ slides:
                   { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
                 ],
                 credit: 'After the HiLo roof membrane cutting pattern, 2021',
-              },
-            },
-            {
-              key: 'hilo-construction',
-              alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
-              gallery: {
-                title: 'HiLo: construction',
-                rows: [2, 2],
-                items: [
-                  { image: 'presentations/fd/hilo/prototype-2017.jpg', width: 2048, height: 1152, caption: 'Full-scale prototype, 2017' },
-                  { image: 'presentations/fd/hilo/construction-net.jpg', width: 2048, height: 1153, caption: 'Cable net on the NEST roof' },
-                  { image: 'presentations/fd/hilo/construction-formwork.jpg', width: 1730, height: 1153, caption: 'Net, fabric and timber edge beams' },
-                  { image: 'presentations/fd/hilo/construction-shell.jpg', width: 2048, height: 1365, caption: 'Concrete shell, 2021' },
-                ],
-                credit: 'Photos: Block Research Group, ETH Zurich; concrete shell: Juney Lee.',
               },
             },
             {
