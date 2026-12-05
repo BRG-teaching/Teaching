@@ -1216,7 +1216,7 @@ slides:
                   title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=8', width: 3328, height: 939, caption: 'Feet lifted in vertical equilibrium, rising gradually, every one higher than the last, up to 5.4 m; the deck one smooth surface. Top: Y, X and star spirals. Bottom: rising H, rings of three and four legs' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=9', width: 3332, height: 821, caption: 'Feet lifted in vertical equilibrium, rising gradually up to 5.4 m; smooth decks, balustrades stopping at the feet. Top: Y and X spirals, rising H. Bottom: ring of three legs, U stair, double U stair with a Y at every landing' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
