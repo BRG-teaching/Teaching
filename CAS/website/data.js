@@ -1192,7 +1192,7 @@ slides:
                   title: 'Other topologies from a skeleton',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=4', width: 3119, height: 1959, caption: 'Top: Y, X, star (one branch). Middle: H (two branches), rings of three and four lines (an opening). Bottom: open, uneven trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the walkways stay narrow; 2.2 m rise as Striatus' },
+                    { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=5', width: 3558, height: 2076, caption: 'All asymmetric. Top: Y, X, star, arms of uneven length and angle. Middle: skewed H, irregular rings of three and four lines (an opening). Bottom: open trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the deck stays controlled at the nodes; walkways 2.6 m wide; 2.2 m rise as Striatus' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
                 },
@@ -1204,7 +1204,7 @@ slides:
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=10', width: 3069, height: 1811, caption: 'Scaled so the widest foot is 1.5 m. Each line of the skeleton cut straight across into even blocks of about 2 m², its faces left and right of the spine; every joint straight between its corners, nodes of four or more joints opened into Y chains. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=11', width: 3717, height: 2113, caption: 'Wide walkways (2.6 m), low 0.9 m balustrades; scaled so the widest foot is 3 m. Each line of the skeleton cut straight across into even blocks of about 3 m², its faces left and right of the spine; every joint straight between its corners, nodes of four or more joints opened into Y chains. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
@@ -1216,7 +1216,7 @@ slides:
                   title: 'Ramps: supports at different heights',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=9', width: 3332, height: 821, caption: 'Feet lifted in vertical equilibrium, rising gradually up to 5.4 m; smooth decks, balustrades stopping at the feet. Top: Y and X spirals, rising H. Bottom: ring of three legs, U stair, double U stair with a Y at every landing' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=10', width: 3598, height: 1300, caption: 'Feet lifted in vertical equilibrium, rising gradually up to 5.4 m; smooth decks, balustrades stopping at the feet. Top: Y and X spirals, rising H. Bottom: ring of three legs, U stair, double U stair with a Y at every landing' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
