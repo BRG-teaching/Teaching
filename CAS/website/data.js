@@ -1031,6 +1031,24 @@ slides:
                 },
               },
               {
+                key: 'armadillo-courses-one-edge',
+                alt: 'Staggered course voussoirs on the creases, lips, drop-downs and Calgary vaults, one variant for every edge of the outline: the courses start parallel to the selected edge (red), a polyline between two corners, and run across to the far edges, all in grey.',
+                step: {
+                  title: 'Tiling 1 from one edge: every edge between two corners',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge.jpg?v=1',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
+                key: 'armadillo-courses-several-edges',
+                alt: 'Staggered course voussoirs started from several edges at once (red): two opposite sides and all sides of the creases vault, the three supports and the three free edges of the lips vault, the whole opening of the drop-downs vault, the four supports and the four free edges of the Calgary vault; courses from different edges meet along ridges, all in grey.',
+                step: {
+                  title: 'Tiling 1 from several edges: supports, free edges, opposite sides',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges.jpg?v=1',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
                 key: 'armadillo-discretization-dual',
                 alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
                 step: {
@@ -1068,6 +1086,7 @@ slides:
                       { title: 'Courses and voussoirs on RhinoVAULT examples', source: '08_courses_on_rhinovault_examples.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/08_courses_on_rhinovault_examples.py' },
                       { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
                       { title: 'Two tilings of RhinoVAULT vaults: staggered courses and dual blocks', source: '10_two_tilings_of_rhinovault_vaults.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                      { title: 'Courses from selected edges of RhinoVAULT vaults', source: '11_courses_from_selected_edges.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                       { title: 'RhinoVAULT manual: Materialization', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault/next-steps/materialization' },
                       { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                       { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
