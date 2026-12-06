@@ -1040,38 +1040,38 @@ slides:
                 },
               },
               {
-                key: 'armadillo-courses-one-edge',
-                alt: 'Staggered course voussoirs on the creases, lips and Calgary vaults, one variant for every edge of the outline: the courses are offsets of the selected edge (red), a polyline between two corners, all of the same height, and run across to the far edges; every head joint sits about half a voussoir from the joints of the course below, all in grey.',
+                key: 'armadillo-courses-creases',
+                alt: 'Staggered course tilings of the creases vault, one variant for every edge of the outline. Top row: curved courses offset from the selected edge (red) with staggered head joints. Middle row: the same voussoirs simplified to straight edges between junctions of three or more blocks. Bottom row: shapes regularized by fitting each block to a circle while projecting back to the vault surface, no triangles; all in grey.',
                 step: {
-                  title: 'Tiling 1 from one edge: every edge between two corners',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge.jpg?v=3',
+                  title: 'Courses from one edge, creases: curved → straight → regularized',
+                  image: 'presentations/armadillo/rhinovault-creases-courses-curved-straight-regular.jpg?v=1',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
+                key: 'armadillo-courses-lips',
+                alt: 'Staggered course tilings of the lips vault, one variant for every edge of the outline. Top row: curved courses offset from the selected edge (red) with staggered head joints. Middle row: the same voussoirs simplified to straight edges between junctions of three or more blocks. Bottom row: shapes regularized by fitting each block to a circle while projecting back to the vault surface, no triangles; all in grey.',
+                step: {
+                  title: 'Courses from one edge, lips: curved → straight → regularized',
+                  image: 'presentations/armadillo/rhinovault-lips-courses-curved-straight-regular.jpg?v=1',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
+                key: 'armadillo-courses-calgary',
+                alt: 'Staggered course tilings of the Calgary vault, one variant for every edge of the outline. Top row: curved courses offset from the selected edge (red) with staggered head joints. Middle row: the same voussoirs simplified to straight edges between junctions of three or more blocks. Bottom row: shapes regularized by fitting each block to a circle while projecting back to the vault surface, no triangles; all in grey.',
+                step: {
+                  title: 'Courses from one edge, Calgary: curved → straight → regularized',
+                  image: 'presentations/armadillo/rhinovault-calgary-courses-curved-straight-regular.jpg?v=1',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                 },
               },
               {
                 key: 'armadillo-courses-several-edges',
-                alt: 'Staggered course voussoirs started from several edges at once (red): two opposite sides and all sides of the creases vault, the three supports and the three free edges of the lips vault, the whole opening of the drop-downs vault, the four free edges of the Calgary vault; courses from different edges meet along ridges; head joints in half bond, all in grey.',
+                alt: 'Staggered course tilings of the several edges at once: creases opposite sides and all sides, lips supports and free edges, drop-downs opening, Calgary free edges. Top row: curved courses offset from the selected edge (red) with staggered head joints. Middle row: the same voussoirs simplified to straight edges between junctions of three or more blocks. Bottom row: shapes regularized by fitting each block to a circle while projecting back to the vault surface, no triangles; all in grey.',
                 step: {
-                  title: 'Tiling 1 from several edges: supports, free edges, opposite sides',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges.jpg?v=3',
-                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-                },
-              },
-              {
-                key: 'armadillo-courses-one-edge-straight',
-                alt: 'The same staggered voussoirs from every single edge (red) of the creases, lips and Calgary vaults, each voussoir redrawn on its junctions only: every vertex shared by three or more voussoirs, straight edges between them, joints at least 15 cm, blocks of similar size, all in grey.',
-                step: {
-                  title: 'Tiling 1 from one edge, straight edges between junctions',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge-straight.jpg?v=3',
-                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-                },
-              },
-              {
-                key: 'armadillo-courses-several-edges-straight',
-                alt: 'The staggered voussoirs from several edges at once (red), redrawn on their junctions with straight edges and similar sizes: two opposite sides and all sides of the creases vault, supports and free edges of the lips vault, free edges of the Calgary vault, the opening of the drop-downs vault, all in grey.',
-                step: {
-                  title: 'Tiling 1 from several edges, straight edges between junctions',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges-straight.jpg?v=3',
+                  title: 'Courses from several edges: curved → straight → regularized',
+                  image: 'presentations/armadillo/rhinovault-several-edges-courses-curved-straight-regular.jpg?v=1',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                 },
               },
