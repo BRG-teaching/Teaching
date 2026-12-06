@@ -1247,18 +1247,6 @@ slides:
                 },
               },
               {
-                key: 'striatus-skeleton-ramps',
-                alt: 'Three stairs from the skeleton pipeline jumping one floor at a time between two buildings, the floors as flat slabs',
-                gallery: {
-                  title: 'Stairs between floors',
-                  rows: [1],
-                  items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=18', width: 1917, height: 1458, caption: 'A single stair between two buildings across a 14 m gap, one floor (3.5 m) per flight: each flight one walkway crossing the gap diagonally, the next starting where it lands, so the stair zigzags up without a break. Each flight found with compas_tna (form and force diagrams, horizontal and vertical equilibrium); a 0.4 m shell, ends flush on the slab edges. Floors as slabs, no balustrades yet' },
-                  ],
-                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
-                },
-              },
-              {
                 key: 'striatus-references',
                 alt: 'References: papers on Striatus and Phoenix, the TNA book chapter, and the code, each a link.',
                 references: {
