@@ -1216,7 +1216,7 @@ slides:
                   title: 'Stairs between floors',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=14', width: 1917, height: 1458, caption: 'Stairs between two buildings across a 14 m gap, one floor (3.5 m) per flight, up to a landing in the middle and on to the next floor on the other side. Each flight is designed as a smooth ramp, level across its 2.8 m walkway, and the compression-only network is best-fitted to it by its force densities (Dell\'Endice et al. 2023): 10 cm RMS for this X, a few seconds a flight; every walkway ends flush on its slab edge. Floors as slabs, no balustrades yet' },
+                    { image: 'presentations/striatus/striatus-skeleton-ramps.png?v=15', width: 1917, height: 1458, caption: 'Stairs between two buildings across a 14 m gap, one floor (3.5 m) per flight, branching 4 m out from the lower floor and climbing across to the next floor on the other side. Each flight is designed as a smooth ramp, level across its 2.8 m walkway, and the compression-only network is best-fitted to it by its force densities (Dell\'Endice et al. 2023): 11 cm RMS for this X, a few seconds a flight; every walkway ends flush on its slab edge. Floors as slabs, no balustrades yet' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/06_skeleton_ramps.py.',
                 },
