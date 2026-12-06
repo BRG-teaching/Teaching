@@ -1050,19 +1050,19 @@ slides:
               },
               {
                 key: 'armadillo-courses-one-edge-straight',
-                alt: 'The same staggered voussoirs from every single edge (red) of the creases, lips and Calgary vaults, each voussoir redrawn with straight edges between its corners, the corners of its neighbours kept on its sides, all in grey.',
+                alt: 'The same staggered voussoirs from every single edge (red) of the creases, lips and Calgary vaults, each voussoir redrawn on its junctions only: every vertex shared by three or more voussoirs, straight edges between them, joints at least 15 cm, blocks of similar size, all in grey.',
                 step: {
-                  title: 'Tiling 1 from one edge, straight edges',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge-straight.jpg?v=2',
+                  title: 'Tiling 1 from one edge, straight edges between junctions',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge-straight.jpg?v=3',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                 },
               },
               {
                 key: 'armadillo-courses-several-edges-straight',
-                alt: 'The staggered voussoirs from several edges at once (red), redrawn with straight edges between their corners: two opposite sides and all sides of the creases vault, supports and free edges of the lips vault, free edges of the Calgary vault, the opening of the drop-downs vault, all in grey.',
+                alt: 'The staggered voussoirs from several edges at once (red), redrawn on their junctions with straight edges and similar sizes: two opposite sides and all sides of the creases vault, supports and free edges of the lips vault, free edges of the Calgary vault, the opening of the drop-downs vault, all in grey.',
                 step: {
-                  title: 'Tiling 1 from several edges, straight edges',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges-straight.jpg?v=2',
+                  title: 'Tiling 1 from several edges, straight edges between junctions',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges-straight.jpg?v=3',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                 },
               },
