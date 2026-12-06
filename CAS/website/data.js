@@ -1022,6 +1022,15 @@ slides:
                 },
               },
               {
+                key: 'armadillo-discretization-dual',
+                alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
+                step: {
+                  title: 'Tiling 2 on RhinoVAULT vaults: uniform cells → planar blocks',
+                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
+                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                },
+              },
+              {
                 key: 'armadillo-discretization-rhinovault',
                 alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
                 step: {
@@ -1064,15 +1073,6 @@ slides:
                   title: 'Tiling 1 from several edges, straight edges between junctions',
                   image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges-straight.jpg?v=3',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-                },
-              },
-              {
-                key: 'armadillo-discretization-dual',
-                alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
-                step: {
-                  title: 'Tiling 2 on RhinoVAULT vaults: uniform cells → planar blocks',
-                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=11',
-                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
                 },
               },
               {
