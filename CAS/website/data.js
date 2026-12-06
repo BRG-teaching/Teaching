@@ -1032,19 +1032,37 @@ slides:
               },
               {
                 key: 'armadillo-courses-one-edge',
-                alt: 'Staggered course voussoirs on the creases, lips, drop-downs and Calgary vaults, one variant for every edge of the outline: the courses start parallel to the selected edge (red), a polyline between two corners, and run across to the far edges, all in grey.',
+                alt: 'Staggered course voussoirs on the creases, lips, drop-downs and Calgary vaults, one variant for every edge of the outline: the courses start parallel to the selected edge (red), a polyline between two corners, and run across to the far edges; every head joint sits about half a voussoir from the joints of the course below, all in grey.',
                 step: {
                   title: 'Tiling 1 from one edge: every edge between two corners',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge.jpg?v=1',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge.jpg?v=2',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                 },
               },
               {
                 key: 'armadillo-courses-several-edges',
-                alt: 'Staggered course voussoirs started from several edges at once (red): two opposite sides and all sides of the creases vault, the three supports and the three free edges of the lips vault, the whole opening of the drop-downs vault, the four supports and the four free edges of the Calgary vault; courses from different edges meet along ridges, all in grey.',
+                alt: 'Staggered course voussoirs started from several edges at once (red): two opposite sides and all sides of the creases vault, the three supports and the three free edges of the lips vault, the whole opening of the drop-downs vault, the four supports and the four free edges of the Calgary vault; courses from different edges meet along ridges; head joints in half bond, all in grey.',
                 step: {
                   title: 'Tiling 1 from several edges: supports, free edges, opposite sides',
-                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges.jpg?v=1',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges.jpg?v=2',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
+                key: 'armadillo-courses-one-edge-straight',
+                alt: 'The same staggered voussoirs from every single edge (red) of the creases, lips, drop-downs and Calgary vaults, each voussoir redrawn with straight edges between its corners, the corners of its neighbours kept on its sides, all in grey.',
+                step: {
+                  title: 'Tiling 1 from one edge, straight edges',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-one-edge-straight.jpg?v=1',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
+                key: 'armadillo-courses-several-edges-straight',
+                alt: 'The staggered voussoirs from several edges at once (red), redrawn with straight edges between their corners: two opposite sides and all sides of the creases vault, supports and free edges of the lips and Calgary vaults, the opening of the drop-downs vault, all in grey.',
+                step: {
+                  title: 'Tiling 1 from several edges, straight edges',
+                  image: 'presentations/armadillo/rhinovault-vaults-courses-several-edges-straight.jpg?v=1',
                   link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
                 },
               },
