@@ -1209,12 +1209,12 @@ slides:
               },
               {
                 key: 'striatus-skeleton-bridges',
-                alt: 'The six skeleton topologies built as bridges the way Striatus was: a key block at every branch ringed by voussoirs, even deck blocks along the walkways, and balustrade blocks on the free edges, staggered against the deck.',
+                alt: 'The nine skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, staggered against the deck.',
                 gallery: {
                   title: 'Skeleton topologies as bridges',
                   rows: [1],
                   items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=11', width: 3717, height: 2113, caption: 'Wide walkways (2.6 m), low 0.9 m balustrades; scaled so the widest foot is 3 m. Each line of the skeleton cut straight across into even blocks of about 3 m², its faces left and right of the spine; every joint straight between its corners, nodes of four or more joints opened into Y chains. Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
+                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=12', width: 3732, height: 2120, caption: 'Wide walkways (2.6 m), low 0.9 m hollow balustrades; scaled so the widest foot is 3 m. Every deck block is one subdivision zone of the skeleton (its two coarse quads, both sides of the spine, Fig. 8b), three blocks in a Y at every node; every joint a straight line between its corners and one flat plane shared by both blocks (Fig. 16). Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
                   ],
                   credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
                 },
