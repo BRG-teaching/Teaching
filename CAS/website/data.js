@@ -1445,14 +1445,15 @@ slides:
               },
             },
             {
-              key: 'hilo-supports',
-              alt: 'The supports of the HiLo roof from the project CAD files, seen from the camera of the form finding slide: four guyed steel towers, the west one 2.3 m and the other three 4.0 m high, each carrying a concrete plate with the reinforced foot of the shell; the fifth support, the south funnel, stands on the NEST slab. The roof is drawn as a light outline.',
+              key: 'hilo-scaffolding',
+              alt: 'The scaffolding that held the HiLo cable net and the wet concrete, from the camera of the form finding slide, with the net (left) and without it (right): timber boundary beams along the 98 perimeter anchors of the net, straight glulam pieces about 1.8 m long; at every joint a vertical prop and a diagonal prop inside the beam, working in compression, on foot plates on the NEST slab; the four guyed steel towers with their bearing plates, concrete plates and shell feet; steel rings at the five supports of the net, the south one on the slab. Towers, plates and slab from the HiLo CAD files; beams and props modelled after Méndez Echenagucia et al. 2019.',
               gallery: {
-                title: 'HiLo supports',
+                title: 'HiLo scaffolding and shoring',
                 items: [
-                  { image: 'presentations/fd/hilo/supports.png', width: 2127, height: 1605, caption: 'Towers and shell feet' },
+                  { image: 'presentations/fd/hilo/scaffold-net.png', width: 2021, height: 1718, caption: 'Net on the scaffolding' },
+                  { image: 'presentations/fd/hilo/scaffold.png', width: 2021, height: 1718, caption: 'Beams, props and towers' },
                 ],
-                credit: 'From the HiLo CAD files, 2021',
+                credit: 'Towers from the HiLo CAD files; beams and props modelled after Méndez Echenagucia 2019',
               },
             },
             {
