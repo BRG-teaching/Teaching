@@ -1277,14 +1277,10 @@ slides:
             },
             {
               key: 'hilo-pattern',
-              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one fan of straight strips per support, bounded by the main ties of the spine between the five singular nodes and the high points and, where the strips end, by short steps along the cables. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
+              alt: 'The HiLo cable net from the same camera as the form finding slide: all 98 cables of the built net, 998 nodes, faces tinted by the five patches, one per support, with the main ties of the spine between them in black.',
               gallery: {
                 title: 'HiLo pattern',
-                rows: [3],
-                phoneRows: [1, 1, 1],
                 items: [
-                  { image: 'presentations/fd/hilo/pattern-patches.png?v=2', width: 2152, height: 1275, caption: 'Five patches' },
-                  { image: 'presentations/fd/hilo/pattern-coarse.png?v=2', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
                   { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
                 ],
                 credit: 'After Veenendaal, Bakker, Block 2015',
