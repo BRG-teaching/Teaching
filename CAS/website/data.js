@@ -695,6 +695,26 @@ slides:
             { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3 with globally smooth seam-free arch courses, over-extended boundaries and zero missing corner triangles.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg?v=14' } },
             { key: 'mada-step-tiles_all', alt: 'MADA vault: all three tile layers assembled on falsework (6,074 tiles, 0 collisions).', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg?v=14' } },
             {
+              key: 'mada-construction',
+              alt: 'Original exploded drawing of the UTS (a) and MADA (b) ribbed tile vaults, from top: force diagram, thrust network, tile fills, tile ribs, falsework. For MADA the falsework is a grid of planar timber stud walls under the ribs only.',
+              caseStudy: {
+                image: 'presentations/tna/mada-falsework-exploded.png',
+                imageAlt: 'Exploded axonometric of two ribbed tile vaults: force diagram, thrust network, fills, ribs and falsework, UTS on the left, MADA on the right.',
+                imageMax: 620,
+                credit: 'Block et al., Ribbed tile vaulting, FABRICATE 2014, Fig. 2: (a) UTS 2012, (b) MADA 2013.',
+                title: 'MADA: falsework and construction',
+                points: [
+                  'Ribs straight in plan, so the falsework is a grid of planar timber stud walls',
+                  'Falsework only under the ribs; two masonite rib profiles screwed to the studs',
+                  'Stud lengths and rib cutting sheets exported from the model; 1:1 plan printed and taped on the floor',
+                  'Ribs first: tiles laid long side to long side along the falsework, three layers',
+                  'Fills built in space without formwork, fast-setting mortar, two layers',
+                  'Every layer at another angle to the one below',
+                  'Decentring only after the whole vault was closed',
+                ],
+              },
+            },
+            {
               key: 'mada-mesh-abc',
               alt: 'MADA ribbed tile vault mesh workflow in orthographic view: (a) welded CGAL triangulated mesh, (b) smooth opening-closed C2 unit-speed arch course field and stripes, (c) 3-layer collision-free masonry tiling (6,074 tiles, 0 collisions).',
               step: {
@@ -1198,6 +1218,21 @@ slides:
               },
             },
             {
+              key: 'armadillo-fabrication-erection',
+              alt: 'Armadillo vault fabrication and erection, original paper figures: a single voussoir with its flat extrados, ruled load-bearing faces, rough intrados and registration notch; the falsework of height-adjustable scaffolding towers carrying cut timber grillages; voussoirs set on the falsework with lightweight jib cranes.',
+              gallery: {
+                title: 'Armadillo: voussoir, falsework and erection',
+                rows: [3],
+                phoneRows: [1, 2],
+                items: [
+                  { image: 'presentations/armadillo/armadillo-voussoir.png', width: 1091, height: 692, caption: 'Voussoir: flat extrados, ruled faces, notch' },
+                  { image: 'presentations/armadillo/armadillo-falsework.jpg', width: 801, height: 702, caption: 'Scaffold towers, cut timber grillages' },
+                  { image: 'presentations/armadillo/armadillo-setting-voussoirs.jpg', width: 801, height: 501, caption: 'Setting voussoirs with jib cranes' },
+                ],
+                credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, The Structural Engineer 2018, Figs. 9, 20, 21. 399 limestone voussoirs cut in five weeks on a 5-axis saw (0.75 mm tolerance), built dry from the supports up, keystones cut last on site, decentred in 0.5 mm steps.',
+              },
+            },
+            {
               key: 'armadillo-references',
               alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
               references: {
@@ -1373,6 +1408,21 @@ slides:
                 credit: 'From the HiLo CAD files, 2021',
               },
             },
+            {
+              key: 'hilo-details',
+              alt: 'HiLo details and tests, photos: a full-scale mock-up of the roof build-up with concrete, insulation and waterproofing; a load test on a ribbed concrete sandwich specimen; a timber test frame with a tensioned fabric formwork.',
+              gallery: {
+                title: 'HiLo: roof build-up, tests and formwork',
+                rows: [3],
+                phoneRows: [1, 2],
+                items: [
+                  { image: 'presentations/fd/hilo/roof-mockup.jpg', width: 2048, height: 1152, caption: 'Roof build-up mock-up' },
+                  { image: 'presentations/fd/hilo/sandwich-load-test.jpg', width: 2048, height: 1152, caption: 'Sandwich shell load test' },
+                  { image: 'presentations/fd/hilo/formwork-test-frame.jpg', width: 1920, height: 1080, caption: 'Fabric formwork test frame' },
+                ],
+                credit: 'Photos: Block Research Group, ETH Zurich. Veenendaal et al., IASS 2015; Méndez Echenagucia et al., Structures 2019.',
+              },
+            },
           ],
         },
       },
@@ -1503,6 +1553,37 @@ slides:
                   { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
                 ],
                 credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above, Phoenix).',
+              },
+            },
+            {
+              key: 'striatus-fabrication-assembly',
+              alt: 'Striatus fabrication and assembly, original paper figure: (a) a block printed by the robot, (b) prepared for transport, (c, d, e) shipped and stored on site in Venice, (f) the timber waffle falsework with a spider crane, (g) deck blocks placed, (h) the keystone balustrade block placed.',
+              caseStudy: {
+                image: 'presentations/striatus/striatus-fabrication-assembly.jpg',
+                imageAlt: 'Eight photos: robotic printing, transport by forklift and boat, storage on site, the timber waffle scaffold, deck blocks and the keystone balustrade block being placed.',
+                credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 28.',
+                title: 'Striatus: printing, supports and assembly',
+                points: [
+                  '53 blocks, 7883 print planes, 58 km of print path, 84 h on one 6-axis robot; 200 to 800 kg each, 24.5 t in all',
+                  'Joints: plastic foil on a sacrificial printed raft, top faces sanded, laser-cut neoprene pads between blocks',
+                  'Foundations poured, steel footings and tension ties installed first',
+                  'CNC-cut timber waffle falsework, assembled on site',
+                  'Deck blocks first, then balustrade arches, each from the feet to the keystone',
+                  'Falsework lowered step by step until the arch carried itself',
+                  'One spider crane, five people, 35 days on site',
+                ],
+              },
+            },
+            {
+              key: 'striatus-block-sections',
+              alt: 'Striatus printed test blocks, original paper figure: hollow printed blocks with two outer walls and a zigzag stiffener between them, a caliper measuring a printed wall.',
+              gallery: {
+                title: 'Striatus: hollow printed blocks',
+                rows: [1],
+                items: [
+                  { image: 'presentations/striatus/striatus-print-tests.jpg', width: 2400, height: 559, caption: 'Hollow blocks: two outer walls with a zigzag stiffener between them, layers inclined across the force flow, unreinforced' },
+                ],
+                credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 25: material testing and prototyping.',
               },
             },
             {
