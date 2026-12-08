@@ -92,7 +92,7 @@ const ethCas = [
 
   <section id="timeline" class="wrap block">
     <h2>Course timeline</h2>
-    <p class="note">11 ECTS ≈ 34–42 full working days = 4 months at half workload · each block = 2 weeks</p>
+    <p class="note">10 ECTS ≈ 31–38 full working days = 4 months at half workload · each block = 2 weeks</p>
     <div class="tl-scroll">
       <div class="tl">
         <div class="tl-label">Teaching</div>
