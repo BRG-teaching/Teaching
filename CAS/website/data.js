@@ -651,8 +651,8 @@ slides:
       },
     },
     {
-      n: 8, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'MADA',
-      title: 'MADA Tile Vault',
+      n: 8, color: '#dc4b8d', weeks: 'Case study', study: true,
+      title: 'Tile Vaulting',
       logo: 'tile-chapter.svg',
       focus: [
         { logo: 'tile-courses.svg', label: 'Surface striping' },
@@ -660,9 +660,9 @@ slides:
         { logo: 'tile-flat.svg', label: 'Flat tiles' },
       ],
       contents: {
-        lead: 'From a funicular shell to every tile on it.',
+        lead: 'From a funicular vault to every tile on it.',
         presentation: {
-          label: 'MADA tile vault presentation',
+          label: 'Tile vaulting presentation',
           slides: [
             {
               key: 'mada-ribbed-tile-vault',
@@ -979,20 +979,17 @@ slides:
         },
       },
       resources: {
-        lead: 'The rebuild scripts and the methods.',
+        lead: 'Key technique: Thrust Network Analysis.',
         items: [
-          'compas_tna: thrust network analysis',
-          'template_tiling: MADA steps, flat tiles, brick matching',
-          'Instant Meshes and QuadriFlow: field-aligned quad meshes',
-          'Study cases: MADA vault, 17 Catalan vault and stair topologies',
+          'compas_tna: the vault',
+          'template_tiling: courses, quads and tiles',
         ],
       },
       submission: {
-        lead: 'A vault from Thrust Network Analysis, tiled.',
+        lead: 'A vault, tiled.',
         items: [
-          'A course field on the vault surface',
-          'Flat tiles at true size, cut only at the outline, none overlapping',
-          'Two tiling methods compared on the same vault',
+          'Courses on the vault surface',
+          'Flat tiles, cut only at the outline',
         ],
       },
     },
