@@ -655,6 +655,22 @@ slides:
               },
             },
             {
+              key: 'mada-as-built',
+              alt: 'As-built drawings of the MADA vault from the paper, front, side and top view in the gallery, beside the site and fabrication details.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/mada_as_built_fig6.jpg?v=1',
+                imageAlt: 'As-built drawings of the MADA vault: front and side sections through the gallery and the plan with the vault between the columns.',
+                credit: 'Block et al., FABRICATE 2014, Fig. 6',
+                title: 'Site and tiles',
+                points: [
+                  'Built inside a gallery, springing from its floor and a wall',
+                  'Hollow clay tiles, three cuts each for clean edges',
+                  'Dental plaster for the first layer, setting in about 10 s',
+                  'Quad patches between straight ribs: little tile cutting in the fills',
+                ],
+              },
+            },
+            {
               key: 'mada-falsework-photo',
               alt: 'The MADA vault under construction: tile ribs on the timber stud-wall falsework with the first fills built in space, beside the exploded construction scheme of the ribs on the falsework.',
               gallery: {
@@ -673,22 +689,6 @@ slides:
                 credit: 'Photos: Dean Lau Tim Ling, in Block et al., FABRICATE 2014, Fig. 7',
                 items: [
                   { image: 'presentations/tiling/fabrication/mada_time_lapse_fig7.jpg?v=1', width: 1528, height: 548, caption: 'Time lapse, the 24 frames in order' },
-                ],
-              },
-            },
-            {
-              key: 'mada-as-built',
-              alt: 'As-built drawings of the MADA vault from the paper, front, side and top view in the gallery, beside the site and fabrication details.',
-              caseStudy: {
-                image: 'presentations/tiling/fabrication/mada_as_built_fig6.jpg?v=1',
-                imageAlt: 'As-built drawings of the MADA vault: front and side sections through the gallery and the plan with the vault between the columns.',
-                credit: 'Block et al., FABRICATE 2014, Fig. 6',
-                title: 'Site and tiles',
-                points: [
-                  'Built inside a gallery, springing from its floor and a wall',
-                  'Hollow clay tiles, three cuts each for clean edges',
-                  'Dental plaster for the first layer, setting in about 10 s',
-                  'Quad patches between straight ribs: little tile cutting in the fills',
                 ],
               },
             },
@@ -713,6 +713,23 @@ slides:
               },
             },
             {
+              key: 'uts-vault',
+              alt: 'The UTS ribbed tile vault in Sydney, 2012, the first of the two workshops, beside what was hard there and what MADA changed.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/uts_vault_bayl_smith_fig11.jpg?v=1',
+                imageAlt: 'The UTS ribbed tile vault: hexagonal strips of tile ribs on the floor of an old brick hall.',
+                credit: 'UTS vault, Sydney 2012. Photo: Michael Ford, in Bayl-Smith et al. 2013, Fig. 11',
+                title: 'The first workshop: UTS, 2012',
+                points: [
+                  'Hexagonal strips of ribs, curved in plan and section, touching, not crossing',
+                  'Falsework of EPS foam blocks and cardboard profiles, also the access steps',
+                  'Concrete roof tiles cut in quarters; U-shaped ribs of three tiles',
+                  'Ribs decentred before the fills; much custom tile cutting',
+                  'MADA, May 2013 (Block, Bellamy, Schork, Van Horne): ribs straight in plan to make all of this simple',
+                ],
+              },
+            },
+            {
               key: 'mada-form-finding-stages',
               alt: 'The finished MADA vault beside its form diagram, force diagram and thrust network, with the two stages of its form finding: ribs alone on a coarse grid, then curves through the nodes, ribs straightened in plan.',
               caseStudy: {
@@ -727,23 +744,6 @@ slides:
                   'Stage 2: curves through the nodes give the rib and fill surfaces',
                   'Ribs straightened in plan: the thrust stays inside the rib width',
                   'Ribs follow the surface and twist: two profiles on each stud wall',
-                ],
-              },
-            },
-            {
-              key: 'uts-vault',
-              alt: 'The UTS ribbed tile vault in Sydney, 2012, the first of the two workshops, beside what was hard there and what MADA changed.',
-              caseStudy: {
-                image: 'presentations/tiling/fabrication/uts_vault_bayl_smith_fig11.jpg?v=1',
-                imageAlt: 'The UTS ribbed tile vault: hexagonal strips of tile ribs on the floor of an old brick hall.',
-                credit: 'UTS vault, Sydney 2012. Photo: Michael Ford, in Bayl-Smith et al. 2013, Fig. 11',
-                title: 'The first workshop: UTS, 2012',
-                points: [
-                  'Hexagonal strips of ribs, curved in plan and section, touching, not crossing',
-                  'Falsework of EPS foam blocks and cardboard profiles, also the access steps',
-                  'Concrete roof tiles cut in quarters; U-shaped ribs of three tiles',
-                  'Ribs decentred before the fills; much custom tile cutting',
-                  'MADA, May 2013 (Block, Bellamy, Schork, Van Horne): ribs straight in plan to make all of this simple',
                 ],
               },
             },
@@ -1124,6 +1124,41 @@ slides:
               },
             },
             {
+              key: 'armadillo-stone-cutting',
+              alt: 'Stone cutting of the Armadillo voussoirs: a five-axis circular saw cuts parallel channels into a limestone block; the thin fins left between the channels are broken off by hand with a hammer, leaving the rough intrados that follows the force flow.',
+              gallery: {
+                title: 'Stone cutting: 5-axis saw channels → fins broken off by hand',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-stone-saw.jpg', width: 2048, height: 1363, caption: 'Flat extrados and bearing faces, channels in the intrados' },
+                  { image: 'presentations/armadillo/armadillo-stone-fins.jpg', width: 2048, height: 1363, caption: 'Fins hammered off: rough intrados' },
+                ],
+                rows: [2],
+              },
+            },
+            {
+              key: 'armadillo-falsework',
+              alt: 'Assembly of the Armadillo vault: an aerial view of the voussoirs laid from the supports upward on timber formwork grillages carried by height-adjustable scaffolding towers, and a top view of masons placing one voussoir.',
+              gallery: {
+                title: 'Falsework: scaffold towers + timber grillages → keystones last → decentring',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-falsework-aerial.jpg', width: 2048, height: 1152, caption: 'Voussoirs laid from the supports up on the falsework' },
+                  { image: 'presentations/armadillo/armadillo-falsework-placing.jpg', width: 2048, height: 1152, caption: 'Placing a voussoir on wooden shims' },
+                ],
+                rows: [2],
+              },
+            },
+            {
+              key: 'armadillo-as-built-supports',
+              alt: 'The finished Armadillo vault in the Corderie dell’Arsenale: the springing stones sit on black finned steel support boxes on the floor; the ties run under low steel ramps.',
+              gallery: {
+                title: 'As built: finned steel supports on grout, ties under floor ramps',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-as-built-supports.jpg', width: 2048, height: 1152, caption: '' },
+                ],
+                rows: [1],
+              },
+            },
+            {
               key: 'armadillo-stone-anatomy',
               alt: 'Visitors standing on the finished Armadillo vault; the stepped flat extrados of the stones is visible.',
               caseStudy: {
@@ -1265,30 +1300,6 @@ slides:
               },
             },
             {
-              key: 'armadillo-stone-cutting',
-              alt: 'Stone cutting of the Armadillo voussoirs: a five-axis circular saw cuts parallel channels into a limestone block; the thin fins left between the channels are broken off by hand with a hammer, leaving the rough intrados that follows the force flow.',
-              gallery: {
-                title: 'Stone cutting: 5-axis saw channels → fins broken off by hand',
-                items: [
-                  { image: 'presentations/armadillo/armadillo-stone-saw.jpg', width: 2048, height: 1363, caption: 'Flat extrados and bearing faces, channels in the intrados' },
-                  { image: 'presentations/armadillo/armadillo-stone-fins.jpg', width: 2048, height: 1363, caption: 'Fins hammered off: rough intrados' },
-                ],
-                rows: [2],
-              },
-            },
-            {
-              key: 'armadillo-falsework',
-              alt: 'Assembly of the Armadillo vault: an aerial view of the voussoirs laid from the supports upward on timber formwork grillages carried by height-adjustable scaffolding towers, and a top view of masons placing one voussoir.',
-              gallery: {
-                title: 'Falsework: scaffold towers + timber grillages → keystones last → decentring',
-                items: [
-                  { image: 'presentations/armadillo/armadillo-falsework-aerial.jpg', width: 2048, height: 1152, caption: 'Voussoirs laid from the supports up on the falsework' },
-                  { image: 'presentations/armadillo/armadillo-falsework-placing.jpg', width: 2048, height: 1152, caption: 'Placing a voussoir on wooden shims' },
-                ],
-                rows: [2],
-              },
-            },
-            {
               key: 'armadillo-stones-3d',
               alt: 'The 399 as-built stones of the Armadillo vault in grey, without supports: a 3D view from the side and the plan from below.',
               step: {
@@ -1303,17 +1314,6 @@ slides:
                 title: 'Supports: finned steel boxes, six ties and the inner steel triangle',
                 image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=3',
                 link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
-              },
-            },
-            {
-              key: 'armadillo-as-built-supports',
-              alt: 'The finished Armadillo vault in the Corderie dell’Arsenale: the springing stones sit on black finned steel support boxes on the floor; the ties run under low steel ramps.',
-              gallery: {
-                title: 'As built: finned steel supports on grout, ties under floor ramps',
-                items: [
-                  { image: 'presentations/armadillo/armadillo-as-built-supports.jpg', width: 2048, height: 1152, caption: '' },
-                ],
-                rows: [1],
               },
             },
             {
@@ -1414,6 +1414,21 @@ slides:
                   { image: 'presentations/fd/hilo/construction-shell.jpg', width: 2048, height: 1365, caption: 'Concrete shell, 2021' },
                 ],
                 credit: 'Photos: Block Research Group, ETH Zurich; concrete shell: Juney Lee.',
+              },
+            },
+            {
+              key: 'hilo-details',
+              alt: 'HiLo details and tests, photos: a full-scale mock-up of the roof build-up with concrete, insulation and waterproofing; a load test on a ribbed concrete sandwich specimen; a timber test frame with a tensioned fabric formwork.',
+              gallery: {
+                title: 'HiLo: roof build-up, tests and formwork',
+                rows: [3],
+                phoneRows: [1, 2],
+                items: [
+                  { image: 'presentations/fd/hilo/roof-mockup.jpg', width: 2048, height: 1152, caption: 'Roof build-up mock-up' },
+                  { image: 'presentations/fd/hilo/sandwich-load-test.jpg', width: 2048, height: 1152, caption: 'Sandwich shell load test' },
+                  { image: 'presentations/fd/hilo/formwork-test-frame.jpg', width: 1920, height: 1080, caption: 'Fabric formwork test frame' },
+                ],
+                credit: 'Photos: Block Research Group, ETH Zurich. Veenendaal et al., IASS 2015; Méndez Echenagucia et al., Structures 2019.',
               },
             },
             {
@@ -1542,21 +1557,6 @@ slides:
                 credit: 'From the HiLo CAD files, 2021',
               },
             },
-            {
-              key: 'hilo-details',
-              alt: 'HiLo details and tests, photos: a full-scale mock-up of the roof build-up with concrete, insulation and waterproofing; a load test on a ribbed concrete sandwich specimen; a timber test frame with a tensioned fabric formwork.',
-              gallery: {
-                title: 'HiLo: roof build-up, tests and formwork',
-                rows: [3],
-                phoneRows: [1, 2],
-                items: [
-                  { image: 'presentations/fd/hilo/roof-mockup.jpg', width: 2048, height: 1152, caption: 'Roof build-up mock-up' },
-                  { image: 'presentations/fd/hilo/sandwich-load-test.jpg', width: 2048, height: 1152, caption: 'Sandwich shell load test' },
-                  { image: 'presentations/fd/hilo/formwork-test-frame.jpg', width: 1920, height: 1080, caption: 'Fabric formwork test frame' },
-                ],
-                credit: 'Photos: Block Research Group, ETH Zurich. Veenendaal et al., IASS 2015; Méndez Echenagucia et al., Structures 2019.',
-              },
-            },
           ],
         },
       },
@@ -1640,18 +1640,32 @@ slides:
               },
             },
             {
-              key: 'striatus-rhinovault',
-              alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
-              interactiveDrawing: {
-                methodTitle: 'RhinoVAULT gitbook',
-                methodSub: 'tools',
-                presentations: [
-                  { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
+              key: 'striatus-block-sections',
+              alt: 'Striatus printed test blocks, original paper figure: hollow printed blocks with two outer walls and a zigzag stiffener between them, a caliper measuring a printed wall.',
+              gallery: {
+                title: 'Striatus: hollow printed blocks',
+                rows: [1],
+                items: [
+                  { image: 'presentations/striatus/striatus-print-tests.jpg', width: 2400, height: 559, caption: 'Hollow blocks: two outer walls with a zigzag stiffener between them, layers inclined across the force flow, unreinforced' },
                 ],
-                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
-                url: 'https://blockresearchgroup.gitbook.io/rhinovault',
-                hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
+                credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 25: material testing and prototyping.',
+              },
+            },
+            {
+              key: 'striatus-phoenix',
+              alt: 'The Phoenix bridge at the Holcim Innovation Center in Lyon, 2023, beside the changes made after Striatus.',
+              caseStudy: {
+                image: 'presentations/striatus/phoenix-bridge.jpg?v=2',
+                imageAlt: 'The Phoenix bridge, a printed concrete arch footbridge with balustrade arches, in Lyon.',
+                credit: 'Phoenix, Lyon 2023. Photo: Alessandro Dell’Endice. Dell’Endice et al., The Phoenix bridge, FABRICATE 2024.',
+                title: 'Phoenix: lessons from Striatus',
+                points: [
+                  'Striatus: blocks too big to handle, keystone gaps, falsework errors, 90 MPa concrete',
+                  'Shallower arch, no steps; 104 smaller blocks, about 25 t',
+                  'Vertical stiffeners only, single 48 mm print layers, no raft, 67 h of printing',
+                  '50 MPa ink, a third recycled, including crushed Striatus blocks',
+                  'Reusable falsework: standard scaffold and steel beams, blocks set in cassettes',
+                ],
               },
             },
             {
@@ -1665,6 +1679,21 @@ slides:
                 ],
                 rows: [1, 1],
                 credit: 'Bhooshan et al. 2022, Figs. 2 and 9 (original vector figures).',
+              },
+            },
+            {
+              key: 'striatus-rhinovault',
+              alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
+              interactiveDrawing: {
+                methodTitle: 'RhinoVAULT gitbook',
+                methodSub: 'tools',
+                presentations: [
+                  { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
+                ],
+                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
+                url: 'https://blockresearchgroup.gitbook.io/rhinovault',
+                hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
               },
             },
             {
@@ -1709,18 +1738,6 @@ slides:
               },
             },
             {
-              key: 'striatus-block-sections',
-              alt: 'Striatus printed test blocks, original paper figure: hollow printed blocks with two outer walls and a zigzag stiffener between them, a caliper measuring a printed wall.',
-              gallery: {
-                title: 'Striatus: hollow printed blocks',
-                rows: [1],
-                items: [
-                  { image: 'presentations/striatus/striatus-print-tests.jpg', width: 2400, height: 559, caption: 'Hollow blocks: two outer walls with a zigzag stiffener between them, layers inclined across the force flow, unreinforced' },
-                ],
-                credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 25: material testing and prototyping.',
-              },
-            },
-            {
               key: 'striatus-two-systems',
               alt: 'Original paper figure: a cross-section of Striatus at mid-span with the force of the balustrade on the deck, its normal and shear components, for the first deck-balustrade joint angle (a) and the reversed angle that was built (b).',
               caseStudy: {
@@ -1756,23 +1773,6 @@ slides:
                   'Steel-band tension ties along the skeleton close the tied arch',
                   'Ties activated by the thrust through slotted holes, then the nuts tightened',
                   'Tension and compression kept apart, ties left visible',
-                ],
-              },
-            },
-            {
-              key: 'striatus-phoenix',
-              alt: 'The Phoenix bridge at the Holcim Innovation Center in Lyon, 2023, beside the changes made after Striatus.',
-              caseStudy: {
-                image: 'presentations/striatus/phoenix-bridge.jpg?v=2',
-                imageAlt: 'The Phoenix bridge, a printed concrete arch footbridge with balustrade arches, in Lyon.',
-                credit: 'Phoenix, Lyon 2023. Photo: Alessandro Dell’Endice. Dell’Endice et al., The Phoenix bridge, FABRICATE 2024.',
-                title: 'Phoenix: lessons from Striatus',
-                points: [
-                  'Striatus: blocks too big to handle, keystone gaps, falsework errors, 90 MPa concrete',
-                  'Shallower arch, no steps; 104 smaller blocks, about 25 t',
-                  'Vertical stiffeners only, single 48 mm print layers, no raft, 67 h of printing',
-                  '50 MPa ink, a third recycled, including crushed Striatus blocks',
-                  'Reusable falsework: standard scaffold and steel beams, blocks set in cassettes',
                 ],
               },
             },
