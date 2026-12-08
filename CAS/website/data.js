@@ -651,7 +651,7 @@ slides:
       },
     },
     {
-      n: 8, color: '#e85a72', weeks: 'Case study', study: true, short: 'MADA',
+      n: 8, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'MADA',
       title: 'MADA Tile Vault',
       logo: 'tile-chapter.svg',
       focus: [
@@ -997,9 +997,14 @@ slides:
       },
     },
     {
-      n: 9, color: '#f0715f', weeks: 'Case study', study: true, short: 'Armadillo',
+      n: 9, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'Armadillo',
       title: 'Armadillo Vault',
       logo: 'slide03-icon12.svg',
+      focus: [
+        { logo: 'armadillo-network.svg', label: 'Thrust network' },
+        { logo: 'armadillo-courses.svg', label: 'Courses' },
+        { logo: 'armadillo-stones.svg', label: 'Cut stones' },
+      ],
       contents: {
         lead: 'A freeform stone vault rebuilt: thrust network, stones, and discretization into courses and blocks.',
         presentation: {
@@ -1165,9 +1170,21 @@ slides:
           ],
         },
       },
+      resources: {
+        lead: 'Key form-finding technique: best-fit Thrust Network Analysis.',
+        items: [
+          'RhinoVAULT, compas_tna',
+        ],
+      },
+      submission: {
+        lead: 'A vault cut into stones.',
+        items: [
+          'Thrust network, courses and staggered voussoirs',
+        ],
+      },
     },
     {
-      n: 10, color: '#f37a54', weeks: 'Case study', study: true, short: 'HiLo',
+      n: 10, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'HiLo',
       title: 'HiLo',
       logo: 'hilo-chapter.svg',
       focus: [
@@ -1300,13 +1317,13 @@ slides:
       },
     },
     {
-      n: 11, color: '#f68349', weeks: 'Case study', study: true, short: 'Striatus',
+      n: 11, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'Striatus',
       title: 'Striatus and Phoenix Bridges',
       logo: 'slide03-icon10.svg',
       focus: [
-        { logo: 'slide09-icon01.svg', label: 'Skeleton to thrust network' },
-        { logo: 'slide10-icon01.svg', label: 'Blocks and balustrades' },
-        { logo: 'slide09-icon03.svg', label: 'Assembly and circularity' },
+        { logo: 'striatus-skeleton.svg', label: 'Skeleton graph' },
+        { logo: 'striatus-arch.svg', label: 'Thrust network' },
+        { logo: 'striatus-blocks.svg', label: 'Printed blocks' },
       ],
       contents: {
         lead: 'A 3D-printed masonry bridge rebuilt with compas_tna.',
@@ -1466,20 +1483,20 @@ slides:
           ],
         },
         items: [
-          'Striatus and Phoenix: unreinforced 3D-printed concrete arch bridges',
-          'Form diagram from a skeleton graph, thrust network with compas_tna',
-          'Skeleton topologies as bridges: Y, X, star, H, rings, trees',
-          'Deck blocks as subdivision zones, planar joints',
-          'Hollow printed balustrades, steel shoes and tension ties',
-          'Assembly, disassembly and reuse of the blocks',
+          'Skeleton graph to thrust network',
+          'Deck and balustrade blocks with planar joints',
         ],
       },
       resources: {
-        lead: 'Packages and the rebuild scripts.',
+        lead: 'Key form-finding technique: Thrust Network Analysis from a skeleton graph.',
         items: [
-          'compas_tna: thrust network analysis',
-          'compas_skeleton: form diagrams from a graph',
-          'Study cases: Striatus Bridge, Phoenix Bridge',
+          'compas_tna, compas_skeleton',
+        ],
+      },
+      submission: {
+        lead: 'A bridge from a skeleton graph.',
+        items: [
+          'Thrust network and blocks with planar joints',
         ],
       },
     },

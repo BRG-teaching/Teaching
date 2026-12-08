@@ -64,6 +64,12 @@ window.CAS_ICON_SIZES = {
   "tile-courses.svg":[280,140],
   "tile-quads.svg":[280,140],
   "tile-flat.svg":[280,140],
+  "striatus-skeleton.svg":[280,140],
+  "striatus-arch.svg":[280,140],
+  "striatus-blocks.svg":[280,140],
+  "armadillo-network.svg":[280,140],
+  "armadillo-courses.svg":[280,140],
+  "armadillo-stones.svg":[280,140],
   "hilo-net.svg":[280,140],
   "hilo-strips.svg":[280,140],
   "hilo-unrolled.svg":[280,140]
