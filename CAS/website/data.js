@@ -1371,14 +1371,11 @@ slides:
             },
             {
               key: 'hilo-construction',
-              alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
+              alt: 'HiLo construction: the full-scale prototype of 2017 and the finished concrete shell under the weather tent.',
               gallery: {
                 title: 'HiLo: construction',
-                rows: [2, 2],
                 items: [
                   { image: 'presentations/fd/hilo/prototype-2017.jpg', width: 2048, height: 1152, caption: 'Full-scale prototype, 2017' },
-                  { image: 'presentations/fd/hilo/construction-net.jpg', width: 2048, height: 1153, caption: 'Cable net on the NEST roof' },
-                  { image: 'presentations/fd/hilo/construction-formwork.jpg', width: 1730, height: 1153, caption: 'Net, fabric and timber edge beams' },
                   { image: 'presentations/fd/hilo/construction-shell.jpg', width: 2048, height: 1365, caption: 'Concrete shell, 2021' },
                 ],
                 credit: 'Photos: Block Research Group, ETH Zurich; concrete shell: Juney Lee.',
@@ -1413,14 +1410,15 @@ slides:
             },
             {
               key: 'hilo-scaffolding',
-              alt: 'The scaffolding that held the HiLo cable net and the wet concrete, from the camera of the form finding slide, with the net (left) and without it (right): timber boundary beams along the 98 perimeter anchors of the net, straight glulam pieces about 1.8 m long; at every joint a vertical prop and a diagonal prop inside the beam, working in compression, on foot plates on the NEST slab; the four guyed steel towers with their bearing plates, concrete plates and shell feet; steel rings at the five supports of the net, the south one on the slab. Towers, plates and slab from the HiLo CAD files; beams and props modelled after Méndez Echenagucia et al. 2019.',
+              alt: 'The scaffolding and shoring that held the HiLo cable net and the wet concrete. Photos: the tensioned net seen from above on its timber edge beams and blue props; under the roof, the fabric shuttering, a timber edge beam and the props with their diagonal bracing. Model: timber boundary beams along the perimeter anchors of the net, a vertical and a diagonal prop at every beam joint on foot plates on the NEST slab, and the four guyed steel towers at the supports; towers from the HiLo CAD files, beams and props modelled after Méndez Echenagucia et al. 2019.',
               gallery: {
                 title: 'HiLo scaffolding and shoring',
                 items: [
-                  { image: 'presentations/fd/hilo/scaffold-net.png', width: 2021, height: 1718, caption: 'Net on the scaffolding' },
-                  { image: 'presentations/fd/hilo/scaffold.png', width: 2021, height: 1718, caption: 'Beams, props and towers' },
+                  { image: 'presentations/fd/hilo/construction-net.jpg', width: 2048, height: 1153, caption: 'Net on beams and props' },
+                  { image: 'presentations/fd/hilo/construction-formwork.jpg', width: 1730, height: 1153, caption: 'Props and bracing' },
+                  { image: 'presentations/fd/hilo/scaffold.png', width: 2021, height: 1718, caption: 'Model: beams, props, towers' },
                 ],
-                credit: 'Towers from the HiLo CAD files; beams and props modelled after Méndez Echenagucia 2019',
+                credit: 'Photos: Block Research Group, ETH Zurich. Model: towers from the HiLo CAD files, beams and props after Méndez Echenagucia 2019',
               },
             },
             {
