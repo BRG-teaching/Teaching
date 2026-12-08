@@ -1575,7 +1575,7 @@ slides:
               key: 'striatus-fabrication-assembly',
               alt: 'Striatus fabrication and assembly, original paper figure: (a) a block printed by the robot, (b) prepared for transport, (c, d, e) shipped and stored on site in Venice, (f) the timber waffle falsework with a spider crane, (g) deck blocks placed, (h) the keystone balustrade block placed.',
               caseStudy: {
-                image: 'presentations/striatus/striatus-fabrication-assembly.jpg',
+                image: 'presentations/striatus/striatus-fabrication-assembly.jpg?v=hr',
                 imageAlt: 'Eight photos: robotic printing, transport by forklift and boat, storage on site, the timber waffle scaffold, deck blocks and the keystone balustrade block being placed.',
                 credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 28.',
                 title: 'Striatus: printing, supports and assembly',
@@ -1597,7 +1597,7 @@ slides:
                 title: 'Striatus: hollow printed blocks',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-print-tests.jpg', width: 2400, height: 559, caption: 'Hollow blocks: two outer walls with a zigzag stiffener between them, layers inclined across the force flow, unreinforced' },
+                  { image: 'presentations/striatus/striatus-print-tests.jpg?v=hr', width: 4800, height: 1118, caption: 'Hollow blocks: two outer walls with a zigzag stiffener between them, layers inclined across the force flow, unreinforced' },
                 ],
                 credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 25: material testing and prototyping.',
               },
@@ -1625,8 +1625,8 @@ slides:
               gallery: {
                 title: 'Geometry and shape design',
                 items: [
-                  { image: 'presentations/striatus/striatus-plan-elevations.jpg?v=2', width: 2400, height: 1136, caption: 'a plan 16.6 × 11.7 m, b–d elevation and sections' },
-                  { image: 'presentations/striatus/striatus-shape-design.jpg?v=2', width: 2400, height: 986, caption: 'a spine graph, b coarse mesh, c–f subdivided and form-found mesh, g with balustrades' },
+                  { image: 'presentations/striatus/striatus-plan-elevations.jpg?v=hr', width: 4800, height: 2271, caption: 'a plan 16.6 × 11.7 m, b–d elevation and sections' },
+                  { image: 'presentations/striatus/striatus-shape-design.jpg?v=hr', width: 4800, height: 1972, caption: 'a spine graph, b coarse mesh, c–f subdivided and form-found mesh, g with balustrades' },
                 ],
                 rows: [1, 1],
                 credit: 'Bhooshan et al. 2022, Figs. 2 and 9 (original vector figures).',
@@ -1682,8 +1682,8 @@ slides:
                 title: 'Discretization and structural verification',
                 rows: [1, 1],
                 items: [
-                  { image: 'presentations/striatus/striatus-stereotomy.png', width: 2600, height: 1389, caption: 'Stereotomy: blocks every 4 edges along the spines, balustrades shifted by 2 (staggered), thickened, joints planarised' },
-                  { image: 'presentations/striatus/striatus-dem.png', width: 2600, height: 614, caption: 'Discrete element model: (a) contact forces at the joints, (b) self-weight displacements, (c) 45 kN load test' },
+                  { image: 'presentations/striatus/striatus-stereotomy.png?v=hr', width: 4800, height: 2565, caption: 'Stereotomy: blocks every 4 edges along the spines, balustrades shifted by 2 (staggered), thickened, joints planarised' },
+                  { image: 'presentations/striatus/striatus-dem.png?v=hr', width: 4800, height: 1132, caption: 'Discrete element model: (a) contact forces at the joints, (b) self-weight displacements, (c) 45 kN load test' },
                 ],
                 credit: 'Bhooshan et al. 2022, Figs. 10 and 23. Dry joints with neoprene pads, friction angle 25°; shear checked at every interface (Dell’Endice et al. 2023).',
               },
