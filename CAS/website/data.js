@@ -655,9 +655,9 @@ slides:
       title: 'Tile Vaulting',
       logo: 'tile-chapter.svg',
       focus: [
-        { logo: 'tile-courses.svg', label: 'Surface striping' },
-        { logo: 'tile-quads.svg', label: 'Quad remeshing' },
-        { logo: 'tile-flat.svg', label: 'Flat tiles' },
+        { logo: 'tile-network.svg', label: 'Thrust network' },
+        { logo: 'tile-falsework.svg', label: 'Ribs on falsework' },
+        { logo: 'tile-flat.svg', label: 'Tile layers' },
       ],
       contents: {
         lead: 'From a funicular vault to every tile on it.',
