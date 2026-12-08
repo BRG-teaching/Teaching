@@ -69,7 +69,7 @@ const ethCas = [
         <a :href="'#ch' + c.n">
           <spine :fill="c.n"></spine>
           <span class="toc-t"><span class="toc-n">Ch {{ c.n }}</span>{{ c.title }}</span>
-          <span class="toc-m">{{ c.ects }} ECTS · {{ c.hours }} h</span>
+          <span class="toc-m">{{ c.ects ? `${c.ects} ECTS · ${c.hours} h` : c.weeks }}</span>
         </a>
       </li>
     </ol>
@@ -128,7 +128,7 @@ const ethCas = [
   <section v-for="c in chapters" :key="c.n" :id="'ch' + c.n" class="chapter" :style="{ '--c': c.color, '--c-soft': c.color + '1f', '--c-mid': c.color + '38' }">
     <div class="wrap block">
       <spine :fill="c.n"></spine>
-      <p class="eyebrow">Chapter {{ c.n }} · {{ c.ects }} ECTS · {{ c.hours }} h<template v-if="c.steps"> · runs across the full course</template></p>
+      <p class="eyebrow">Chapter {{ c.n }}<template v-if="c.ects"> · {{ c.ects }} ECTS · {{ c.hours }} h</template><template v-if="c.steps"> · runs across the full course</template></p>
       <h2>{{ c.title }}</h2>
       <ul class="parts"><li>Introduction</li><li>Tutorials</li><li>Exercises</li></ul>
 

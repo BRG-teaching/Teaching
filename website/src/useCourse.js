@@ -82,5 +82,5 @@ export function useCourse() {
     });
     onBeforeUnmount(() => { io && io.disconnect(); mapRo && mapRo.disconnect(); removeEventListener('keydown', onKey); document.removeEventListener('click', onLink); });
 
-    return { cas, chapters, teaching: chapters.filter((c) => !c.steps), project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing };
+    return { cas, chapters, teaching: chapters.filter((c) => !c.steps && c.ects), project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing };
 }

@@ -1419,6 +1419,43 @@ slides:
         ],
       },
     },
+    {
+      n: 9, color: '#e85a72', weeks: 'Extra chapter',
+      title: 'Tile Vaulting',
+      logo: 'slide03-icon11.svg',
+      contents: {
+        lead: 'Flat tiles on curved vaults: three ways to lay them.',
+        presentation: {
+          label: 'Tiling methods presentation',
+          slides: [
+            {
+              key: 'movie-three-methods-vaults',
+              alt: 'Video: seventeen Catalan vaults and stairs and the MADA vault, each tiled three ways side by side in flat tiles cut at the outline: Instant Meshes, QuadriFlow and courses of a distance field. Each vault first shows its field in colour, then the quads, then the tiles. A click pauses the video.',
+              step: {
+                title: 'Instant Meshes, QuadriFlow and distance-field courses on 18 vaults',
+                image: 'presentations/tiling/three_methods_vaults.jpg?v=1',
+                video: 'presentations/tiling/three_methods_vaults.mp4?v=1',
+              },
+            },
+            {
+              key: 'tiling-references',
+              alt: 'References: the three tiling methods compared in the video, each a link.',
+              references: {
+                title: 'References',
+                groups: [
+                  { title: 'Methods', items: [
+                    { title: 'Instant Field-Aligned Meshes', source: 'Jakob, Tarini, Panozzo and Sorkine-Hornung, ACM Trans. Graph. (SIGGRAPH Asia), 2015', url: 'https://doi.org/10.1145/2816795.2818078' },
+                    { title: 'QuadriFlow: A Scalable and Robust Method for Quadrangulation', source: 'Huang, Zhou, Nießner, Shewchuk and Guibas, Computer Graphics Forum (SGP), 2018', url: 'https://doi.org/10.1111/cgf.13498' },
+                    { title: 'A Heat Method for Generalized Signed Distance', source: 'Feng and Crane, ACM Trans. Graph. (SIGGRAPH), 2024', url: 'https://doi.org/10.1145/3658220' },
+                    { title: 'Tile patterning on free-form surfaces that reduces tile cutting', source: 'Du, Van Mele and Block, IASS, 2023', url: 'https://www.researchgate.net/publication/372692059' },
+                  ] },
+                ],
+              },
+            },
+          ],
+        },
+      },
+    },
   ],
 
   // Names in the card lists that become links (every occurrence, longest name first).
