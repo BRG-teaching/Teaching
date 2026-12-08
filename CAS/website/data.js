@@ -977,14 +977,6 @@ slides:
             },
           ],
         },
-        items: [
-          'Tile vaulting: thin layers of flat tiles, the Catalan and Guastavino tradition',
-          'The MADA ribbed tile vault: thrust network, ribs, fills and falsework',
-          'Surface striping: course fields on the rib and fill surfaces',
-          'Quad remeshing: Instant Meshes and QuadriFlow, singular points',
-          'Brick matching: quads paired into tiles',
-          'Flat tiles at true size, crossing layers, cut only at the outline',
-        ],
       },
       resources: {
         lead: 'The rebuild scripts and the methods.',
