@@ -13,7 +13,7 @@ export function useCourse() {
       { id: 'contents', label: 'Contents' },
       { id: 'map', label: 'Course map' },
       { id: 'timeline', label: 'Course timeline' },
-      ...chapters.map((c) => ({ id: 'ch' + c.n, n: c.n, color: c.color, label: c.short || c.title })),
+      ...chapters.map((c, i) => ({ id: 'ch' + c.n, n: c.study ? null : c.n, study: c.study, first: c.study && !chapters[i - 1].study, color: c.color, label: c.short || c.title })),
       { id: 'library', href: 'library.html', label: 'Library: books, theses, papers' },
       { id: 'notebook', href: 'library.html#/notebook', label: 'Notebook' },
     ];

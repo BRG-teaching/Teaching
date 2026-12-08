@@ -27,9 +27,9 @@ const ethCas = [
     </button>
     <nav id="menu-list" class="menu-panel">
       <a href="#top" class="menu-brand" :class="{ on: active === 'top' }" @click="menuOpen = false">CAS <span>Computational Form-finding</span></a>
-      <a v-for="m in menu" :key="m.id" :href="m.href || '#' + m.id" :class="{ on: active === m.id, ch: m.n, out: m.href }"
+      <a v-for="m in menu" :key="m.id" :href="m.href || '#' + m.id" :class="{ on: active === m.id, ch: m.n || m.study, out: m.href, 'study-first': m.first }"
          :style="m.color ? { '--c': m.color } : null" @click="menuOpen = false">
-        <i v-if="m.n" class="dot">{{ m.n }}</i><span>{{ m.label }}</span>
+        <i v-if="m.n || m.study" class="dot">{{ m.n }}</i><span>{{ m.label }}</span>
       </a>
     </nav>
   </aside>
@@ -68,7 +68,7 @@ const ethCas = [
       <li v-for="c in chapters" :key="c.n" :style="{ '--c': c.color }">
         <a :href="'#ch' + c.n">
           <spine :fill="c.n"></spine>
-          <span class="toc-t"><span class="toc-n">Ch {{ c.n }}</span>{{ c.title }}</span>
+          <span class="toc-t"><span class="toc-n">{{ c.study ? 'Study' : 'Ch ' + c.n }}</span>{{ c.title }}</span>
           <span class="toc-m">{{ c.ects ? `${c.ects} ECTS · ${c.hours} h` : c.weeks }}</span>
         </a>
       </li>
@@ -83,7 +83,7 @@ const ethCas = [
       <li v-for="c in chapters" :key="c.n" :style="{ '--c': c.color }">
         <a :href="'#ch' + c.n">
           <span class="ring map-ring"><img :src="logo(c.logo)" alt="" :style="inRing(c.logo, 'map')"></span>
-          <span class="label"><span class="eyebrow">Chapter {{ c.n }}</span><span class="name">{{ c.short || c.title }}</span></span>
+          <span class="label"><span class="eyebrow">{{ c.study ? 'Study case' : 'Chapter ' + c.n }}</span><span class="name">{{ c.short || c.title }}</span></span>
         </a>
       </li>
     </ol>
@@ -129,7 +129,7 @@ const ethCas = [
   <section v-for="c in chapters" :key="c.n" :id="'ch' + c.n" class="chapter" :style="{ '--c': c.color, '--c-soft': c.color + '1f', '--c-mid': c.color + '38' }">
     <div class="wrap block">
       <spine :fill="c.n"></spine>
-      <p class="eyebrow">Chapter {{ c.n }}<template v-if="c.ects"> · {{ c.ects }} ECTS · {{ c.hours }} h</template><template v-if="c.steps"> · runs across the full course</template></p>
+      <p class="eyebrow">{{ c.study ? 'Study case · no credits' : 'Chapter ' + c.n }}<template v-if="c.ects"> · {{ c.ects }} ECTS · {{ c.hours }} h</template><template v-if="c.steps"> · runs across the full course</template></p>
       <h2>{{ c.title }}</h2>
       <ul class="parts"><li>Introduction</li><li>Tutorials</li><li>Exercises</li></ul>
 
