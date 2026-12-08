@@ -316,19 +316,8 @@ slides:
       contents: {
         lead: 'Nets and membranes.',
         presentation: {
-          label: 'Force density and KnitCandela presentation',
+          label: 'Force density presentation',
           slides: [
-            {
-              key: 'knitcandela',
-              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard.',
-              gallery: {
-                title: 'KnitCandela, Mexico City, 2018',
-                items: [
-                  { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
-                ],
-                credit: 'Photo: Angelica Ibarra',
-              },
-            },
             {
               key: 'fd-formfinder-gitbook',
               alt: 'COMPAS FormFinder in Rhino on a clickable laptop, its viewport showing the HiLo cable net coloured by force, with direct links to the theory, tutorial and examples pages of its GitBook manual.',
@@ -387,20 +376,8 @@ slides:
               },
             },
             {
-              key: 'knitcandela-net',
-              alt: 'KnitCandela form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
-              gallery: {
-                title: 'KnitCandela form finding',
-                items: [
-                  { image: 'presentations/fd/knitcandela/fd-input.png?v=2', width: 1988, height: 1532, caption: 'Input: q 0.5 and 3 kN/m' },
-                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=3', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
-                ],
-                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
-              },
-            },
-            {
               key: 'fd-references',
-              alt: 'References for the force density method and KnitCandela, with links to the library, the papers, the manuals and the code.',
+              alt: 'References for the force density method, with links to the library, the papers, the manuals and the code.',
               references: {
                 title: 'References',
                 groups: [
@@ -410,14 +387,9 @@ slides:
                     { title: 'Schek 1974', url: 'https://doi.org/10.1016/0045-7825(74)90045-0' },
                     { title: 'Linkwitz and Schek 1971', url: 'https://doi.org/10.1007/BF00532146' },
                   ] },
-                  { title: 'KnitCandela', items: [
-                    { title: 'Popescu 2021, KnitCandela', url: 'library.html#/b/brg-publications/papers/paper-2021-popescu-structural-design-digital-fabrication-and-construction-of-th/paper.md' },
-                    { title: 'Popescu 2020, KnitCandela formwork', url: 'library.html#/b/brg-publications/papers/paper-2020-popescu-knitcandela-challenging-the-construction-logistics-waste-and/paper.md' },
-                  ] },
                   { title: 'Code', items: [
                     { title: 'COMPAS FormFinder manual', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
                     { title: 'compas_fd', url: 'https://github.com/BlockResearchGroup/compas_fd' },
-                    { title: 'KnitCandela rebuild', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/17_knitcandela.md' },
                   ] },
                 ],
               },
@@ -465,7 +437,6 @@ slides:
           'compas_dr: dynamic relaxation',
           'compas-FoFin: FormFinder in Rhino',
           'Gitbook: COMPAS FormFinder',
-          'BRG demonstrator case material: KnitCandela',
         ],
       },
       submission: {
@@ -1192,7 +1163,7 @@ slides:
       contents: {
         lead: 'A built shell on a cable net and fabric formwork.',
         presentation: {
-          label: 'HiLo presentation',
+          label: 'HiLo and KnitCandela presentation',
           slides: [
             {
               key: 'hilo',
@@ -1228,6 +1199,17 @@ slides:
               },
             },
             {
+              key: 'knitcandela',
+              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard.',
+              gallery: {
+                title: 'KnitCandela, Mexico City, 2018',
+                items: [
+                  { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
+                ],
+                credit: 'Photo: Angelica Ibarra',
+              },
+            },
+            {
               key: 'hilo-net',
               alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
               gallery: {
@@ -1235,6 +1217,18 @@ slides:
                 items: [
                   { image: 'presentations/fd/hilo/fd-before.png', width: 2152, height: 1275, caption: 'Input: q 0.5 to 300 kN/m' },
                   { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
+                ],
+                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
+              },
+            },
+            {
+              key: 'knitcandela-net',
+              alt: 'KnitCandela form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
+              gallery: {
+                title: 'KnitCandela form finding',
+                items: [
+                  { image: 'presentations/fd/knitcandela/fd-input.png?v=2', width: 1988, height: 1532, caption: 'Input: q 0.5 and 3 kN/m' },
+                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=3', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
                 ],
                 credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
               },
@@ -1267,23 +1261,21 @@ slides:
               },
             },
             {
-              key: 'hilo-references',
-              alt: 'References for HiLo: the papers on its roof and its cable-net and fabric formwork, the COMPAS FormFinder manual, compas_fd and the three HiLo examples of the BRG framework.',
-              references: {
-                title: 'References',
-                groups: [
-                  { title: 'HiLo', items: [
-                    { title: 'Veenendaal 2017, HiLo roof', url: 'library.html#/b/brg-publications/papers/paper-2017-veenendaal-structural-design-of-the-flexibly-formed-mesh-reinforced-con/paper.md' },
-                    { title: 'Méndez Echenagucia 2019, HiLo formwork', url: 'library.html#/b/brg-publications/papers/paper-2019-mendez-echenagucia-a-cable-net-and-fabric-formwork-system-for-the-construction/paper.md' },
-                  ] },
-                  { title: 'Code', items: [
-                    { title: 'COMPAS FormFinder manual', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
-                    { title: 'compas_fd', url: 'https://github.com/BlockResearchGroup/compas_fd' },
-                    { title: 'HiLo roof', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/16_hilo_roof.md' },
-                    { title: 'HiLo pattern', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/18_hilo_pattern.md' },
-                    { title: 'HiLo strips', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/20_hilo_strips.md' },
-                  ] },
+              key: 'hilo-layers',
+              alt: 'The layers of the HiLo roof as they are in the project CAD files, each drawn on its own from the camera of the form finding slide, from the formwork up: the cable net; the lower concrete shell, 5 cm, with its reinforcement; the ribs on it, the primary ribs in black; the upper concrete shell, 3 cm, with its reinforcement; the insulation boards; the roof membrane with its welded pieces.',
+              gallery: {
+                title: 'HiLo layers',
+                rows: [3, 3],
+                phoneRows: [2, 2, 2],
+                items: [
+                  { image: 'presentations/fd/hilo/layers-net.png', width: 2152, height: 1275, caption: 'Cable net' },
+                  { image: 'presentations/fd/hilo/layers-lower-shell.png', width: 2152, height: 1275, caption: 'Lower shell: 5 cm' },
+                  { image: 'presentations/fd/hilo/layers-ribs.png', width: 2152, height: 1275, caption: 'Ribs' },
+                  { image: 'presentations/fd/hilo/layers-upper-shell.png', width: 2152, height: 1275, caption: 'Upper shell: 3 cm' },
+                  { image: 'presentations/fd/hilo/layers-insulation.png', width: 2152, height: 1275, caption: 'Insulation' },
+                  { image: 'presentations/fd/hilo/layers-membrane.png', width: 2152, height: 1275, caption: 'Roof membrane' },
                 ],
+                credit: 'From the HiLo CAD files, 2021',
               },
             },
           ],
