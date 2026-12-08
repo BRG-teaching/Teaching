@@ -1299,9 +1299,9 @@ slides:
       title: 'Striatus and Phoenix Bridges',
       logo: 'striatus-chapter.svg',
       focus: [
-        { logo: 'striatus-form.svg', label: 'Form diagram' },
-        { logo: 'striatus-network.svg', label: 'Thrust network' },
-        { logo: 'striatus-blocks.svg', label: 'Deck blocks' },
+        { logo: 'striatus-formforce.svg', label: 'Form and force diagrams' },
+        { logo: 'striatus-deckblocks.svg', label: 'Deck blocks' },
+        { logo: 'striatus-detailing.svg', label: 'Footings and ties' },
       ],
       contents: {
         lead: 'A 3D-printed masonry bridge rebuilt with compas_tna.',
