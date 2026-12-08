@@ -9,7 +9,6 @@ window.CAS_ICON_SIZES = {
   "slide03-icon07.svg":[136,136],
   "slide03-icon08.svg":[136,137.8],
   "slide03-icon10.svg":[136,136],
-  "slide03-icon11.svg":[136,75.4],
   "slide03-icon09.svg":[136,136],
   "slide04-icon01.svg":[108,108],
   "slide04-icon02.svg":[110.7,115.0],
@@ -60,6 +59,10 @@ window.CAS_ICON_SIZES = {
   "slide11-icon06.svg":[240,140],
   "slide11-icon07.svg":[240,140],
   "hilo-chapter.svg":[136,136],
+  "tile-chapter.svg":[136,136],
+  "tile-courses.svg":[280,140],
+  "tile-quads.svg":[280,140],
+  "tile-flat.svg":[280,140],
   "hilo-net.svg":[280,140],
   "hilo-strips.svg":[280,140],
   "hilo-unrolled.svg":[280,140]

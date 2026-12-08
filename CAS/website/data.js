@@ -622,314 +622,6 @@ slides:
       ],
       contents: {
         lead: 'From thrust network to buildable vault.',
-        presentation: {
-          label: 'MADA tile vault presentation',
-          slides: [
-            {
-              key: 'mada-ribbed-tile-vault',
-              alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, form diagram creation with ribs straight in plan, projection of the thrust network for the falsework, rib and fill surfaces, surface striping, tiling in crossing flat tile layers, and the construction sequence.',
-              caseStudy: {
-                image: 'presentations/tna/mada-vault.jpg',
-                imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
-                credit: 'MADA vault, Melbourne, 2013. Photo: Peter Bennetts. Block et al., FABRICATE 2014.',
-                title: 'GOALS (what we learn)',
-                numbered: true,
-                points: [
-                  'Thrust Network Analysis: form and force diagrams, a compression-only form',
-                  'Form diagram creation: ribs straight in plan, quad patches between them',
-                  'Projection of the thrust network for the falsework: stud walls under the ribs only',
-                  'Rib and fill surfaces from the network',
-                  'Surface striping: course fields, courses one tile wide',
-                  'Tiling: flat tile layers crossing each other, cut at the outline',
-                  'Construction sequence: ribs on the falsework, fills without formwork, decentring',
-                ],
-              },
-            },
-            {
-              key: 'history-references',
-              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, tile rib arches under construction in Madrid around 1945, and the Guastavino Rib and Dome System cross section of 1902.',
-              gallery: {
-                title: 'Tile vaulting: historical references',
-                items: [
-                  { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason, tile stair, ca. 1951' },
-                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 368, caption: 'Guastavino apartments, New York, 1883' },
-                  { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on an arch, Boston, 1889' },
-                  { image: 'presentations/tna/history/moya-cross-arch-ribs.jpg', width: 877, height: 668, caption: 'Tile rib arches built first, Luis Moya, Madrid, ca. 1945' },
-                  { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
-                ],
-                rows: [3, 2],
-                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta 2019, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
-              },
-            },
-            {
-              key: 'mada-tna-compas-viewer',
-              alt: 'compas_viewer showing the MADA thrust network over its form diagram, and the force diagram beside it, every edge coloured by its horizontal force.',
-              step: {
-                title: 'The MADA thrust network in compas_viewer',
-                image: 'presentations/tna/mada-tna-compas-viewer.png',
-                link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/01_tna_form_finding.py' },
-              },
-            },
-            { key: 'mada-step-form_on_floor', alt: 'MADA vault: form diagram on the floor.', step: { title: 'Form diagram on the floor', image: 'presentations/tna/steps/02a_form_on_floor.jpg?v=9' } },
-            { key: 'mada-step-network_in_3d', alt: 'MADA vault: thrust network lifted from the plan.', step: { title: 'Thrust network lifted from the plan', image: 'presentations/tna/steps/02b_network_in_3d.jpg?v=9' } },
-            { key: 'mada-step-arches', alt: 'MADA vault: rib arches.', step: { title: 'Rib arches', image: 'presentations/tna/steps/02c_arches.jpg?v=9' } },
-            { key: 'mada-step-falsework', alt: 'MADA vault: falsework.', step: { title: 'Falsework', image: 'presentations/tna/steps/02d_falsework.jpg?v=9' } },
-            { key: 'mada-step-ribs', alt: 'MADA vault: ribs.', step: { title: 'Ribs', image: 'presentations/tna/steps/03_ribs.jpg?v=9' } },
-            { key: 'mada-step-surface_between', alt: 'MADA vault: surfaces between the ribs.', step: { title: 'Surfaces between the ribs', image: 'presentations/tna/steps/04_surface_between.jpg?v=9' } },
-            { key: 'mada-step-surface_on_top', alt: 'MADA vault: surface on top of the ribs.', step: { title: 'Surface on top of the ribs', image: 'presentations/tna/steps/05_surface_on_top.jpg?v=9' } },
-            { key: 'mada-step-field_between', alt: 'MADA vault: one-way flush-start course fields between the ribs.', step: { title: 'Field between the ribs', image: 'presentations/tna/steps/06_field_between.jpg?v=14' } },
-            { key: 'mada-step-field_on_top', alt: 'MADA vault: globally smooth seam-free course field on top of the ribs.', step: { title: 'Field on top of the ribs', image: 'presentations/tna/steps/07_field_on_top.jpg?v=14' } },
-            { key: 'mada-step-stripes_between', alt: 'MADA vault: one-way parallel course stripes between the ribs.', step: { title: 'Stripes between the ribs', image: 'presentations/tna/steps/08_stripes_between.jpg?v=14' } },
-            { key: 'mada-step-stripes_on_top', alt: 'MADA vault: continuous seam-free course stripes on top of the ribs.', step: { title: 'Stripes on top of the ribs', image: 'presentations/tna/steps/09_stripes_on_top.jpg?v=14' } },
-            { key: 'mada-step-tiles_layer_1', alt: 'MADA vault: tile layer 1 with smooth rib bends and symmetric mitred nodes.', step: { title: 'Tile layer 1', image: 'presentations/tna/steps/10_tiles_layer_1.jpg?v=14' } },
-            { key: 'mada-step-tiles_layer_2', alt: 'MADA vault: tile layer 2 with smooth rib nodes, over-extended courses and flush corner closer pieces.', step: { title: 'Tile layer 2', image: 'presentations/tna/steps/11_tiles_layer_2.jpg?v=14' } },
-            { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3 with globally smooth seam-free arch courses, over-extended boundaries and zero missing corner triangles.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg?v=14' } },
-            { key: 'mada-step-tiles_all', alt: 'MADA vault: all three tile layers assembled on falsework (6,074 tiles, 0 collisions).', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg?v=14' } },
-            {
-              key: 'mada-mesh-abc',
-              alt: 'MADA ribbed tile vault mesh workflow in orthographic view: (a) welded CGAL triangulated mesh, (b) smooth opening-closed C2 unit-speed arch course field and stripes, (c) 3-layer collision-free masonry tiling (6,074 tiles, 0 collisions).',
-              step: {
-                title: 'MADA vault (mesh workflow): welded mesh, smooth seam-free course field & 3-layer tiling',
-                image: 'presentations/tna/catalan/04_mada_mesh_abc.jpg?v=16',
-                link: { label: '04_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/04_tiling.py' },
-              },
-            },
-            {
-              key: 'mada-layers-angles',
-              alt: 'MADA ribbed tile vault brick layers inspected from four orthographic views: 3/4 front orthographic, underside soffit view showing mitred ribs and one-way flush-start infills, exploded 3-layer stack, and orthographic plan view showing both openings and all five flat floor feet.',
-              step: {
-                title: 'MADA pavilion brick layers — orthographic front, soffit, exploded stack & plan view',
-                image: 'presentations/tna/catalan/09_mada_layers_angles.jpg?v=16',
-              },
-            },
-            {
-              key: 'catalan-gallery-nurbs',
-              alt: 'Catalan and Guastavino masonry gallery (a): 17 rational and bicubic NURBS surfaces with (u, v) isocurves and trimmed outlines.',
-              step: {
-                title: 'Catalan & Guastavino gallery — (a) underlying NURBS surfaces',
-                image: 'presentations/tna/catalan/01_gallery_nurbs.jpg?v=16',
-                link: { label: '07_catalan_vault_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
-              },
-            },
-            {
-              key: 'catalan-gallery-fields',
-              alt: 'Catalan and Guastavino masonry gallery (b): course scalar fields, red user-controlled borders, ribs, mitres, oculus and step guides, and course stripes.',
-              step: {
-                title: 'Catalan & Guastavino gallery — (b) course fields, user controls & stripes',
-                image: 'presentations/tna/catalan/02_gallery_fields_controls.jpg?v=16',
-              },
-            },
-            {
-              key: 'catalan-gallery-tiling',
-              alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
-              step: {
-                title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
-                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=24',
-              },
-            },
-            {
-              key: 'catalan-groin-cloister-abc',
-              alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
-              step: {
-                title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
-                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=22',
-              },
-            },
-            {
-              key: 'catalan-gothic-sail-abc',
-              alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
-              step: {
-                title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
-                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=23',
-              },
-            },
-            {
-              key: 'catalan-stairs-abc',
-              alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
-              step: {
-                title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
-                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=22',
-              },
-            },
-            {
-              key: 'guastavino-stairs-atlas-9',
-              alt: 'Complete 9-topology Guastavino and Catalan masonry staircase atlas: Patent 336,047 cellular ramp, St. Paul L-turn pendentive, Second Battery 3-flight spring-arch, Baker Hall racetrack balustrade, Batllo 360-degree square well, Union Club circular helicoid, St. John tight 540-degree spiral, Buffalo elliptical helicoid, and Bristol imperial bifurcated stair.',
-              step: {
-                title: 'Guastavino & Catalan stair atlas — all 9 historical topologies (NURBS & 0-collision masonry)',
-                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=21',
-                link: { label: 'guastavino_stairs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/guastavino_stairs.py' },
-              },
-            },
-            {
-              key: 'catalan-freeform-domes-abc',
-              alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) flat 280 x 140 x 15 mm tiles, laid past the outline and cut at it.',
-              step: {
-                title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
-                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=30',
-              },
-            },
-            {
-              key: 'tiling-algorithms-comparison',
-              alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Chebyshev geodesic brick marching.',
-              step: {
-                title: 'Surface-tiling algorithms compared — BFF, Signed Heat, PoliBrick & Geodesic Marching',
-                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=25',
-                link: { label: '06_bff_comparison.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/06_bff_comparison.py' },
-              },
-            },
-            {
-              key: 'single-brick-laying-steps',
-              alt: 'Step-by-step geometric process of laying a single brick on a curved surface: tangent frame alignment, yaw and tangent-plane parallel transport, arc-length stagger and radial layers, AABB and SAT collision check, bisecting cutting plane, and border clipping.',
-              step: {
-                title: 'Single-brick laying geometry — 6 steps from tangent frame to border clipping',
-                image: 'presentations/tna/catalan/11_single_brick_laying_steps.jpg?v=16',
-                link: { label: 'stereotomy/', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
-              },
-            },
-            {
-              key: 'brick-laying-paper-diagrams',
-              alt: 'Geometric primitives from the brick-laying papers: 16-neighbor relative offset lattice (Rajabzadeh & Sassone Table 1), alphabetic pattern grammar with S gap slots and T/F masks (PoliBrick), bisect vs priority collision cutting modes, and tangent-plane parallel transport on a curved shell.',
-              step: {
-                title: 'Brick-laying paper primitives — 16-neighbor lattice, grammar, cutting modes & transport',
-                image: 'presentations/tna/catalan/13_paper_diagrams_brick_laying.jpg?v=16',
-                link: { label: '01_polibrick_and_brickpattern_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/stereotomy/01_polibrick_and_brickpattern_gallery.py' },
-              },
-            },
-            {
-              key: 'stereotomy-cpp-family',
-              alt: 'Flat 140 x 65 x 20 mm tiles with 6 mm joints on six vaults: running bond on a sail vault and a barrel vault, herringbone on a hypar saddle, two crossed layers on a barrel, a groin vault with mitred groins and a dome in closed rings. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
-              step: {
-                title: 'Flat tiles laid past the outline and cut at it — six vault types',
-                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=26',
-                link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
-              },
-            },
-            {
-              key: 'sota-curved-tiling',
-              alt: 'Curved stereotomy: tapered cut-stone voussoirs, Abeille interlocking blocks and a hexagonal Voronoi wave shell, beside three flat-tile vaults in 140 x 65 x 20 mm tiles laid past the outline and cut at it: a sail vault in stack bond at 45 degrees, a hypar with courses along its straight lines, and an elliptic dome with long-axis courses.',
-              step: {
-                title: 'Curved stereotomy — voussoirs, Abeille, Voronoi, and flat tiles on sail, hypar and elliptic dome',
-                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=26',
-                link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
-              },
-            },
-            {
-              key: 'mada-brick-matching',
-              alt: 'The top layer of the MADA vault in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; the tiles settle into even joints with their neighbours turned parallel, and at the foot in the right opening, where the layer runs down into the floor as a tight cone, they are laid in level rings round the foot; every tile rests flat on its own bed, a tile that would rock is laid as two halves, a pocket too small for a closer is left to the mortar, every tile that crosses the outline, an opening or a valley is cut exactly at it, and no two tiles touch or lie over each other.',
-              step: {
-                title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
-                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=31',
-                link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
-              },
-            },
-            {
-              key: 'funnel-oculus-courses',
-              alt: 'The funnel vault of the materialisation study (3 x 3 m, an oculus whose rim comes down to the floor) in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid in courses around the oculus: a course every 71 mm of geodesic distance from the rim, whole tiles in running bond along every course, the joints opened as wedges where the throat folds so no two tiles touch, and only the tiles that cross the outline, the oculus or the floor cut, across their own plane.',
-              step: {
-                title: 'The funnel vault in courses around the oculus — whole tiles, cut only at the edges',
-                image: 'presentations/tna/catalan/19_funnel_oculus_courses.jpg?v=29',
-                link: { label: 'flat_tiles.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/flat_tiles.py' },
-              },
-            },
-            {
-              key: 'tiling-geometric-edge-cases',
-              alt: 'Four geometric edge cases in flat-tile vaulting (140 x 65 x 20 mm tiles laid past the outline and cut at it): a sail vault and a hypar, groin webs not cut (tiles overlap) vs cut at 45-degree mitres, skewed courses leaving small slivers vs border-aligned courses, and thick curved bricks pinching on the intrados vs fanning on the extrados.',
-              step: {
-                title: 'Geometric edge cases — curvature, groin mitres, course direction at the border & thick bricks',
-                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=24',
-              },
-            },
-            {
-              key: 'gif-cpp-stereotomy-params',
-              alt: 'Animation of flat 140 x 65 x 20 mm tiles with 6 mm joints: (a) the course angle on a sail vault swept from 0 to 90 degrees, (b) half, third and stack bond, a grammar of whole and half tiles and herringbone on a barrel vault, (c) six vault types. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
-              step: {
-                title: 'Animated sweep — course angle, bond and vault, every border cut at the outline',
-                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=26',
-                link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
-              },
-            },
-            {
-              key: 'gif-sdf-sources-sweep',
-              alt: 'Animated sweep of the course source on the two-lobed MADA shell: west wall, one foot, both south feet, all five feet, the skylight rims, one fan per foot, and four arm edges sharp and smoothed. Flat 140 x 65 x 20 mm tiles follow the courses, laid past the outline and cut at it and at the floor.',
-              step: {
-                title: 'Animated sweep — where the courses start, flat tiles cut at the outline and the floor',
-                image: 'presentations/tna/catalan/21_gif_sdf_sources_sweep.gif?v=22',
-                link: { label: 'generate_parameter_gifs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/generate_parameter_gifs.py' },
-              },
-            },
-            {
-              key: 'gif-bff-flattening-params',
-              alt: 'Animated sweep of Boundary First Flattening on a sail vault: free and straightened boundary, tile grid at 0, 22.5 and 45 degrees. The flattened patch runs past the outline; flat 140 x 65 x 20 mm tiles are laid on it, mapped back and cut at the outline. The grid pitch keeps every joint at least 6 mm, so joints open to about 29 mm where the map compresses.',
-              step: {
-                title: 'Animated sweep — flatten, tile, map back: flat tiles cut at the outline',
-                image: 'presentations/tna/catalan/22_gif_bff_flattening_params.gif?v=22',
-                link: { label: 'bff.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/bff.py' },
-              },
-            },
-            {
-              key: 'movie-mada-brick-matching',
-              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints, seen close in by a perspective camera that turns across its front and back. Every 0.6 seconds Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, settled into even joints, in level rings round the foot in the right opening, cut exactly at the outline, the openings and the valleys, no two touching or lying over each other; each new tiling sweeps across the vault in a soft front. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
-              step: {
-                title: 'Twenty-four random starts — the bond rearranges, the tile stays the same',
-                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=31',
-                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=31',
-                link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
-              },
-            },
-            {
-              key: 'tna-references',
-              alt: 'References: books, papers and code on tile vaulting, Thrust Network Analysis and the MADA vault, each a link.',
-              references: {
-                title: 'References',
-                groups: [
-                  { title: 'Books & Treatises', items: [
-                    { title: 'Guastavino Vaulting: The Art of Structural Tile', source: 'Ochsendorf, 2010', url: 'library.html#/b/guastavino-vaulting-ochsendorf' },
-                    { title: 'The Old World Builds the New: The Guastavino Company', source: 'Parks and Neumann, 1996', url: 'library.html#/b/guastavino-catalan-vault-parks-neumann' },
-                    { title: 'Guastavino Co. (1885–1962): Catalogue of Works', source: 'Tarragó (ed.), 2002', url: 'library.html#/b/guastavino-catalogue-tarrago' },
-                    { title: 'Las bóvedas de Guastavino en América', source: 'Huerta (ed.), Instituto Juan de Herrera, 2001', url: 'https://isbnsearch.org/isbn/9788497280075' },
-                    { title: 'Construcción de bóvedas tabicadas', source: 'Truñó; ed. Huerta, González & Redondo, 2004', url: 'https://isbnsearch.org/isbn/9788497281300' },
-                    { title: 'Arcos, bóvedas y cúpulas: geometría y equilibrio', source: 'Huerta, Instituto Juan de Herrera, 2004', url: 'https://isbnsearch.org/isbn/9788497281294' },
-                    { title: 'Shell Structures for Architecture, ch. 6–7: Force density, TNA', source: 'Linkwitz, Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz' },
-                  ] },
-                  { title: 'Thrust Network Analysis & Tiling Algorithms', items: [
-                    { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
-                    { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
-                    { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
-                    { title: 'A Heat Method for Generalized Signed Distance', source: 'Feng and Crane, ACM Trans. Graph. (SIGGRAPH), 2024', url: 'https://doi.org/10.1145/3658220' },
-                    { title: 'Boundary First Flattening (BFF)', source: 'Sawhney and Crane, ACM Trans. Graph., 2017', url: 'https://doi.org/10.1145/3132705' },
-                    { title: 'PoliBrick plugin as a parametric tool for digital stereotomy modelling', source: 'Pourfouladi, Pingaro and Valente, Computers & Structures, 2025', url: 'https://doi.org/10.1016/j.compstruc.2025.107722' },
-                    { title: 'Brick Patterning on Free-Form Surfaces', source: 'Rajabzadeh and Sassone, Nexus Network Journal, 2017', url: 'https://doi.org/10.1007/s00004-016-0305-9' },
-                    { title: 'Computational Tessellation of Freeform, Cut-Stone Vaults', source: 'Rippmann and Block, Nexus Network Journal, 2018', url: 'https://doi.org/10.1007/s00004-018-0383-y' },
-                    { title: 'Designing Unreinforced Masonry Models', source: 'Panozzo, Block and Sorkine-Hornung, ACM Trans. Graph. (SIGGRAPH), 2013', url: 'https://doi.org/10.1145/2461912.2461958' },
-                    { title: 'Design and Structural Optimization of Topological Interlocking Assemblies', source: 'Wang, Song, Isvoranu and Pauly, ACM Trans. Graph. (SIGGRAPH Asia), 2019', url: 'https://doi.org/10.1145/3355089.3356489' },
-                    { title: 'Stripe Patterns on Surfaces', source: 'Knöppel, Crane, Pinkall and Schröder, ACM Trans. Graph. (SIGGRAPH), 2015', url: 'https://doi.org/10.1145/2767000' },
-                    { title: 'Wire Mesh Design (Chebyshev Nets)', source: 'Garg et al., ACM Trans. Graph. (SIGGRAPH), 2014', url: 'https://doi.org/10.1145/2601097.2601106' },
-                    { title: 'Tile patterning on free-form surfaces that reduces tile cutting', source: 'Du, Van Mele and Block, IASS, 2023', url: 'https://www.researchgate.net/publication/372692059' },
-                    { title: 'Similarity-driven topology finding of surface patterns for structural design', source: 'Oval, Mesnil, Van Mele, Baverel and Block, Computer-Aided Design, 2024', url: 'https://doi.org/10.1016/j.cad.2024.103711' },
-                  ] },
-                  { title: 'Tile vaulting, Huerta & the MADA vault', items: [
-                    { title: 'Guastavino Tile Vaults: The Long Migration of a Building Technique', source: 'Huerta, in Migration und Baukultur, Birkhäuser, 2019', url: 'https://doi.org/10.1515/9783035618419-013' },
-                    { title: 'The Mechanics of Timbrel Vaults: A Historical Outline', source: 'Huerta, in Essays on the History of Mechanics, Birkhäuser, 2003', url: 'https://doi.org/10.1007/978-3-0348-8091-6_5' },
-                    { title: 'Ribbed tile vaulting: innovation through two design-build workshops', source: 'Block et al., FABRICATE 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-ribbed-tile-vaulting-innovation-through-two-design-build-wor/paper.md' },
-                    { title: 'Pass me the mixing bucket: the Ribbed Catalan studio', source: 'Bayl-Smith et al., 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-bayl-smith-pass-me-the-mixing-bucket-the-ribbed-catalan-studio-as-a-des/paper.md' },
-                    { title: 'Tile vaulted systems for low-cost construction in Africa', source: 'Block et al., 2010', url: 'library.html#/b/brg-publications/papers/paper-2010-block-tile-vaulted-systems-for-low-cost-construction-in-africa/paper.md' },
-                    { title: 'The Catalan vault: a historical structural principle with a bright future', source: 'Block and Rippmann, 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-block-the-catalan-vault-a-historical-structural-principle-with-a-b/paper.md' },
-                    { title: 'Innovative funicular tile vaulting: a prototype in Switzerland', source: 'Davis et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-davis-innovative-funicular-tile-vaulting-a-prototype-in-switzerlan/paper.md' },
-                    { title: 'Tile vaulting in the 21st century', source: 'López López et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-lopez-lopez-d-tile-vaulting-in-the-21st-century/paper.md' },
-                    { title: 'The combination of tile vaults with reinforcement and concrete', source: 'López López et al., 2019', url: 'library.html#/b/brg-publications/papers/paper-2019-lopez-lopez-the-combination-of-tile-vaults-with-reinforcement-and-concre/paper.md' },
-                  ] },
-                  { title: 'Code', items: [
-                    { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
-                    { title: 'MADA steps: TNA, formwork, ribs, tiling', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/mada_steps' },
-                    { title: 'Catalan & Guastavino vault & stair tiling gallery (17 topologies)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
-                    { title: 'Parametric stereotomy: PoliBrick, Brick Pattern & 9 Guastavino stairs', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
-                    { title: 'MILP optimal brick-pairing & Rhino/GH materialisation (Du, Van Mele & Block, 2023)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/chayou_pattern' },
-                  ] },
-                ],
-              },
-            },
-          ],
-        },
         presentations: [
           {
             label: 'Thrust Network Analysis presentation',
@@ -1478,14 +1170,270 @@ slides:
       },
     },
     {
-      n: 10, color: '#e85a72', weeks: 'Extra chapter',
+      n: 10, color: '#e85a72', weeks: 'Case study',
       title: 'Tile Vaulting',
-      logo: 'slide03-icon11.svg',
+      logo: 'tile-chapter.svg',
+      focus: [
+        { logo: 'tile-courses.svg', label: 'Surface striping' },
+        { logo: 'tile-quads.svg', label: 'Quad remeshing' },
+        { logo: 'tile-flat.svg', label: 'Flat tiles' },
+      ],
       contents: {
-        lead: 'Flat tiles on curved vaults: three ways to lay them.',
+        lead: 'From a funicular shell to every tile on it.',
         presentation: {
-          label: 'Tiling methods presentation',
+          label: 'MADA tile vault presentation',
           slides: [
+            {
+              key: 'mada-ribbed-tile-vault',
+              alt: 'The MADA ribbed tile vault in Melbourne beside the goals of the project: thrust network analysis, form diagram creation with ribs straight in plan, projection of the thrust network for the falsework, rib and fill surfaces, surface striping, tiling in crossing flat tile layers, and the construction sequence.',
+              caseStudy: {
+                image: 'presentations/tna/mada-vault.jpg',
+                imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
+                credit: 'MADA vault, Melbourne, 2013. Photo: Peter Bennetts. Block et al., FABRICATE 2014.',
+                title: 'GOALS (what we learn)',
+                numbered: true,
+                points: [
+                  'Thrust Network Analysis: form and force diagrams, a compression-only form',
+                  'Form diagram creation: ribs straight in plan, quad patches between them',
+                  'Projection of the thrust network for the falsework: stud walls under the ribs only',
+                  'Rib and fill surfaces from the network',
+                  'Surface striping: course fields, courses one tile wide',
+                  'Tiling: flat tile layers crossing each other, cut at the outline',
+                  'Construction sequence: ribs on the falsework, fills without formwork, decentring',
+                ],
+              },
+            },
+            {
+              key: 'history-references',
+              alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, tile rib arches under construction in Madrid around 1945, and the Guastavino Rib and Dome System cross section of 1902.',
+              gallery: {
+                title: 'Tile vaulting: historical references',
+                items: [
+                  { image: 'presentations/tna/history/catalan-stair.jpg', width: 391, height: 567, caption: 'Catalan mason, tile stair, ca. 1951' },
+                  { image: 'presentations/tna/history/manhattan-apartments-section.jpg', width: 496, height: 368, caption: 'Guastavino apartments, New York, 1883' },
+                  { image: 'presentations/tna/history/boston-public-library.jpg', width: 920, height: 752, caption: 'Guastavino on an arch, Boston, 1889' },
+                  { image: 'presentations/tna/history/moya-cross-arch-ribs.jpg', width: 877, height: 668, caption: 'Tile rib arches built first, Luis Moya, Madrid, ca. 1945' },
+                  { image: 'presentations/tna/history/guastavino-rib-dome.jpg', width: 680, height: 344, caption: 'Guastavino Rib and Dome System, cross section, New York, 1902' },
+                ],
+                rows: [3, 2],
+                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1. Brickbuilder 1901, in Tarragó (ed.), Guastavino Co., 2002, Fig. 26. Ochsendorf, Guastavino Vaulting, 2010, Fig. 2.9. Guastavino/Collins Collection, Avery Library, in Block et al. 2010. Huerta 2019, Guastavino Tile Vaults: The Long Migration of a Building Technique, Fig. 14.',
+              },
+            },
+            {
+              key: 'mada-tna-compas-viewer',
+              alt: 'compas_viewer showing the MADA thrust network over its form diagram, and the force diagram beside it, every edge coloured by its horizontal force.',
+              step: {
+                title: 'The MADA thrust network in compas_viewer',
+                image: 'presentations/tna/mada-tna-compas-viewer.png',
+                link: { label: '01_tna_form_finding.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/01_tna_form_finding.py' },
+              },
+            },
+            { key: 'mada-step-form_on_floor', alt: 'MADA vault: form diagram on the floor.', step: { title: 'Form diagram on the floor', image: 'presentations/tna/steps/02a_form_on_floor.jpg?v=9' } },
+            { key: 'mada-step-network_in_3d', alt: 'MADA vault: thrust network lifted from the plan.', step: { title: 'Thrust network lifted from the plan', image: 'presentations/tna/steps/02b_network_in_3d.jpg?v=9' } },
+            { key: 'mada-step-arches', alt: 'MADA vault: rib arches.', step: { title: 'Rib arches', image: 'presentations/tna/steps/02c_arches.jpg?v=9' } },
+            { key: 'mada-step-falsework', alt: 'MADA vault: falsework.', step: { title: 'Falsework', image: 'presentations/tna/steps/02d_falsework.jpg?v=9' } },
+            { key: 'mada-step-ribs', alt: 'MADA vault: ribs.', step: { title: 'Ribs', image: 'presentations/tna/steps/03_ribs.jpg?v=9' } },
+            { key: 'mada-step-surface_between', alt: 'MADA vault: surfaces between the ribs.', step: { title: 'Surfaces between the ribs', image: 'presentations/tna/steps/04_surface_between.jpg?v=9' } },
+            { key: 'mada-step-surface_on_top', alt: 'MADA vault: surface on top of the ribs.', step: { title: 'Surface on top of the ribs', image: 'presentations/tna/steps/05_surface_on_top.jpg?v=9' } },
+            { key: 'mada-step-field_between', alt: 'MADA vault: one-way flush-start course fields between the ribs.', step: { title: 'Field between the ribs', image: 'presentations/tna/steps/06_field_between.jpg?v=14' } },
+            { key: 'mada-step-field_on_top', alt: 'MADA vault: globally smooth seam-free course field on top of the ribs.', step: { title: 'Field on top of the ribs', image: 'presentations/tna/steps/07_field_on_top.jpg?v=14' } },
+            { key: 'mada-step-stripes_between', alt: 'MADA vault: one-way parallel course stripes between the ribs.', step: { title: 'Stripes between the ribs', image: 'presentations/tna/steps/08_stripes_between.jpg?v=14' } },
+            { key: 'mada-step-stripes_on_top', alt: 'MADA vault: continuous seam-free course stripes on top of the ribs.', step: { title: 'Stripes on top of the ribs', image: 'presentations/tna/steps/09_stripes_on_top.jpg?v=14' } },
+            { key: 'mada-step-tiles_layer_1', alt: 'MADA vault: tile layer 1 with smooth rib bends and symmetric mitred nodes.', step: { title: 'Tile layer 1', image: 'presentations/tna/steps/10_tiles_layer_1.jpg?v=14' } },
+            { key: 'mada-step-tiles_layer_2', alt: 'MADA vault: tile layer 2 with smooth rib nodes, over-extended courses and flush corner closer pieces.', step: { title: 'Tile layer 2', image: 'presentations/tna/steps/11_tiles_layer_2.jpg?v=14' } },
+            { key: 'mada-step-tiles_layer_3', alt: 'MADA vault: tile layer 3 with globally smooth seam-free arch courses, over-extended boundaries and zero missing corner triangles.', step: { title: 'Tile layer 3', image: 'presentations/tna/steps/12_tiles_layer_3.jpg?v=14' } },
+            { key: 'mada-step-tiles_all', alt: 'MADA vault: all three tile layers assembled on falsework (6,074 tiles, 0 collisions).', step: { title: 'All tiles', image: 'presentations/tna/steps/13_tiles_all.jpg?v=14' } },
+            {
+              key: 'mada-mesh-abc',
+              alt: 'MADA ribbed tile vault mesh workflow in orthographic view: (a) welded CGAL triangulated mesh, (b) smooth opening-closed C2 unit-speed arch course field and stripes, (c) 3-layer collision-free masonry tiling (6,074 tiles, 0 collisions).',
+              step: {
+                title: 'MADA vault (mesh workflow): welded mesh, smooth seam-free course field & 3-layer tiling',
+                image: 'presentations/tna/catalan/04_mada_mesh_abc.jpg?v=16',
+                link: { label: '04_tiling.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/04_tiling.py' },
+              },
+            },
+            {
+              key: 'mada-layers-angles',
+              alt: 'MADA ribbed tile vault brick layers inspected from four orthographic views: 3/4 front orthographic, underside soffit view showing mitred ribs and one-way flush-start infills, exploded 3-layer stack, and orthographic plan view showing both openings and all five flat floor feet.',
+              step: {
+                title: 'MADA pavilion brick layers — orthographic front, soffit, exploded stack & plan view',
+                image: 'presentations/tna/catalan/09_mada_layers_angles.jpg?v=16',
+              },
+            },
+            {
+              key: 'catalan-gallery-nurbs',
+              alt: 'Catalan and Guastavino masonry gallery (a): 17 rational and bicubic NURBS surfaces with (u, v) isocurves and trimmed outlines.',
+              step: {
+                title: 'Catalan & Guastavino gallery — (a) underlying NURBS surfaces',
+                image: 'presentations/tna/catalan/01_gallery_nurbs.jpg?v=16',
+                link: { label: '07_catalan_vault_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
+              },
+            },
+            {
+              key: 'catalan-gallery-fields',
+              alt: 'Catalan and Guastavino masonry gallery (b): course scalar fields, red user-controlled borders, ribs, mitres, oculus and step guides, and course stripes.',
+              step: {
+                title: 'Catalan & Guastavino gallery — (b) course fields, user controls & stripes',
+                image: 'presentations/tna/catalan/02_gallery_fields_controls.jpg?v=16',
+              },
+            },
+            {
+              key: 'catalan-gallery-tiling',
+              alt: 'Catalan and Guastavino masonry gallery (c): 16,385 collision-free masonry tiles across all 17 vaults and stairs.',
+              step: {
+                title: 'Catalan & Guastavino gallery — (c) 16,385 collision-free masonry tiles',
+                image: 'presentations/tna/catalan/03_gallery_tiling.jpg?v=24',
+              },
+            },
+            {
+              key: 'catalan-groin-cloister-abc',
+              alt: 'Cross groin vault (#5) and cloister pavilion vault (#6): (a) NURBS webs, (b) border-aligned fields and 45 degree mitre seams, (c) 5.8 mm mitred tiling.',
+              step: {
+                title: 'Cross groin & cloister vaults — (a) NURBS, (b) border fields & mitre seams, (c) tiling',
+                image: 'presentations/tna/catalan/05_groin_cloister_abc.jpg?v=22',
+              },
+            },
+            {
+              key: 'catalan-gothic-sail-abc',
+              alt: 'Gothic ribbed Catalan vault (#10) and catenary sail vault (#3): (a) NURBS surfaces, (b) fields, ribs and boundary lips, (c) 2-layer tiling.',
+              step: {
+                title: 'Gothic ribbed & catenary sail vaults — (a) NURBS, (b) fields & ribs, (c) tiling',
+                image: 'presentations/tna/catalan/06_gothic_sail_abc.jpg?v=23',
+              },
+            },
+            {
+              key: 'catalan-stairs-abc',
+              alt: 'Catalan and Guastavino stairs (#8 helicoidal, #16 parabolic 1886 patent, #17 U-turn): (a) NURBS soffits, (b) fields and step planes, (c) soffit tiles, brick risers, spandrel and treads.',
+              step: {
+                title: 'Catalan & Guastavino stairs — (a) NURBS soffits, (b) fields & step planes, (c) masonry assembly',
+                image: 'presentations/tna/catalan/07_stairs_abc.jpg?v=22',
+              },
+            },
+            {
+              key: 'guastavino-stairs-atlas-9',
+              alt: 'Complete 9-topology Guastavino and Catalan masonry staircase atlas: Patent 336,047 cellular ramp, St. Paul L-turn pendentive, Second Battery 3-flight spring-arch, Baker Hall racetrack balustrade, Batllo 360-degree square well, Union Club circular helicoid, St. John tight 540-degree spiral, Buffalo elliptical helicoid, and Bristol imperial bifurcated stair.',
+              step: {
+                title: 'Guastavino & Catalan stair atlas — all 9 historical topologies (NURBS & 0-collision masonry)',
+                image: 'presentations/tna/catalan/14_guastavino_stairs_atlas_9.jpg?v=21',
+                link: { label: 'guastavino_stairs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/guastavino_stairs.py' },
+              },
+            },
+            {
+              key: 'catalan-freeform-domes-abc',
+              alt: 'Funicular pavilion (#9) and herringbone dome (#11): (a) NURBS shells, (b) geodesic and chevron fields with oculus rim control, (c) flat 280 x 140 x 15 mm tiles, laid past the outline and cut at it.',
+              step: {
+                title: 'Funicular pavilion & herringbone dome — (a) NURBS shells, (b) fields & controls, (c) tiling',
+                image: 'presentations/tna/catalan/08_freeform_domes_abc.jpg?v=30',
+              },
+            },
+            {
+              key: 'tiling-algorithms-comparison',
+              alt: 'Visual comparison of four surface-tiling algorithms: Boundary First Flattening (BFF), Signed Heat Method (SHM), PoliBrick curve and alphabetic grammar, and Chebyshev geodesic brick marching.',
+              step: {
+                title: 'Surface-tiling algorithms compared — BFF, Signed Heat, PoliBrick & Geodesic Marching',
+                image: 'presentations/tna/catalan/10_algorithms_comparison.jpg?v=25',
+                link: { label: '06_bff_comparison.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/06_bff_comparison.py' },
+              },
+            },
+            {
+              key: 'single-brick-laying-steps',
+              alt: 'Step-by-step geometric process of laying a single brick on a curved surface: tangent frame alignment, yaw and tangent-plane parallel transport, arc-length stagger and radial layers, AABB and SAT collision check, bisecting cutting plane, and border clipping.',
+              step: {
+                title: 'Single-brick laying geometry — 6 steps from tangent frame to border clipping',
+                image: 'presentations/tna/catalan/11_single_brick_laying_steps.jpg?v=16',
+                link: { label: 'stereotomy/', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
+              },
+            },
+            {
+              key: 'brick-laying-paper-diagrams',
+              alt: 'Geometric primitives from the brick-laying papers: 16-neighbor relative offset lattice (Rajabzadeh & Sassone Table 1), alphabetic pattern grammar with S gap slots and T/F masks (PoliBrick), bisect vs priority collision cutting modes, and tangent-plane parallel transport on a curved shell.',
+              step: {
+                title: 'Brick-laying paper primitives — 16-neighbor lattice, grammar, cutting modes & transport',
+                image: 'presentations/tna/catalan/13_paper_diagrams_brick_laying.jpg?v=16',
+                link: { label: '01_polibrick_and_brickpattern_gallery.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/stereotomy/01_polibrick_and_brickpattern_gallery.py' },
+              },
+            },
+            {
+              key: 'stereotomy-cpp-family',
+              alt: 'Flat 140 x 65 x 20 mm tiles with 6 mm joints on six vaults: running bond on a sail vault and a barrel vault, herringbone on a hypar saddle, two crossed layers on a barrel, a groin vault with mitred groins and a dome in closed rings. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
+              step: {
+                title: 'Flat tiles laid past the outline and cut at it — six vault types',
+                image: 'presentations/tna/catalan/16_stereotomy_cpp_family.jpg?v=26',
+                link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
+              },
+            },
+            {
+              key: 'sota-curved-tiling',
+              alt: 'Curved stereotomy: tapered cut-stone voussoirs, Abeille interlocking blocks and a hexagonal Voronoi wave shell, beside three flat-tile vaults in 140 x 65 x 20 mm tiles laid past the outline and cut at it: a sail vault in stack bond at 45 degrees, a hypar with courses along its straight lines, and an elliptic dome with long-axis courses.',
+              step: {
+                title: 'Curved stereotomy — voussoirs, Abeille, Voronoi, and flat tiles on sail, hypar and elliptic dome',
+                image: 'presentations/tna/catalan/17_sota_curved_tiling.jpg?v=26',
+                link: { label: 'sota_tiling.cpp', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/cpp/sota_tiling.cpp' },
+              },
+            },
+            {
+              key: 'mada-brick-matching',
+              alt: 'The top layer of the MADA vault in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid by brick matching on a quad mesh: the layer surface grown past its outline and remeshed by Instant Meshes, neighbouring quads paired into bricks by an integer program, a whole tile on every pair, a half tile on a single quad and a cut closer where a cell is not a quad; the tiles settle into even joints with their neighbours turned parallel, and at the foot in the right opening, where the layer runs down into the floor as a tight cone, they are laid in level rings round the foot; every tile rests flat on its own bed, a tile that would rock is laid as two halves, a pocket too small for a closer is left to the mortar, every tile that crosses the outline, an opening or a valley is cut exactly at it, and no two tiles touch or lie over each other.',
+              step: {
+                title: 'Brick matching on a quad mesh (Du, Van Mele & Block, 2023) — the MADA top layer',
+                image: 'presentations/tna/catalan/18_mada_brick_matching.jpg?v=31',
+                link: { label: '08_brick_matching.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/08_brick_matching.py' },
+              },
+            },
+            {
+              key: 'funnel-oculus-courses',
+              alt: 'The funnel vault of the materialisation study (3 x 3 m, an oculus whose rim comes down to the floor) in flat 140 x 65 x 20 mm tiles with 6 mm joints, laid in courses around the oculus: a course every 71 mm of geodesic distance from the rim, whole tiles in running bond along every course, the joints opened as wedges where the throat folds so no two tiles touch, and only the tiles that cross the outline, the oculus or the floor cut, across their own plane.',
+              step: {
+                title: 'The funnel vault in courses around the oculus — whole tiles, cut only at the edges',
+                image: 'presentations/tna/catalan/19_funnel_oculus_courses.jpg?v=29',
+                link: { label: 'flat_tiles.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/stereotomy/flat_tiles.py' },
+              },
+            },
+            {
+              key: 'tiling-geometric-edge-cases',
+              alt: 'Four geometric edge cases in flat-tile vaulting (140 x 65 x 20 mm tiles laid past the outline and cut at it): a sail vault and a hypar, groin webs not cut (tiles overlap) vs cut at 45-degree mitres, skewed courses leaving small slivers vs border-aligned courses, and thick curved bricks pinching on the intrados vs fanning on the extrados.',
+              step: {
+                title: 'Geometric edge cases — curvature, groin mitres, course direction at the border & thick bricks',
+                image: 'presentations/tna/catalan/12_geometric_edge_cases.jpg?v=24',
+              },
+            },
+            {
+              key: 'gif-cpp-stereotomy-params',
+              alt: 'Animation of flat 140 x 65 x 20 mm tiles with 6 mm joints: (a) the course angle on a sail vault swept from 0 to 90 degrees, (b) half, third and stack bond, a grammar of whole and half tiles and herringbone on a barrel vault, (c) six vault types. Every course is laid past the outline and each tile that crosses it is cut exactly at it.',
+              step: {
+                title: 'Animated sweep — course angle, bond and vault, every border cut at the outline',
+                image: 'presentations/tna/catalan/20_gif_cpp_stereotomy_params.gif?v=26',
+                link: { label: 'catalan_slides.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/catalan_slides.py' },
+              },
+            },
+            {
+              key: 'gif-sdf-sources-sweep',
+              alt: 'Animated sweep of the course source on the two-lobed MADA shell: west wall, one foot, both south feet, all five feet, the skylight rims, one fan per foot, and four arm edges sharp and smoothed. Flat 140 x 65 x 20 mm tiles follow the courses, laid past the outline and cut at it and at the floor.',
+              step: {
+                title: 'Animated sweep — where the courses start, flat tiles cut at the outline and the floor',
+                image: 'presentations/tna/catalan/21_gif_sdf_sources_sweep.gif?v=22',
+                link: { label: 'generate_parameter_gifs.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/gifs/generate_parameter_gifs.py' },
+              },
+            },
+            {
+              key: 'gif-bff-flattening-params',
+              alt: 'Animated sweep of Boundary First Flattening on a sail vault: free and straightened boundary, tile grid at 0, 22.5 and 45 degrees. The flattened patch runs past the outline; flat 140 x 65 x 20 mm tiles are laid on it, mapped back and cut at the outline. The grid pitch keeps every joint at least 6 mm, so joints open to about 29 mm where the map compresses.',
+              step: {
+                title: 'Animated sweep — flatten, tile, map back: flat tiles cut at the outline',
+                image: 'presentations/tna/catalan/22_gif_bff_flattening_params.gif?v=22',
+                link: { label: 'bff.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/bff.py' },
+              },
+            },
+            {
+              key: 'movie-mada-brick-matching',
+              alt: 'Video: the MADA top layer in flat 140 x 65 x 20 mm tiles with 6 mm joints, seen close in by a perspective camera that turns across its front and back. Every 0.6 seconds Instant Meshes starts again from a new random point, its quads are paired into bricks and the tiles are laid again, settled into even joints, in level rings round the foot in the right opening, cut exactly at the outline, the openings and the valleys, no two touching or lying over each other; each new tiling sweeps across the vault in a soft front. The circle at the top right shows the logic underneath, square on: the quads in white, inside the dark outline of the brick they are paired into. A click pauses the video.',
+              step: {
+                title: 'Twenty-four random starts — the bond rearranges, the tile stays the same',
+                image: 'presentations/tna/catalan/23_mada_brick_matching.jpg?v=31',
+                video: 'presentations/tna/catalan/23_mada_brick_matching.mp4?v=31',
+                link: { label: 'quad_bricks.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/tools/tiling/mada/quad_bricks.py' },
+              },
+            },
             {
               key: 'movie-three-methods-vaults',
               alt: 'Video: seventeen Catalan vaults and stairs and the MADA vault, each tiled three ways side by side in flat tiles cut at the outline: Instant Meshes, QuadriFlow and courses of a distance field. Each vault first shows its field in colour, then the quads, then the tiles. A click pauses the video.',
@@ -1496,22 +1444,84 @@ slides:
               },
             },
             {
-              key: 'tiling-references',
-              alt: 'References: the three tiling methods compared in the video, each a link.',
+              key: 'tna-references',
+              alt: 'References: books, papers and code on tile vaulting, Thrust Network Analysis and the MADA vault, each a link.',
               references: {
                 title: 'References',
                 groups: [
-                  { title: 'Methods', items: [
-                    { title: 'Instant Field-Aligned Meshes', source: 'Jakob, Tarini, Panozzo and Sorkine-Hornung, ACM Trans. Graph. (SIGGRAPH Asia), 2015', url: 'https://doi.org/10.1145/2816795.2818078' },
-                    { title: 'QuadriFlow: A Scalable and Robust Method for Quadrangulation', source: 'Huang, Zhou, Nießner, Shewchuk and Guibas, Computer Graphics Forum (SGP), 2018', url: 'https://doi.org/10.1111/cgf.13498' },
+                  { title: 'Books & Treatises', items: [
+                    { title: 'Guastavino Vaulting: The Art of Structural Tile', source: 'Ochsendorf, 2010', url: 'library.html#/b/guastavino-vaulting-ochsendorf' },
+                    { title: 'The Old World Builds the New: The Guastavino Company', source: 'Parks and Neumann, 1996', url: 'library.html#/b/guastavino-catalan-vault-parks-neumann' },
+                    { title: 'Guastavino Co. (1885–1962): Catalogue of Works', source: 'Tarragó (ed.), 2002', url: 'library.html#/b/guastavino-catalogue-tarrago' },
+                    { title: 'Las bóvedas de Guastavino en América', source: 'Huerta (ed.), Instituto Juan de Herrera, 2001', url: 'https://isbnsearch.org/isbn/9788497280075' },
+                    { title: 'Construcción de bóvedas tabicadas', source: 'Truñó; ed. Huerta, González & Redondo, 2004', url: 'https://isbnsearch.org/isbn/9788497281300' },
+                    { title: 'Arcos, bóvedas y cúpulas: geometría y equilibrio', source: 'Huerta, Instituto Juan de Herrera, 2004', url: 'https://isbnsearch.org/isbn/9788497281294' },
+                    { title: 'Shell Structures for Architecture, ch. 6–7: Force density, TNA', source: 'Linkwitz, Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz' },
+                  ] },
+                  { title: 'Thrust Network Analysis & Tiling Algorithms', items: [
+                    { title: 'Thrust Network Analysis: a new methodology for three-dimensional equilibrium', source: 'Block and Ochsendorf, 2007', url: 'library.html#/b/brg-publications/papers/paper-2007-block-thrust-network-analysis-a-new-methodology-for-three-dimensio/paper.md' },
+                    { title: 'Three-dimensional funicular analysis of masonry vaults', source: 'Block and Lachauer, 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-three-dimensional-funicular-analysis-of-masonry-vaults/paper.md' },
+                    { title: 'RhinoVAULT: interactive vault design', source: 'Rippmann et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-rippmann-rhinovault-interactive-vault-design/paper.md' },
                     { title: 'A Heat Method for Generalized Signed Distance', source: 'Feng and Crane, ACM Trans. Graph. (SIGGRAPH), 2024', url: 'https://doi.org/10.1145/3658220' },
+                    { title: 'Boundary First Flattening (BFF)', source: 'Sawhney and Crane, ACM Trans. Graph., 2017', url: 'https://doi.org/10.1145/3132705' },
+                    { title: 'PoliBrick plugin as a parametric tool for digital stereotomy modelling', source: 'Pourfouladi, Pingaro and Valente, Computers & Structures, 2025', url: 'https://doi.org/10.1016/j.compstruc.2025.107722' },
+                    { title: 'Brick Patterning on Free-Form Surfaces', source: 'Rajabzadeh and Sassone, Nexus Network Journal, 2017', url: 'https://doi.org/10.1007/s00004-016-0305-9' },
+                    { title: 'Computational Tessellation of Freeform, Cut-Stone Vaults', source: 'Rippmann and Block, Nexus Network Journal, 2018', url: 'https://doi.org/10.1007/s00004-018-0383-y' },
+                    { title: 'Designing Unreinforced Masonry Models', source: 'Panozzo, Block and Sorkine-Hornung, ACM Trans. Graph. (SIGGRAPH), 2013', url: 'https://doi.org/10.1145/2461912.2461958' },
+                    { title: 'Design and Structural Optimization of Topological Interlocking Assemblies', source: 'Wang, Song, Isvoranu and Pauly, ACM Trans. Graph. (SIGGRAPH Asia), 2019', url: 'https://doi.org/10.1145/3355089.3356489' },
+                    { title: 'Stripe Patterns on Surfaces', source: 'Knöppel, Crane, Pinkall and Schröder, ACM Trans. Graph. (SIGGRAPH), 2015', url: 'https://doi.org/10.1145/2767000' },
+                    { title: 'Wire Mesh Design (Chebyshev Nets)', source: 'Garg et al., ACM Trans. Graph. (SIGGRAPH), 2014', url: 'https://doi.org/10.1145/2601097.2601106' },
                     { title: 'Tile patterning on free-form surfaces that reduces tile cutting', source: 'Du, Van Mele and Block, IASS, 2023', url: 'https://www.researchgate.net/publication/372692059' },
+                    { title: 'Similarity-driven topology finding of surface patterns for structural design', source: 'Oval, Mesnil, Van Mele, Baverel and Block, Computer-Aided Design, 2024', url: 'https://doi.org/10.1016/j.cad.2024.103711' },
+                  ] },
+                  { title: 'Tile vaulting, Huerta & the MADA vault', items: [
+                    { title: 'Guastavino Tile Vaults: The Long Migration of a Building Technique', source: 'Huerta, in Migration und Baukultur, Birkhäuser, 2019', url: 'https://doi.org/10.1515/9783035618419-013' },
+                    { title: 'The Mechanics of Timbrel Vaults: A Historical Outline', source: 'Huerta, in Essays on the History of Mechanics, Birkhäuser, 2003', url: 'https://doi.org/10.1007/978-3-0348-8091-6_5' },
+                    { title: 'Ribbed tile vaulting: innovation through two design-build workshops', source: 'Block et al., FABRICATE 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-block-ribbed-tile-vaulting-innovation-through-two-design-build-wor/paper.md' },
+                    { title: 'Pass me the mixing bucket: the Ribbed Catalan studio', source: 'Bayl-Smith et al., 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-bayl-smith-pass-me-the-mixing-bucket-the-ribbed-catalan-studio-as-a-des/paper.md' },
+                    { title: 'Tile vaulted systems for low-cost construction in Africa', source: 'Block et al., 2010', url: 'library.html#/b/brg-publications/papers/paper-2010-block-tile-vaulted-systems-for-low-cost-construction-in-africa/paper.md' },
+                    { title: 'The Catalan vault: a historical structural principle with a bright future', source: 'Block and Rippmann, 2013', url: 'library.html#/b/brg-publications/papers/paper-2013-block-the-catalan-vault-a-historical-structural-principle-with-a-b/paper.md' },
+                    { title: 'Innovative funicular tile vaulting: a prototype in Switzerland', source: 'Davis et al., 2012', url: 'library.html#/b/brg-publications/papers/paper-2012-davis-innovative-funicular-tile-vaulting-a-prototype-in-switzerlan/paper.md' },
+                    { title: 'Tile vaulting in the 21st century', source: 'López López et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-lopez-lopez-d-tile-vaulting-in-the-21st-century/paper.md' },
+                    { title: 'The combination of tile vaults with reinforcement and concrete', source: 'López López et al., 2019', url: 'library.html#/b/brg-publications/papers/paper-2019-lopez-lopez-the-combination-of-tile-vaults-with-reinforcement-and-concre/paper.md' },
+                  ] },
+                  { title: 'Code', items: [
+                    { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                    { title: 'MADA steps: TNA, formwork, ribs, tiling', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/mada_steps' },
+                    { title: 'Catalan & Guastavino vault & stair tiling gallery (17 topologies)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/mada/07_catalan_vault_gallery.py' },
+                    { title: 'Parametric stereotomy: PoliBrick, Brick Pattern & 9 Guastavino stairs', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/stereotomy' },
+                    { title: 'MILP optimal brick-pairing & Rhino/GH materialisation (Du, Van Mele & Block, 2023)', source: 'template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/tools/tiling/chayou_pattern' },
                   ] },
                 ],
               },
             },
           ],
         },
+        items: [
+          'Tile vaulting: thin layers of flat tiles, the Catalan and Guastavino tradition',
+          'The MADA ribbed tile vault: thrust network, ribs, fills and falsework',
+          'Surface striping: course fields on the rib and fill surfaces',
+          'Quad remeshing: Instant Meshes and QuadriFlow, singular points',
+          'Brick matching: quads paired into tiles',
+          'Flat tiles at true size, crossing layers, cut only at the outline',
+        ],
+      },
+      resources: {
+        lead: 'The rebuild scripts and the methods.',
+        items: [
+          'compas_tna: thrust network analysis',
+          'template_tiling: MADA steps, flat tiles, brick matching',
+          'Instant Meshes and QuadriFlow: field-aligned quad meshes',
+          'Study cases: MADA vault, 17 Catalan vault and stair topologies',
+        ],
+      },
+      submission: {
+        lead: 'The vault of Ch 6, tiled.',
+        items: [
+          'A course field on the vault surface',
+          'Flat tiles at true size, cut only at the outline, none overlapping',
+          'Two tiling methods compared on the same vault',
+        ],
       },
     },
   ],
