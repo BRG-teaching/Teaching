@@ -1175,39 +1175,6 @@ slides:
               },
             },
             {
-              key: 'armadillo-thickness',
-              alt: 'The 399 stones shaded by thickness, light thin to dark thick: 3D view and plan from below; thin in the middle of the spans, thick at the leg and the centre.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-thickness.jpg?v=1',
-                imageAlt: 'Stones shaded by thickness, light thin, dark thick, in 3D and in plan from below.',
-                title: 'Thickness, stress and structural check',
-                points: [
-                  'Thickness 5 cm midspan, 8 cm at line supports, 12 cm at the leg and centre',
-                  'Stresses below 0.1 MPa against 22 MPa stone, thrust in the middle third',
-                  'Cube tests 20–44 MPa, design limit 10 MPa',
-                  'DEM (3DEC): 2.4 mm under self-weight, line load failure at 3000 kg on the leg, ≥ 0.325 g horizontal',
-                ],
-              },
-            },
-            {
-              key: 'armadillo-dem',
-              alt: 'Original paper figure of four 3DEC discrete element analyses of the Armadillo vault, coloured by vertical displacement: self-weight, a line load on a strip of stones, a point load on three stones, and a constant horizontal acceleration, each with its collapse mechanism.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-dem-load-cases.png',
-                imageAlt: 'Four coloured displacement plots of the vault under self-weight, a line load, a point load and a horizontal acceleration.',
-                credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, The Structural Engineer 2018, Fig. 11.',
-                title: 'Armadillo: stress and stability',
-                points: [
-                  'Thrust surface kept in the middle third of the stone',
-                  'Stresses below 0.1 MPa; design limit 10 MPa from off-centre cube tests (20 to 44 MPa)',
-                  'Discrete element model (3DEC), dry joints, no tension',
-                  'Self-weight: 2.4 mm deflection',
-                  'Collapse at a 3 t line load, a 600 kg point load, or 0.375 g sideways (code 0.053 g)',
-                  'No anchoring in the heritage floor: contact pressure under 65 kPa, thrust taken by ties',
-                ],
-              },
-            },
-            {
               key: 'armadillo-history',
               alt: 'Historical reference for cut-stone vaults: Willis’s drawing of the Henry VII Lady Chapel vaults.',
               gallery: {
@@ -1264,6 +1231,23 @@ slides:
               },
             },
             {
+              key: 'armadillo-stones-3d',
+              alt: 'The 399 as-built stones of the Armadillo vault in grey, without supports: a 3D view from the side and the plan from below.',
+              step: {
+                title: 'The vault: 399 cut stones',
+                image: 'presentations/armadillo/armadillo-stones-3d.jpg?v=1',
+              },
+            },
+            {
+              key: 'armadillo-supports',
+              alt: 'The 399 as-built stones in grey on four open steel support boxes (dark grey) with triangular stiffener fins, a baseplate on a grout bed and an inclined bearing plate under the springing stones; steel ties under floor ramps run from the outer boxes to a steel triangle in the middle.',
+              step: {
+                title: 'Supports: finned steel boxes, six ties and the inner steel triangle',
+                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=4',
+                link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
+              },
+            },
+            {
               key: 'armadillo-discretization',
               alt: 'Discretization of the Armadillo thrust surface in three steps: a few given lines that bound the strips (red), course lines generated inside each strip as blends of its two ends (black), and the staggered voussoirs, all in grey.',
               step: {
@@ -1277,7 +1261,7 @@ slides:
               alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
               step: {
                 title: 'Smooth courses on RhinoVAULT vaults: supports to crown → staggered voussoirs',
-                image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=2',
+                image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=3',
                 link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
               },
             },
@@ -1297,23 +1281,6 @@ slides:
                 title: 'Uniform planar blocks on RhinoVAULT vaults: uniform cells → planar blocks',
                 image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
                 link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-              },
-            },
-            {
-              key: 'armadillo-stones-3d',
-              alt: 'The 399 as-built stones of the Armadillo vault in grey, without supports: a 3D view from the side and the plan from below.',
-              step: {
-                title: 'The vault: 399 cut stones',
-                image: 'presentations/armadillo/armadillo-stones-3d.jpg?v=1',
-              },
-            },
-            {
-              key: 'armadillo-supports',
-              alt: 'The 399 as-built stones in grey on four open steel support boxes (dark grey): a 20 mm baseplate on a grout bed, a narrow inclined bearing plate under the springing stones on a vertical web, and triangular stiffener fins every 0.3 m running down to the baseplate edges on both sides. Left the whole vault, middle one long support seen from outside, right the plan from below: six 19 mm steel ties under steel floor ramps take the outward thrust of the three outer boxes to a triangle of steel hollow sections with plated corner nodes; the central box is not tied.',
-              step: {
-                title: 'Supports: finned steel boxes, six ties and the inner steel triangle',
-                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=3',
-                link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
               },
             },
             {
