@@ -18,7 +18,7 @@ export function useCourse() {
       { id: 'notebook', href: 'library.html#/notebook', label: 'Notebook' },
     ];
 
-    const logo = (file) => `../logos/${file}`;
+    const logo = (file) => `../logos/${file}?v=${__BUILD__}`;
     const logos = (item) => item.logos || [item.logo];
     // Logos keep their sizes from the original slides (icon-sizes.js), in one unit --u.
     const SIZES = window.CAS_ICON_SIZES || {};
