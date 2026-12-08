@@ -996,7 +996,7 @@ slides:
         ],
       },
       submission: {
-        lead: 'The vault of Ch 6, tiled.',
+        lead: 'A vault from Thrust Network Analysis, tiled.',
         items: [
           'A course field on the vault surface',
           'Flat tiles at true size, cut only at the outline, none overlapping',
