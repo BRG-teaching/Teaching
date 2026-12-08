@@ -1093,10 +1093,10 @@ slides:
             },
             {
               key: 'armadillo-supports',
-              alt: 'The 399 as-built stones in grey on four plated steel support boxes (dark grey): a 20 mm baseplate on a grout bed, an inclined bearing plate under the springing stones, stiffener plates across the box every 0.4 m; two long curved boxes, a chevron box under the leg and a curved box at the central touchdown. Seen from the side and from below: six 19 mm steel ties (red) take the outward thrust of the three outer boxes to a triangle of steel hollow sections around the untied centre.',
+              alt: 'The 399 as-built stones in grey on four open steel support boxes (dark grey): a 20 mm baseplate on a grout bed, a narrow inclined bearing plate under the springing stones on a vertical web, and triangular stiffener fins every 0.3 m running down to the baseplate edges on both sides. Left the whole vault, middle one long support seen from outside, right the plan from below: six 19 mm steel ties under steel floor ramps take the outward thrust of the three outer boxes to a triangle of steel hollow sections with plated corner nodes; the central box is not tied.',
               step: {
-                title: 'Supports: plated steel boxes, six ties and the inner steel triangle',
-                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=2',
+                title: 'Supports: finned steel boxes, six ties and the inner steel triangle',
+                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=3',
                 link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
               },
             },
