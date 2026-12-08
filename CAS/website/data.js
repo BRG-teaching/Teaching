@@ -895,6 +895,63 @@ slides:
               },
             },
             {
+              key: 'mada-exploded-layers',
+              alt: 'Exploded view of the MADA vault from the paper, top to bottom: force diagram, thrust network, top tile layer, first layer with ribs and fills, rib network, and the falsework standing in the gallery, beside the layers it shows.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/mada_exploded_fig2b.jpg?v=1',
+                imageAlt: 'Exploded axonometric of the MADA vault: force diagram, thrust network, tile layers, ribs and the stud-wall falsework in the room.',
+                credit: 'Block et al., FABRICATE 2014, Fig. 2b',
+                title: 'From model to construction',
+                points: [
+                  'Form and force diagrams: the thrust network',
+                  'Top tile layer, laid across the one below',
+                  'First layer: ribs and the fills between them',
+                  'Ribs three tile layers thick, fills two',
+                  'Falsework: stud walls under the ribs only',
+                ],
+              },
+            },
+            {
+              key: 'mada-as-built',
+              alt: 'As-built drawings of the MADA vault from the paper, front, side and top view in the gallery, beside the site and fabrication details.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/mada_as_built_fig6.jpg?v=1',
+                imageAlt: 'As-built drawings of the MADA vault: front and side sections through the gallery and the plan with the vault between the columns.',
+                credit: 'Block et al., FABRICATE 2014, Fig. 6',
+                title: 'Site, falsework and tiles',
+                points: [
+                  'Built inside a gallery, springing from its floor and a wall',
+                  '1:1 plan sheets taped to the floor: stud positions, numbers, sizes',
+                  'Stud lengths and rib cutting sheets taken from the digital model',
+                  'Rib profiles cut from masonite, screwed to the timber studs',
+                  'Hollow clay tiles, three cuts each for clean edges',
+                  'Dental plaster for the first layer, setting in about 10 s',
+                ],
+              },
+            },
+            {
+              key: 'mada-falsework-photo',
+              alt: 'The MADA vault under construction: tile ribs on the timber stud-wall falsework with the first fills built in space, beside the exploded construction scheme of the ribs on the falsework.',
+              gallery: {
+                title: 'Ribs on the falsework, fills built in space',
+                credit: 'López López, Van Mele and Block, Informes de la Construcción, 2016, Fig. 7',
+                items: [
+                  { image: 'presentations/tiling/fabrication/mada_falsework_lopez_fig7.jpg?v=1', width: 1775, height: 579, caption: 'Under construction, and the exploded falsework and construction scheme' },
+                ],
+              },
+            },
+            {
+              key: 'mada-time-lapse',
+              alt: 'Construction time lapse of the MADA vault in 24 frames: floor sheets, falsework walls, ribs, fills and the finished vault after decentring.',
+              gallery: {
+                title: 'Construction: falsework, ribs, fills, decentring',
+                credit: 'Photos: Dean Lau Tim Ling, in Block et al., FABRICATE 2014, Fig. 7',
+                items: [
+                  { image: 'presentations/tiling/fabrication/mada_time_lapse_fig7.jpg?v=1', width: 1528, height: 548, caption: 'Time lapse, the 24 frames in order' },
+                ],
+              },
+            },
+            {
               key: 'tna-references',
               alt: 'References: books, papers and code on tile vaulting, Thrust Network Analysis and the MADA vault, each a link.',
               references: {
