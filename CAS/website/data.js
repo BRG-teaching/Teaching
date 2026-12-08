@@ -1744,7 +1744,7 @@ slides:
                 title: 'Skeleton topologies as bridges',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=15', width: 4800, height: 2270, caption: 'Each type built as Striatus: one deck block per subdivision zone of the guide mesh (Fig. 8b), pentagons in a Y at every node, every joint one flat plane shared by both blocks; hollow balustrade blocks with the real profile and its lip below the deck (Fig. 14), staggered against the deck and ending in steel shoes along the arch; steel base plates on concrete pads; tension ties (black); wooden steps as horizontal slices of the deck, split on the deck joints so the blocks read through them (Fig. 2). Scaled so the widest foot is 3 m' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=16', width: 4800, height: 2252, caption: 'Each type built as Striatus was: one deck block per subdivision zone of the guide mesh (Fig. 8b), pentagons in a Y at every node, flat shared joints; hollow balustrade blocks with the real profile (Fig. 14), ending in compact steel shoes; one thin concrete slab under every foot, square to the leg; tension ties (black); straight wooden steps on the legs, open risers, stopping where the deck flattens, so the printed deck stays bare above. Scaled so the widest foot is 3 m' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
               },
