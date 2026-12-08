@@ -1305,11 +1305,11 @@ slides:
     {
       n: 11, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'Striatus',
       title: 'Striatus and Phoenix Bridges',
-      logo: 'slide03-icon10.svg',
+      logo: 'striatus-chapter.svg',
       focus: [
-        { logo: 'striatus-skeleton.svg', label: 'Skeleton graph' },
-        { logo: 'striatus-arch.svg', label: 'Thrust network' },
-        { logo: 'striatus-blocks.svg', label: 'Printed blocks' },
+        { logo: 'striatus-form.svg', label: 'Form diagram' },
+        { logo: 'striatus-network.svg', label: 'Thrust network' },
+        { logo: 'striatus-blocks.svg', label: 'Deck blocks' },
       ],
       contents: {
         lead: 'A 3D-printed masonry bridge rebuilt with compas_tna.',
