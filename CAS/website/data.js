@@ -1288,28 +1288,17 @@ slides:
             },
           ],
         },
-        items: [
-          'Force density in practice: the HiLo cable net',
-          'Pattern creation: five patches, coarse to dense',
-          'Force fitting to a target shape',
-          'Pattern flattening: straight strips, unrolled',
-          'Prestress and cable lengths before casting',
-          'Fabrication strategies',
-        ],
       },
       resources: {
-        lead: 'The rebuilt net and the papers.',
+        lead: 'Key form-finding technique: force density.',
         items: [
-          'compas_fd: force density',
-          'BRG framework: HiLo roof, pattern and strips',
-          'Veenendaal 2017, Méndez Echenagucia 2019',
+          'compas_fd, compas-FoFin',
         ],
       },
       submission: {
-        lead: 'A cable net, cut into strips and unrolled.',
+        lead: 'A cable net, cut into strips.',
         items: [
-          'Patches and straight strips of the net',
-          'The strips unrolled, every edge keeping its length',
+          'Patches and straight strips, unrolled',
         ],
       },
     },
