@@ -1217,6 +1217,53 @@ slides:
               },
             },
             {
+              key: 'armadillo-brief',
+              alt: 'The finished Armadillo vault seen from the front between the brick columns of the Corderie dell’Arsenale.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-brief.jpg?v=1',
+                imageAlt: 'The Armadillo vault from the front between the historic columns.',
+                title: 'Brief and constraints',
+                points: [
+                  'Protected building: no anchoring, no cranes',
+                  'Floor limit 600 kg/m², 65 kPa under the footings',
+                  '5 months from design to opening',
+                  '23.7 t shallow shell, thrust taken by ties',
+                  'Stones 45–135 kg, set by hand',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-thickness',
+              alt: 'The 399 stones shaded by thickness, light thin to dark thick: 3D view and plan from below; thin in the middle of the spans, thick at the leg and the centre.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-thickness.jpg?v=1',
+                imageAlt: 'Stones shaded by thickness, light thin, dark thick, in 3D and in plan from below.',
+                title: 'Thickness, stress and structural check',
+                points: [
+                  'Thickness 5 cm midspan, 8 cm at line supports, 12 cm at the leg and centre',
+                  'Stresses below 0.1 MPa against 22 MPa stone, thrust in the middle third',
+                  'Cube tests 20–44 MPa, design limit 10 MPa',
+                  'DEM (3DEC): 2.4 mm under self-weight, line load failure at 3000 kg on the leg, ≥ 0.325 g horizontal',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-stone-anatomy',
+              alt: 'Visitors standing on the finished Armadillo vault; the stepped flat extrados of the stones is visible.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-stone-anatomy.jpg?v=1',
+                imageAlt: 'People on top of the vault, showing the flat stepped extrados.',
+                title: 'Stone anatomy and tolerances',
+                points: [
+                  'Flat extrados with 2–5 cm steps: anticlastic areas cannot be tiled with flat, convex, connected faces',
+                  'Ruled bearing faces with notches, planar non-bearing faces',
+                  'Intrados cuts follow the force flow; 55 blank sizes; wire saw → 3-axis → 5-axis',
+                  '±0.4 mm; edge arches first, keystone rows cut last from measurements',
+                  'Falsework 3 cm low on shims; test build in Texas, Venice in < 3 weeks',
+                ],
+              },
+            },
+            {
               key: 'armadillo-references',
               alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
               references: {
