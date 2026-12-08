@@ -305,7 +305,7 @@ slides:
       },
     },
     {
-      n: 4, color: '#934abd', ects: 1, hours: 30, weeks: 'Weeks 7–8',
+      n: 4, color: '#934abd', ects: 0.5, hours: 15, weeks: 'Week 7',
       title: 'Form Finding',
       logo: 'slide03-icon05.svg',
       focus: [
@@ -316,40 +316,17 @@ slides:
       contents: {
         lead: 'Nets and membranes.',
         presentation: {
-          label: 'Force density and HiLo presentation',
+          label: 'Force density and KnitCandela presentation',
           slides: [
             {
-              key: 'hilo',
-              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building, beside the goals of the project: practical application of the force density method, pattern creation, pattern flattening and fabrication strategies.',
-              caseStudy: {
-                image: 'presentations/fd/hilo/finished.jpg',
-                imageAlt: 'The finished HiLo unit with its thin concrete roof shell, on top of the NEST building.',
-                credit: 'HiLo, NEST, Dübendorf, 2021. Photo: Roman Keller.',
-                title: 'GOALS (what we learn)',
-                numbered: true,
-                points: [
-                  'Practical application of the force density method',
-                  'Pattern Creation',
-                  'Force Fitting to a Target Shape',
-                  'Pattern Flattening',
-                  'Prestress and Cable Lengths before Casting',
-                  'Fabrication Strategies',
-                ],
-              },
-            },
-            {
-              key: 'hilo-construction',
-              alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
+              key: 'knitcandela',
+              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard.',
               gallery: {
-                title: 'HiLo: construction',
-                rows: [2, 2],
+                title: 'KnitCandela, Mexico City, 2018',
                 items: [
-                  { image: 'presentations/fd/hilo/prototype-2017.jpg', width: 2048, height: 1152, caption: 'Full-scale prototype, 2017' },
-                  { image: 'presentations/fd/hilo/construction-net.jpg', width: 2048, height: 1153, caption: 'Cable net on the NEST roof' },
-                  { image: 'presentations/fd/hilo/construction-formwork.jpg', width: 1730, height: 1153, caption: 'Net, fabric and timber edge beams' },
-                  { image: 'presentations/fd/hilo/construction-shell.jpg', width: 2048, height: 1365, caption: 'Concrete shell, 2021' },
+                  { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
                 ],
-                credit: 'Photos: Block Research Group, ETH Zurich; concrete shell: Juney Lee.',
+                credit: 'Photo: Angelica Ibarra',
               },
             },
             {
@@ -410,56 +387,6 @@ slides:
               },
             },
             {
-              key: 'hilo-net',
-              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
-              gallery: {
-                title: 'HiLo form finding',
-                items: [
-                  { image: 'presentations/fd/hilo/fd-before.png', width: 2152, height: 1275, caption: 'Input: q 0.5 to 300 kN/m' },
-                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
-                ],
-                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
-              },
-            },
-            {
-              key: 'hilo-pattern',
-              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one fan of straight strips per support, bounded by the main ties of the spine between the five singular nodes and the high points and, where the strips end, by short steps along the cables. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
-              gallery: {
-                title: 'HiLo pattern',
-                rows: [3],
-                phoneRows: [1, 1, 1],
-                items: [
-                  { image: 'presentations/fd/hilo/pattern-patches.png?v=2', width: 2152, height: 1275, caption: 'Five patches' },
-                  { image: 'presentations/fd/hilo/pattern-coarse.png?v=2', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
-                  { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
-                ],
-                credit: 'After Veenendaal, Bakker, Block 2015',
-              },
-            },
-            {
-              key: 'hilo-strips',
-              alt: 'HiLo membrane strips. Left: every patch of the net is a fan of straight strips one face wide that run out of its support, 95 strips with no pieces left over, in two alternating bright yellows, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled on its minimal triangulation, each quad split along its shorter diagonal and laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
-              gallery: {
-                title: 'HiLo membrane strips',
-                items: [
-                  { image: 'presentations/fd/hilo/strips-3d.png?v=2', width: 2152, height: 1275, caption: '95 strips' },
-                  { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
-                ],
-                credit: 'After the HiLo roof membrane cutting pattern, 2021',
-              },
-            },
-            {
-              key: 'knitcandela',
-              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard.',
-              gallery: {
-                title: 'KnitCandela, Mexico City, 2018',
-                items: [
-                  { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
-                ],
-                credit: 'Photo: Angelica Ibarra',
-              },
-            },
-            {
               key: 'knitcandela-net',
               alt: 'KnitCandela form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
               gallery: {
@@ -473,7 +400,7 @@ slides:
             },
             {
               key: 'fd-references',
-              alt: 'References for the force density method, HiLo and the BRG prototypes, with links to the library, the papers, the manuals and the code.',
+              alt: 'References for the force density method and KnitCandela, with links to the library, the papers, the manuals and the code.',
               references: {
                 title: 'References',
                 groups: [
@@ -483,16 +410,13 @@ slides:
                     { title: 'Schek 1974', url: 'https://doi.org/10.1016/0045-7825(74)90045-0' },
                     { title: 'Linkwitz and Schek 1971', url: 'https://doi.org/10.1007/BF00532146' },
                   ] },
-                  { title: 'HiLo & KnitCandela', items: [
-                    { title: 'Veenendaal 2017, HiLo roof', url: 'library.html#/b/brg-publications/papers/paper-2017-veenendaal-structural-design-of-the-flexibly-formed-mesh-reinforced-con/paper.md' },
-                    { title: 'Méndez Echenagucia 2019, HiLo formwork', url: 'library.html#/b/brg-publications/papers/paper-2019-mendez-echenagucia-a-cable-net-and-fabric-formwork-system-for-the-construction/paper.md' },
+                  { title: 'KnitCandela', items: [
                     { title: 'Popescu 2021, KnitCandela', url: 'library.html#/b/brg-publications/papers/paper-2021-popescu-structural-design-digital-fabrication-and-construction-of-th/paper.md' },
                     { title: 'Popescu 2020, KnitCandela formwork', url: 'library.html#/b/brg-publications/papers/paper-2020-popescu-knitcandela-challenging-the-construction-logistics-waste-and/paper.md' },
                   ] },
                   { title: 'Code', items: [
                     { title: 'COMPAS FormFinder manual', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
                     { title: 'compas_fd', url: 'https://github.com/BlockResearchGroup/compas_fd' },
-                    { title: 'HiLo rebuild', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/16_hilo_roof.md' },
                     { title: 'KnitCandela rebuild', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/17_knitcandela.md' },
                   ] },
                 ],
@@ -541,7 +465,7 @@ slides:
           'compas_dr: dynamic relaxation',
           'compas-FoFin: FormFinder in Rhino',
           'Gitbook: COMPAS FormFinder',
-          'BRG demonstrator case material: KnitCandela, HiLo',
+          'BRG demonstrator case material: KnitCandela',
         ],
       },
       submission: {
@@ -554,7 +478,141 @@ slides:
       },
     },
     {
-      n: 5, color: '#ae4bb2', ects: 1, hours: 30, weeks: 'Weeks 9–10',
+      n: 5, color: '#a14ab7', ects: 0.5, hours: 15, weeks: 'Week 8',
+      title: 'HiLo',
+      logo: 'hilo-chapter.svg',
+      focus: [
+        { logo: 'hilo-net.svg', label: 'Force fitting' },
+        { logo: 'hilo-strips.svg', label: 'Pattern creation' },
+        { logo: 'hilo-unrolled.svg', label: 'Pattern flattening' },
+      ],
+      contents: {
+        lead: 'A built shell on a cable net and fabric formwork.',
+        presentation: {
+          label: 'HiLo presentation',
+          slides: [
+            {
+              key: 'hilo',
+              alt: 'HiLo, NEST, Dübendorf, 2021: the finished unit with its thin concrete roof shell, on top of the NEST building, beside the goals of the project: practical application of the force density method, pattern creation, force fitting to a target shape, pattern flattening, prestress and cable lengths before casting, and fabrication strategies.',
+              caseStudy: {
+                image: 'presentations/fd/hilo/finished.jpg',
+                imageAlt: 'The finished HiLo unit with its thin concrete roof shell, on top of the NEST building.',
+                credit: 'HiLo, NEST, Dübendorf, 2021. Photo: Roman Keller.',
+                title: 'GOALS (what we learn)',
+                numbered: true,
+                points: [
+                  'Practical application of the force density method',
+                  'Pattern Creation',
+                  'Force Fitting to a Target Shape',
+                  'Pattern Flattening',
+                  'Prestress and Cable Lengths before Casting',
+                  'Fabrication Strategies',
+                ],
+              },
+            },
+            {
+              key: 'hilo-construction',
+              alt: 'HiLo construction: the full-scale prototype of 2017, the tensioned cable net on the NEST roof seen from above, the net with its fabric and timber edge beams on props, and the finished concrete shell under the weather tent.',
+              gallery: {
+                title: 'HiLo: construction',
+                rows: [2, 2],
+                items: [
+                  { image: 'presentations/fd/hilo/prototype-2017.jpg', width: 2048, height: 1152, caption: 'Full-scale prototype, 2017' },
+                  { image: 'presentations/fd/hilo/construction-net.jpg', width: 2048, height: 1153, caption: 'Cable net on the NEST roof' },
+                  { image: 'presentations/fd/hilo/construction-formwork.jpg', width: 1730, height: 1153, caption: 'Net, fabric and timber edge beams' },
+                  { image: 'presentations/fd/hilo/construction-shell.jpg', width: 2048, height: 1365, caption: 'Concrete shell, 2021' },
+                ],
+                credit: 'Photos: Block Research Group, ETH Zurich; concrete shell: Juney Lee.',
+              },
+            },
+            {
+              key: 'hilo-net',
+              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
+              gallery: {
+                title: 'HiLo form finding',
+                items: [
+                  { image: 'presentations/fd/hilo/fd-before.png', width: 2152, height: 1275, caption: 'Input: q 0.5 to 300 kN/m' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
+                ],
+                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
+              },
+            },
+            {
+              key: 'hilo-pattern',
+              alt: 'How the HiLo net goes from coarse to dense, three views of the net from the same camera as the form finding slide, faces tinted by patch. Five patches: one fan of straight strips per support, bounded by the main ties of the spine between the five singular nodes and the high points and, where the strips end, by short steps along the cables. Coarse net: the spine and every third radial and ring cable, 33 cables straight between their crossings. Full net: all 98 cables of the built net, 998 nodes.',
+              gallery: {
+                title: 'HiLo pattern',
+                rows: [3],
+                phoneRows: [1, 1, 1],
+                items: [
+                  { image: 'presentations/fd/hilo/pattern-patches.png?v=2', width: 2152, height: 1275, caption: 'Five patches' },
+                  { image: 'presentations/fd/hilo/pattern-coarse.png?v=2', width: 2152, height: 1275, caption: 'Coarse net: 33 cables' },
+                  { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
+                ],
+                credit: 'After Veenendaal, Bakker, Block 2015',
+              },
+            },
+            {
+              key: 'hilo-strips',
+              alt: 'HiLo membrane strips. Left: every patch of the net is a fan of straight strips one face wide that run out of its support, 95 strips with no pieces left over, in two alternating bright yellows, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled on its minimal triangulation, each quad split along its shorter diagonal and laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
+              gallery: {
+                title: 'HiLo membrane strips',
+                items: [
+                  { image: 'presentations/fd/hilo/strips-3d.png?v=2', width: 2152, height: 1275, caption: '95 strips' },
+                  { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
+                ],
+                credit: 'After the HiLo roof membrane cutting pattern, 2021',
+              },
+            },
+            {
+              key: 'hilo-references',
+              alt: 'References for HiLo: the papers on its roof and its cable-net and fabric formwork, the COMPAS FormFinder manual, compas_fd and the three HiLo examples of the BRG framework.',
+              references: {
+                title: 'References',
+                groups: [
+                  { title: 'HiLo', items: [
+                    { title: 'Veenendaal 2017, HiLo roof', url: 'library.html#/b/brg-publications/papers/paper-2017-veenendaal-structural-design-of-the-flexibly-formed-mesh-reinforced-con/paper.md' },
+                    { title: 'Méndez Echenagucia 2019, HiLo formwork', url: 'library.html#/b/brg-publications/papers/paper-2019-mendez-echenagucia-a-cable-net-and-fabric-formwork-system-for-the-construction/paper.md' },
+                  ] },
+                  { title: 'Code', items: [
+                    { title: 'COMPAS FormFinder manual', url: 'https://blockresearchgroup.gitbook.io/compas-fofin' },
+                    { title: 'compas_fd', url: 'https://github.com/BlockResearchGroup/compas_fd' },
+                    { title: 'HiLo roof', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/16_hilo_roof.md' },
+                    { title: 'HiLo pattern', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/18_hilo_pattern.md' },
+                    { title: 'HiLo strips', url: 'https://github.com/petrasvestartas/brg_framework/blob/main/server/src/brg_mcp/fd/10_compas/20_hilo_strips.md' },
+                  ] },
+                ],
+              },
+            },
+          ],
+        },
+        items: [
+          'Force density in practice: the HiLo cable net',
+          'Pattern creation: five patches, coarse to dense',
+          'Force fitting to a target shape',
+          'Pattern flattening: straight strips, unrolled',
+          'Prestress and cable lengths before casting',
+          'Fabrication strategies',
+        ],
+      },
+      resources: {
+        lead: 'The rebuilt net and the papers.',
+        items: [
+          'compas_fd: force density',
+          'BRG framework: HiLo roof, pattern and strips',
+          'Veenendaal 2017, Méndez Echenagucia 2019',
+        ],
+      },
+      submission: {
+        lead: 'A cable net, cut into strips and unrolled.',
+        items: [
+          'Patches and straight strips of the net',
+          'The strips unrolled, every edge keeping its length',
+        ],
+      },
+    },
+    {
+      n: 6, color: '#ae4bb2', ects: 1, hours: 30, weeks: 'Weeks 9–10',
       title: 'Thrust Network Analysis',
       logo: 'slide03-icon06.svg',
       focus: [
@@ -1089,7 +1147,7 @@ slides:
       },
     },
     {
-      n: 6, color: '#bc4aab', ects: 1, hours: 30, weeks: 'Weeks 11–12',
+      n: 7, color: '#bc4aab', ects: 1, hours: 30, weeks: 'Weeks 11–12',
       title: 'Striatus and Phoenix Bridges',
       logo: 'slide03-icon10.svg',
       focus: [
@@ -1282,7 +1340,7 @@ slides:
       },
     },
     {
-      n: 7, color: '#ca49a4', ects: 1, hours: 30, weeks: 'Weeks 13–14',
+      n: 8, color: '#ca49a4', ects: 1, hours: 30, weeks: 'Weeks 13–14',
       title: 'Materialization / Constructability',
       logo: 'slide03-icon07.svg',
       focus: [
@@ -1378,7 +1436,7 @@ slides:
         ],
       },
       submission: {
-        lead: 'A buildable version of the form found in Ch 3 to 6.',
+        lead: 'A buildable version of the form found in Ch 3 to 7.',
         items: [
           'Discretised geometry with interfaces resolved',
           'Assembly drawings and sequence',
@@ -1388,7 +1446,7 @@ slides:
       },
     },
     {
-      n: 8, color: '#dc4b8d', ects: 4, hours: 120, weeks: 'Runs across the full course',
+      n: 9, color: '#dc4b8d', ects: 4, hours: 120, weeks: 'Runs across the full course',
       title: 'Individual Project',
       logo: 'slide03-icon08.svg',
       steps: [
@@ -1420,7 +1478,7 @@ slides:
       },
     },
     {
-      n: 9, color: '#e85a72', weeks: 'Extra chapter',
+      n: 10, color: '#e85a72', weeks: 'Extra chapter',
       title: 'Tile Vaulting',
       logo: 'slide03-icon11.svg',
       contents: {
@@ -1496,11 +1554,12 @@ slides:
     { ch: 1, weight: 'ungraded', what: 'LLM workflow, one evaluation' },
     { ch: 2, weight: '10 %', what: 'Notebooks, truss module' },
     { ch: 3, weight: '10 %', what: 'Three views in code' },
-    { ch: 4, weight: '10 %', what: 'Net and canopy, FD vs DR' },
-    { ch: 5, weight: '5 %', what: 'Vault and pavilion' },
-    { ch: 6, weight: 'ungraded', what: 'A bridge from a skeleton graph' },
-    { ch: 7, weight: '5 %', what: 'Assembly drawings, physical model' },
-    { ch: 8, weight: '60 %', what: 'Repository, booklet, physical prototype, defence' },
+    { ch: 4, weight: '5 %', what: 'Net and canopy, FD vs DR' },
+    { ch: 5, weight: '5 %', what: 'Strips cut and unrolled' },
+    { ch: 6, weight: '5 %', what: 'Vault and pavilion' },
+    { ch: 7, weight: 'ungraded', what: 'A bridge from a skeleton graph' },
+    { ch: 8, weight: '5 %', what: 'Assembly drawings, physical model' },
+    { ch: 9, weight: '60 %', what: 'Repository, booklet, physical prototype, defence' },
   ],
 
 };

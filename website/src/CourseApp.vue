@@ -4,7 +4,7 @@ import PresentationSlideshow from './PresentationSlideshow.vue';
 import { useCourse } from './useCourse';
 
 const {
-  cas, chapters, teaching, project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing
+  cas, chapters, blocks, project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing
 } = useCourse();
 
 const ethCas = [
@@ -97,17 +97,18 @@ const ethCas = [
       <div class="tl">
         <div class="tl-label">Teaching</div>
         <div class="tl-row">
-          <a v-for="c in teaching" :key="c.n" class="tl-cell" :href="'#ch' + c.n" :style="{ '--c': c.color }">
-            <span class="ring sm"><img :src="logo(c.logo)" alt="" :style="inRing(c.logo)"></span>
-            <span class="tl-name">{{ c.short || c.title }}</span>
-          </a>
-          <span v-for="w in 8 - teaching.length" :key="'empty' + w" class="tl-cell"></span>
+          <div v-for="(b, w) in blocks" :key="w" class="tl-block">
+            <a v-for="c in b" :key="c.n" class="tl-cell" :href="'#ch' + c.n" :style="{ '--c': c.color }">
+              <span class="ring sm"><img :src="logo(c.logo)" alt="" :style="inRing(c.logo)"></span>
+              <span class="tl-name">{{ c.short || c.title }}</span>
+            </a>
+          </div>
         </div>
         <div class="tl-row weeks">
           <span v-for="w in 8" :key="w">Weeks {{ 2 * w - 1 }}–{{ 2 * w }}</span>
         </div>
         <div class="tl-row bars">
-          <i v-for="c in teaching" :key="c.n" :style="{ background: c.color }"></i><i v-for="w in 8 - teaching.length" :key="'gap' + w"></i>
+          <span v-for="(b, w) in blocks" :key="w" class="tl-block"><i v-for="c in b" :key="c.n" :style="{ background: c.color }"></i></span>
         </div>
         <div class="tl-row bars"><i v-for="w in 8" :key="w" class="project"></i></div>
         <div class="tl-row">

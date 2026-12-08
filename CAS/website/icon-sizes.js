@@ -58,5 +58,9 @@ window.CAS_ICON_SIZES = {
   "slide11-icon04.svg":[59.3,61.5],
   "slide11-icon05.svg":[59.8,56],
   "slide11-icon06.svg":[240,140],
-  "slide11-icon07.svg":[240,140]
+  "slide11-icon07.svg":[240,140],
+  "hilo-chapter.svg":[136,136],
+  "hilo-net.svg":[280,140],
+  "hilo-strips.svg":[280,140],
+  "hilo-unrolled.svg":[280,140]
 };
