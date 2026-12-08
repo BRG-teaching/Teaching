@@ -1389,6 +1389,7 @@ slides:
               caseStudy: {
                 image: 'presentations/fd/hilo/finished.jpg',
                 imageAlt: 'The finished HiLo unit with its thin concrete roof shell, on top of the NEST building.',
+                credit: 'Less embodied and operational energy: a thin shell on a reusable formwork, thin-film PV, hydronic heating and cooling.',
                 title: 'GOALS (what we learn)',
                 numbered: true,
                 points: [
@@ -1440,54 +1441,7 @@ slides:
                   { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
                   { image: 'presentations/fd/knitcandela/interior.jpg', width: 2048, height: 1536, caption: 'Knitted shuttering' },
                 ],
-                credit: 'Photos: Angelica Ibarra; Philippe Block',
-              },
-            },
-            {
-              key: 'hilo-net',
-              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
-              gallery: {
-                title: 'HiLo form finding',
-                items: [
-                  { image: 'presentations/fd/hilo/fd-before.png', width: 2152, height: 1275, caption: 'Input: q 0.5 to 300 kN/m' },
-                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
-                ],
-                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
-              },
-            },
-            {
-              key: 'knitcandela-net',
-              alt: 'KnitCandela form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
-              gallery: {
-                title: 'KnitCandela form finding',
-                items: [
-                  { image: 'presentations/fd/knitcandela/fd-input.png?v=2', width: 1988, height: 1532, caption: 'Input: q 0.5 and 3 kN/m' },
-                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=3', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
-                ],
-                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
-              },
-            },
-            {
-              key: 'hilo-pattern',
-              alt: 'The HiLo cable net from the same camera as the form finding slide: all 98 cables of the built net, 998 nodes, faces tinted by the five patches, one per support, with the main ties of the spine between them in black.',
-              gallery: {
-                title: 'HiLo pattern',
-                items: [
-                  { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
-                ],
-                credit: 'After Veenendaal, Bakker, Block 2015',
-              },
-            },
-            {
-              key: 'hilo-strips',
-              alt: 'HiLo membrane strips. Left: every patch of the net is a fan of straight strips one face wide that run out of its support, 95 strips with no pieces left over, in two alternating bright yellows, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled on its minimal triangulation, each quad split along its shorter diagonal and laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
-              gallery: {
-                title: 'HiLo membrane strips',
-                items: [
-                  { image: 'presentations/fd/hilo/strips-3d.png?v=2', width: 2152, height: 1275, caption: '95 strips' },
-                  { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
-                ],
-                credit: 'After the HiLo roof membrane cutting pattern, 2021',
+                credit: '55 kg of knit and cable net for 5 t of concrete, the knit stiffened with cement paste. Photos: Angelica Ibarra; Philippe Block',
               },
             },
             {
@@ -1529,12 +1483,12 @@ slides:
                 credit: 'Méndez Echenagucia et al., A cable-net and fabric formwork system, Structures 2019, Fig. 3: (a) ring, (b) brackets, (c) ties, (d) pins, (e) clips, (f) rod with measurement spheres, (g) rod clamping fabric and reinforcement.',
                 title: 'HiLo: cable-net node and shape control',
                 points: [
-                  'Non-uniform prestress: the net sags into the shell shape under the wet concrete',
+                  'Anticlastic net, non-uniform prestress: it sags into the shell shape under the wet concrete',
                   '2015 uniquely cut cables and rods, 953 nodes, 94 anchors on timber boundary beams',
                   'Each node rod fixes the fabric, holds the reinforcement and marks the concrete depth',
                   'Two spheres per node are measured by photogrammetry, sub-millimetre',
-                  'Shape control: new boundary rod lengths solved (COMPAS, dynamic relaxation), then retightened',
-                  'Fabric cut slightly small to limit pillowing, a plastic layer keeps the water in',
+                  'Shape control: boundary rod lengths solved (COMPAS), up to ±25 mm, mean deviation 64 → 45 mm',
+                  'Fabric cut slightly small to limit pillowing and its weight, flaps wrap the cables, a plastic layer keeps the water in',
                   'Concrete sprayed from the low supports upwards',
                 ],
               },
@@ -1555,6 +1509,65 @@ slides:
                   { image: 'presentations/fd/hilo/layers-membrane.png', width: 2152, height: 1275, caption: 'Roof membrane' },
                 ],
                 credit: 'From the HiLo CAD files, 2021',
+              },
+            },
+            {
+              key: 'hilo-net',
+              alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
+              gallery: {
+                title: 'HiLo form finding',
+                items: [
+                  { image: 'presentations/fd/hilo/fd-before.png', width: 2152, height: 1275, caption: 'Input: q 0.5 to 300 kN/m' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Output: 0.9 to 108 kN' },
+                ],
+                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
+              },
+            },
+            {
+              key: 'knitcandela-net',
+              alt: 'KnitCandela form finding with compas_fd, both nets drawn as meshes with only their visible cables. Input: a straight tube of vertical cables at 3 kN/m and ring cables at 0.5 kN/m between the anchored touchdowns, arches and rim, in black. Output: the net that fd_numpy finds under the weight of the shell, every cable coloured by its force from 0.1 to 1.1 kN.',
+              gallery: {
+                title: 'KnitCandela form finding',
+                items: [
+                  { image: 'presentations/fd/knitcandela/fd-input.png?v=2', width: 1988, height: 1532, caption: 'Input: rings 0.5 (prestress), verticals 3 kN/m (load)' },
+                  { image: 'presentations/fd/knitcandela/fd-scheme.png?v=3', width: 1988, height: 1532, caption: 'Output: 0.1 to 1.1 kN' },
+                ],
+                credit: 'compas_fd: fd_numpy(vertices, fixed, edges, forcedensities, loads)',
+              },
+            },
+            {
+              key: 'hilo-pattern',
+              alt: 'The HiLo cable net from the same camera as the form finding slide: all 98 cables of the built net, 998 nodes, faces tinted by the five patches, one per support, with the main ties of the spine between them in black.',
+              gallery: {
+                title: 'HiLo pattern',
+                items: [
+                  { image: 'presentations/fd/hilo/pattern-full.png?v=2', width: 2152, height: 1275, caption: 'Full net: 98 cables' },
+                ],
+                credit: 'Shape optimised for mass, buckling, net fit and glazing; facade cables straight in plan (Veenendaal 2015; Méndez Echenagucia 2019)',
+              },
+            },
+            {
+              key: 'hilo-strips',
+              alt: 'HiLo membrane strips. Left: every patch of the net is a fan of straight strips one face wide that run out of its support, 95 strips with no pieces left over, in two alternating bright yellows, like the cutting pattern of the roof membrane of HiLo. Right: every strip unrolled on its minimal triangulation, each quad split along its shorter diagonal and laid flat triangle by triangle so that no edge changes length, upright with its support end down; the three towers above, the west and south supports below.',
+              gallery: {
+                title: 'HiLo membrane strips',
+                items: [
+                  { image: 'presentations/fd/hilo/strips-3d.png?v=2', width: 2152, height: 1275, caption: '95 strips' },
+                  { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
+                ],
+                credit: 'After the HiLo roof membrane cutting pattern, 2021',
+              },
+            },
+            {
+              key: 'hilo-casting',
+              alt: 'The HiLo net before casting and under the wet concrete, from the camera and in the colours of the form finding slide. Every segment is sized for the larger of its two forces with the element types of the 2017 prototype (6 and 8 mm steel cables, 9 mm and double 10 mm steel rods; Méndez Echenagucia et al. 2019) and cut to its unstressed length l0 = l / (1 + F / EA), 0.1 to 7.9 mm shorter than in the wet net. Without the concrete the net rises by up to 32 mm and its forces even out, 1.6 to 92 kN instead of 0.9 to 108 kN: the spine loses force while most other cables gain some.',
+              gallery: {
+                title: 'HiLo prestress and cut lengths',
+                items: [
+                  { image: 'presentations/fd/hilo/cast-before.png', width: 2152, height: 1275, caption: 'Before casting: 1.6 to 92 kN' },
+                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Wet concrete: 0.9 to 108 kN' },
+                ],
+                credit: 'Cut lengths l0 = l / (1 + F / EA), 0.1 to 7.9 mm shorter; 6 and 8 mm cables, 9 and 2 × 10 mm rods',
               },
             },
           ],
