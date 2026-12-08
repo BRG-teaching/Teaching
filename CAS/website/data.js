@@ -1005,7 +1005,7 @@ slides:
       },
     },
     {
-      n: 9, color: '#f0715f', weeks: 'Extra chapter',
+      n: 9, color: '#f0715f', weeks: 'Case study',
       title: 'Armadillo Vault',
       logo: 'slide03-icon12.svg',
       contents: {
@@ -1095,6 +1095,15 @@ slides:
                 title: 'Discretization: strips → course lines → staggered voussoirs',
                 image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
                 link: { label: '04_tessellation.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/04_tessellation.py' },
+              },
+            },
+            {
+              key: 'armadillo-supports',
+              alt: 'The 399 as-built stones in grey on their steel supports (dark grey, plated, 330 to 430 mm high), seen from the side and from below: six steel ties (red) take the outward horizontal reactions of the three outer supports to a steel triangle (dark grey) around the inner support.',
+              step: {
+                title: 'Supports: steel footings, six ties and the inner steel triangle',
+                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=1',
+                link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
               },
             },
             {
