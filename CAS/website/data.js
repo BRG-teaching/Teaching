@@ -1732,7 +1732,7 @@ slides:
                 title: 'Other topologies from a skeleton',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=7', width: 3558, height: 2076, caption: 'All asymmetric. Top: Y, X, star, arms of uneven length and angle. Middle: skewed H, irregular rings of three and four lines (an opening). Bottom: open trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the deck stays controlled at the nodes; walkways 2.6 m wide; 2.2 m rise as Striatus' },
+                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=8', width: 3590, height: 2087, caption: 'All asymmetric. Top: Y, X, star, arms of uneven length and angle. Middle: skewed H, irregular rings of three and four lines (an opening). Bottom: open trees: forked Y, crooked comb, chain of three branches. Each line cut into segments one walkway wide (the coarse guide mesh), then TNA; leaves become feet, loops become openings; walkways 2.6 m wide; 2.2 m rise as Striatus. Thrust networks coloured by horizontal force' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
               },
@@ -1744,7 +1744,7 @@ slides:
                 title: 'Skeleton topologies as bridges',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=14', width: 3732, height: 2120, caption: 'Wide walkways (2.6 m), low 0.9 m hollow balustrades; scaled so the widest foot is 3 m. Every deck block is one subdivision zone of the skeleton (its two coarse quads, both sides of the spine, Fig. 8b), three blocks in a Y at every node; every joint a straight line between its corners and one flat plane shared by both blocks (Fig. 16). Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=15', width: 4800, height: 2270, caption: 'Each type built as Striatus: one deck block per subdivision zone of the guide mesh (Fig. 8b), pentagons in a Y at every node, every joint one flat plane shared by both blocks; hollow balustrade blocks with the real profile and its lip below the deck (Fig. 14), staggered against the deck and ending in steel shoes along the arch; steel base plates on concrete pads; tension ties (black); wooden steps as horizontal slices of the deck, split on the deck joints so the blocks read through them (Fig. 2). Scaled so the widest foot is 3 m' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
               },
