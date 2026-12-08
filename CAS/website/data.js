@@ -915,6 +915,59 @@ slides:
               },
             },
             {
+              key: 'tile-vault-principle',
+              alt: 'A Catalan mason building a tile stair in space, beside how a tile vault stands while it is built: thin tiles, a first layer in fast-setting plaster as lost formwork, later layers at other angles, compression only.',
+              caseStudy: {
+                image: 'presentations/tna/history/catalan-stair.jpg',
+                imageAlt: 'A Catalan mason laying a tile stair without formwork.',
+                imageMax: 360,
+                credit: 'Truñó ca. 1951, in López López et al. 2019, Fig. 1',
+                title: 'How a tile vault stands while it is built',
+                points: [
+                  'Thin tiles, about 24 x 12 x 2 cm, in two or three layers',
+                  'First layer: fast-setting plaster on two thin edges, each tile cantilevers in space',
+                  'That first layer is the lost formwork for the next ones',
+                  'Later layers in normal mortar, each at another angle to the one below',
+                  'No tension: the shape must come from form finding',
+                ],
+              },
+            },
+            {
+              key: 'mada-form-finding-stages',
+              alt: 'The finished MADA vault beside its form diagram, force diagram and thrust network, with the two stages of its form finding: ribs alone on a coarse grid, then curves through the nodes, ribs straightened in plan.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/mada_form_finding_lopez_fig4.jpg?v=1',
+                imageAlt: 'The MADA vault (photo) and its RhinoVAULT form diagram, force diagram and thrust network.',
+                credit: 'López López, Van Mele and Block 2016, Fig. 4 (photo: Peter Bennetts)',
+                title: 'Ribs make the form',
+                points: [
+                  'A spatial rib network drives the form: Gothic net vault, Catalan building, TNA',
+                  'Stage 1: equilibrium of the ribs alone, a coarse stretched grid in plan',
+                  'One subdivision: a node mid-rib and one in each quad patch',
+                  'Stage 2: curves through the nodes give the rib and fill surfaces',
+                  'Ribs straightened in plan: the thrust stays inside the rib width',
+                  'Ribs follow the surface and twist: two profiles on each stud wall',
+                ],
+              },
+            },
+            {
+              key: 'uts-vault',
+              alt: 'The UTS ribbed tile vault in Sydney, 2012, the first of the two workshops, beside what was hard there and what MADA changed.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/uts_vault_bayl_smith_fig11.jpg?v=1',
+                imageAlt: 'The UTS ribbed tile vault: hexagonal strips of tile ribs on the floor of an old brick hall.',
+                credit: 'UTS vault, Sydney 2012. Photo: Michael Ford, in Bayl-Smith et al. 2013, Fig. 11',
+                title: 'The first workshop: UTS, 2012',
+                points: [
+                  'Hexagonal strips of ribs, curved in plan and section, touching, not crossing',
+                  'Falsework of EPS foam blocks and cardboard profiles, also the access steps',
+                  'Concrete roof tiles cut in quarters; U-shaped ribs of three tiles',
+                  'Ribs decentred before the fills; much custom tile cutting',
+                  'MADA, May 2013 (Block, Bellamy, Schork, Van Horne): ribs straight in plan to make all of this simple',
+                ],
+              },
+            },
+            {
               key: 'mada-as-built',
               alt: 'As-built drawings of the MADA vault from the paper, front, side and top view in the gallery, beside the site and fabrication details.',
               caseStudy: {
