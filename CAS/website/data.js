@@ -655,6 +655,44 @@ slides:
               },
             },
             {
+              key: 'mada-as-built',
+              alt: 'As-built drawings of the MADA vault from the paper, front, side and top view in the gallery, beside the site and fabrication details.',
+              caseStudy: {
+                image: 'presentations/tiling/fabrication/mada_as_built_fig6.jpg?v=1',
+                imageAlt: 'As-built drawings of the MADA vault: front and side sections through the gallery and the plan with the vault between the columns.',
+                credit: 'Block et al., FABRICATE 2014, Fig. 6',
+                title: 'Site and tiles',
+                points: [
+                  'Built inside a gallery, springing from its floor and a wall',
+                  'Hollow clay tiles, three cuts each for clean edges',
+                  'Dental plaster for the first layer, setting in about 10 s',
+                  'Quad patches between straight ribs: little tile cutting in the fills',
+                ],
+              },
+            },
+            {
+              key: 'mada-falsework-photo',
+              alt: 'The MADA vault under construction: tile ribs on the timber stud-wall falsework with the first fills built in space, beside the exploded construction scheme of the ribs on the falsework.',
+              gallery: {
+                title: 'Ribs on the falsework, fills built in space',
+                credit: 'López López, Van Mele and Block, Informes de la Construcción, 2016, Fig. 7',
+                items: [
+                  { image: 'presentations/tiling/fabrication/mada_falsework_lopez_fig7.jpg?v=1', width: 1775, height: 579, caption: 'Under construction, and the exploded falsework and construction scheme' },
+                ],
+              },
+            },
+            {
+              key: 'mada-time-lapse',
+              alt: 'Construction time lapse of the MADA vault in 24 frames: floor sheets, falsework walls, ribs, fills and the finished vault after decentring.',
+              gallery: {
+                title: 'Construction: falsework, ribs, fills, decentring',
+                credit: 'Photos: Dean Lau Tim Ling, in Block et al., FABRICATE 2014, Fig. 7',
+                items: [
+                  { image: 'presentations/tiling/fabrication/mada_time_lapse_fig7.jpg?v=1', width: 1528, height: 548, caption: 'Time lapse, the 24 frames in order' },
+                ],
+              },
+            },
+            {
               key: 'history-references',
               alt: 'Historical references of tile vaulting: a Catalan mason building a tile stair, a Guastavino apartment building section with tile floors, Guastavino on a new arch at the Boston Public Library, tile rib arches under construction in Madrid around 1945, and the Guastavino Rib and Dome System cross section of 1902.',
               gallery: {
@@ -968,44 +1006,6 @@ slides:
               },
             },
             {
-              key: 'mada-as-built',
-              alt: 'As-built drawings of the MADA vault from the paper, front, side and top view in the gallery, beside the site and fabrication details.',
-              caseStudy: {
-                image: 'presentations/tiling/fabrication/mada_as_built_fig6.jpg?v=1',
-                imageAlt: 'As-built drawings of the MADA vault: front and side sections through the gallery and the plan with the vault between the columns.',
-                credit: 'Block et al., FABRICATE 2014, Fig. 6',
-                title: 'Site and tiles',
-                points: [
-                  'Built inside a gallery, springing from its floor and a wall',
-                  'Hollow clay tiles, three cuts each for clean edges',
-                  'Dental plaster for the first layer, setting in about 10 s',
-                  'Quad patches between straight ribs: little tile cutting in the fills',
-                ],
-              },
-            },
-            {
-              key: 'mada-falsework-photo',
-              alt: 'The MADA vault under construction: tile ribs on the timber stud-wall falsework with the first fills built in space, beside the exploded construction scheme of the ribs on the falsework.',
-              gallery: {
-                title: 'Ribs on the falsework, fills built in space',
-                credit: 'López López, Van Mele and Block, Informes de la Construcción, 2016, Fig. 7',
-                items: [
-                  { image: 'presentations/tiling/fabrication/mada_falsework_lopez_fig7.jpg?v=1', width: 1775, height: 579, caption: 'Under construction, and the exploded falsework and construction scheme' },
-                ],
-              },
-            },
-            {
-              key: 'mada-time-lapse',
-              alt: 'Construction time lapse of the MADA vault in 24 frames: floor sheets, falsework walls, ribs, fills and the finished vault after decentring.',
-              gallery: {
-                title: 'Construction: falsework, ribs, fills, decentring',
-                credit: 'Photos: Dean Lau Tim Ling, in Block et al., FABRICATE 2014, Fig. 7',
-                items: [
-                  { image: 'presentations/tiling/fabrication/mada_time_lapse_fig7.jpg?v=1', width: 1528, height: 548, caption: 'Time lapse, the 24 frames in order' },
-                ],
-              },
-            },
-            {
               key: 'tna-references',
               alt: 'References: books, papers and code on tile vaulting, Thrust Network Analysis and the MADA vault, each a link.',
               references: {
@@ -1104,6 +1104,71 @@ slides:
                   'Discretization: courses along the force flow, staggered voussoirs',
                   'Fabrication strategies: voussoir geometry, falsework, decentering',
                   'Structural assessment: stability under other loads (DEM)',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-brief',
+              alt: 'The finished Armadillo vault seen from the front between the brick columns of the Corderie dell’Arsenale.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-brief.jpg?v=1',
+                imageAlt: 'The Armadillo vault from the front between the historic columns.',
+                title: 'Brief and constraints',
+                points: [
+                  'Protected building: no anchoring, no cranes',
+                  'Floor limit 600 kg/m², 65 kPa under the footings',
+                  '5 months from design to opening',
+                  '23.7 t shallow shell, thrust taken by ties',
+                  'Stones 45–135 kg, set by hand',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-stone-anatomy',
+              alt: 'Visitors standing on the finished Armadillo vault; the stepped flat extrados of the stones is visible.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-stone-anatomy.jpg?v=1',
+                imageAlt: 'People on top of the vault, showing the flat stepped extrados.',
+                title: 'Stone anatomy and tolerances',
+                points: [
+                  'Flat extrados with 2–5 cm steps: anticlastic areas cannot be tiled with flat, convex, connected faces',
+                  'Ruled bearing faces with notches, planar non-bearing faces',
+                  'Intrados cuts follow the force flow; 55 blank sizes; wire saw → 3-axis → 5-axis',
+                  '±0.4 mm; edge arches first, keystone rows cut last from measurements',
+                  'Falsework 3 cm low on shims; test build in Texas, Venice in < 3 weeks',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-thickness',
+              alt: 'The 399 stones shaded by thickness, light thin to dark thick: 3D view and plan from below; thin in the middle of the spans, thick at the leg and the centre.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-thickness.jpg?v=1',
+                imageAlt: 'Stones shaded by thickness, light thin, dark thick, in 3D and in plan from below.',
+                title: 'Thickness, stress and structural check',
+                points: [
+                  'Thickness 5 cm midspan, 8 cm at line supports, 12 cm at the leg and centre',
+                  'Stresses below 0.1 MPa against 22 MPa stone, thrust in the middle third',
+                  'Cube tests 20–44 MPa, design limit 10 MPa',
+                  'DEM (3DEC): 2.4 mm under self-weight, line load failure at 3000 kg on the leg, ≥ 0.325 g horizontal',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-dem',
+              alt: 'Original paper figure of four 3DEC discrete element analyses of the Armadillo vault, coloured by vertical displacement: self-weight, a line load on a strip of stones, a point load on three stones, and a constant horizontal acceleration, each with its collapse mechanism.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-dem-load-cases.png',
+                imageAlt: 'Four coloured displacement plots of the vault under self-weight, a line load, a point load and a horizontal acceleration.',
+                credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, The Structural Engineer 2018, Fig. 11.',
+                title: 'Armadillo: stress and stability',
+                points: [
+                  'Thrust surface kept in the middle third of the stone',
+                  'Stresses below 0.1 MPa; design limit 10 MPa from off-centre cube tests (20 to 44 MPa)',
+                  'Discrete element model (3DEC), dry joints, no tension',
+                  'Self-weight: 2.4 mm deflection',
+                  'Collapse at a 3 t line load, a 600 kg point load, or 0.375 g sideways (code 0.053 g)',
+                  'No anchoring in the heritage floor: contact pressure under 65 kPa, thrust taken by ties',
                 ],
               },
             },
@@ -1249,71 +1314,6 @@ slides:
                   { image: 'presentations/armadillo/armadillo-as-built-supports.jpg', width: 2048, height: 1152, caption: '' },
                 ],
                 rows: [1],
-              },
-            },
-            {
-              key: 'armadillo-dem',
-              alt: 'Original paper figure of four 3DEC discrete element analyses of the Armadillo vault, coloured by vertical displacement: self-weight, a line load on a strip of stones, a point load on three stones, and a constant horizontal acceleration, each with its collapse mechanism.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-dem-load-cases.png',
-                imageAlt: 'Four coloured displacement plots of the vault under self-weight, a line load, a point load and a horizontal acceleration.',
-                credit: 'Block et al., Structural design, fabrication and construction of the Armadillo vault, The Structural Engineer 2018, Fig. 11.',
-                title: 'Armadillo: stress and stability',
-                points: [
-                  'Thrust surface kept in the middle third of the stone',
-                  'Stresses below 0.1 MPa; design limit 10 MPa from off-centre cube tests (20 to 44 MPa)',
-                  'Discrete element model (3DEC), dry joints, no tension',
-                  'Self-weight: 2.4 mm deflection',
-                  'Collapse at a 3 t line load, a 600 kg point load, or 0.375 g sideways (code 0.053 g)',
-                  'No anchoring in the heritage floor: contact pressure under 65 kPa, thrust taken by ties',
-                ],
-              },
-            },
-            {
-              key: 'armadillo-brief',
-              alt: 'The finished Armadillo vault seen from the front between the brick columns of the Corderie dell’Arsenale.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-brief.jpg?v=1',
-                imageAlt: 'The Armadillo vault from the front between the historic columns.',
-                title: 'Brief and constraints',
-                points: [
-                  'Protected building: no anchoring, no cranes',
-                  'Floor limit 600 kg/m², 65 kPa under the footings',
-                  '5 months from design to opening',
-                  '23.7 t shallow shell, thrust taken by ties',
-                  'Stones 45–135 kg, set by hand',
-                ],
-              },
-            },
-            {
-              key: 'armadillo-thickness',
-              alt: 'The 399 stones shaded by thickness, light thin to dark thick: 3D view and plan from below; thin in the middle of the spans, thick at the leg and the centre.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-thickness.jpg?v=1',
-                imageAlt: 'Stones shaded by thickness, light thin, dark thick, in 3D and in plan from below.',
-                title: 'Thickness, stress and structural check',
-                points: [
-                  'Thickness 5 cm midspan, 8 cm at line supports, 12 cm at the leg and centre',
-                  'Stresses below 0.1 MPa against 22 MPa stone, thrust in the middle third',
-                  'Cube tests 20–44 MPa, design limit 10 MPa',
-                  'DEM (3DEC): 2.4 mm under self-weight, line load failure at 3000 kg on the leg, ≥ 0.325 g horizontal',
-                ],
-              },
-            },
-            {
-              key: 'armadillo-stone-anatomy',
-              alt: 'Visitors standing on the finished Armadillo vault; the stepped flat extrados of the stones is visible.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-stone-anatomy.jpg?v=1',
-                imageAlt: 'People on top of the vault, showing the flat stepped extrados.',
-                title: 'Stone anatomy and tolerances',
-                points: [
-                  'Flat extrados with 2–5 cm steps: anticlastic areas cannot be tiled with flat, convex, connected faces',
-                  'Ruled bearing faces with notches, planar non-bearing faces',
-                  'Intrados cuts follow the force flow; 55 blank sizes; wire saw → 3-axis → 5-axis',
-                  '±0.4 mm; edge arches first, keystone rows cut last from measurements',
-                  'Falsework 3 cm low on shims; test build in Texas, Venice in < 3 weeks',
-                ],
               },
             },
             {
@@ -1606,6 +1606,40 @@ slides:
               },
             },
             {
+              key: 'striatus-construction',
+              alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
+              gallery: {
+                title: 'Striatus: construction, and Phoenix',
+                rows: [2, 2],
+                items: [
+                  { image: 'presentations/striatus/striatus-printing.jpg', width: 2048, height: 1080, caption: 'Printed block, incremental3D' },
+                  { image: 'presentations/striatus/striatus-assembly.jpg', width: 2048, height: 1152, caption: 'Dry assembly on the waffle scaffold' },
+                  { image: 'presentations/striatus/striatus-assembly-above.jpg', width: 1920, height: 1080, caption: 'Assembly from above' },
+                  { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
+                ],
+                credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above, Phoenix).',
+              },
+            },
+            {
+              key: 'striatus-fabrication-assembly',
+              alt: 'Striatus fabrication and assembly, original paper figure: (a) a block printed by the robot, (b) prepared for transport, (c, d, e) shipped and stored on site in Venice, (f) the timber waffle falsework with a spider crane, (g) deck blocks placed, (h) the keystone balustrade block placed.',
+              caseStudy: {
+                image: 'presentations/striatus/striatus-fabrication-assembly.jpg',
+                imageAlt: 'Eight photos: robotic printing, transport by forklift and boat, storage on site, the timber waffle scaffold, deck blocks and the keystone balustrade block being placed.',
+                credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 28.',
+                title: 'Striatus: printing, supports and assembly',
+                points: [
+                  '53 blocks, 7883 print planes, 58 km of print path, 84 h on one 6-axis robot; 200 to 800 kg each, 24.5 t in all',
+                  'Joints: plastic foil on a sacrificial printed raft, top faces sanded, laser-cut neoprene pads between blocks',
+                  'Concrete pads cast first, then DOKA scaffold towers carrying a laser-cut OSB waffle',
+                  'Steel footings placed, tension ties bolted on, footings still free to slide outwards',
+                  'Deck blocks first, then balustrade arches, each from the feet to the keystone',
+                  'Decentring in two steps: the deck takes its load first, then the balustrade arches',
+                  'One spider crane, five people, 35 days on site',
+                ],
+              },
+            },
+            {
               key: 'striatus-rhinovault',
               alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
               interactiveDrawing: {
@@ -1672,40 +1706,6 @@ slides:
                   { image: 'presentations/striatus/striatus-dem.png', width: 2600, height: 614, caption: 'Discrete element model: (a) contact forces at the joints, (b) self-weight displacements, (c) 45 kN load test' },
                 ],
                 credit: 'Bhooshan et al. 2022, Figs. 10 and 23. Dry joints with neoprene pads, friction angle 25°; shear checked at every interface (Dell’Endice et al. 2023).',
-              },
-            },
-            {
-              key: 'striatus-construction',
-              alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
-              gallery: {
-                title: 'Striatus: construction, and Phoenix',
-                rows: [2, 2],
-                items: [
-                  { image: 'presentations/striatus/striatus-printing.jpg', width: 2048, height: 1080, caption: 'Printed block, incremental3D' },
-                  { image: 'presentations/striatus/striatus-assembly.jpg', width: 2048, height: 1152, caption: 'Dry assembly on the waffle scaffold' },
-                  { image: 'presentations/striatus/striatus-assembly-above.jpg', width: 1920, height: 1080, caption: 'Assembly from above' },
-                  { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
-                ],
-                credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above, Phoenix).',
-              },
-            },
-            {
-              key: 'striatus-fabrication-assembly',
-              alt: 'Striatus fabrication and assembly, original paper figure: (a) a block printed by the robot, (b) prepared for transport, (c, d, e) shipped and stored on site in Venice, (f) the timber waffle falsework with a spider crane, (g) deck blocks placed, (h) the keystone balustrade block placed.',
-              caseStudy: {
-                image: 'presentations/striatus/striatus-fabrication-assembly.jpg',
-                imageAlt: 'Eight photos: robotic printing, transport by forklift and boat, storage on site, the timber waffle scaffold, deck blocks and the keystone balustrade block being placed.',
-                credit: 'Bhooshan et al., The Striatus bridge, Architecture, Structures and Construction 2022, Fig. 28.',
-                title: 'Striatus: printing, supports and assembly',
-                points: [
-                  '53 blocks, 7883 print planes, 58 km of print path, 84 h on one 6-axis robot; 200 to 800 kg each, 24.5 t in all',
-                  'Joints: plastic foil on a sacrificial printed raft, top faces sanded, laser-cut neoprene pads between blocks',
-                  'Concrete pads cast first, then DOKA scaffold towers carrying a laser-cut OSB waffle',
-                  'Steel footings placed, tension ties bolted on, footings still free to slide outwards',
-                  'Deck blocks first, then balustrade arches, each from the feet to the keystone',
-                  'Decentring in two steps: the deck takes its load first, then the balustrade arches',
-                  'One spider crane, five people, 35 days on site',
-                ],
               },
             },
             {
