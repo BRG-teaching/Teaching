@@ -1744,7 +1744,7 @@ slides:
                 title: 'Skeleton topologies as bridges',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=25', width: 7600, height: 2290, caption: 'Each type built as Striatus was, seen from above and close: high arches (3.5 m crown before scaling), one deck block per subdivision zone of the guide mesh (Fig. 8b), pentagons in a Y at every node; deck and free edges following the arch smoothly down to the feet, hollow balustrade blocks with the real sharp-cornered profile (Fig. 14) swept along the whole arch and cut on the deck joints, flat shared joints and no lines inside a block; printed blocks only, no feet or foundations' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=26', width: 7600, height: 2268, caption: 'Each type built as Striatus was, seen from above and close: high arches (3.5 m crown before scaling), one deck block per subdivision zone of the guide mesh (Fig. 8b), pentagons in a Y at every node; deck and free edges following the arch smoothly down to the feet, hollow balustrade blocks with the real sharp-cornered profile (Fig. 14) swept along the whole arch and cut on the deck joints, flat shared joints and no lines inside a block; printed blocks only, no feet or foundations' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
               },
