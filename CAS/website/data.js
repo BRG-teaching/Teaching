@@ -1334,13 +1334,14 @@ slides:
             },
             {
               key: 'knitcandela',
-              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard.',
+              alt: 'KnitCandela, Mexico City, 2018: the concrete shell on its knitted formwork in the MUAC courtyard, and inside, the colourful 3D-knitted shuttering that stayed in place under the concrete.',
               gallery: {
                 title: 'KnitCandela, Mexico City, 2018',
                 items: [
                   { image: 'presentations/fd/knitcandela/muac.jpg', width: 2048, height: 1836, caption: 'Shell on knitted formwork' },
+                  { image: 'presentations/fd/knitcandela/interior.jpg', width: 2048, height: 1536, caption: 'Knitted shuttering' },
                 ],
-                credit: 'Photo: Angelica Ibarra',
+                credit: 'Photos: Angelica Ibarra; Philippe Block',
               },
             },
             {
@@ -1388,6 +1389,35 @@ slides:
                   { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
                 ],
                 credit: 'After the HiLo roof membrane cutting pattern, 2021',
+              },
+            },
+            {
+              key: 'hilo-supports',
+              alt: 'The supports of the HiLo roof from the project CAD files, seen from the camera of the form finding slide: four guyed steel towers, the west one 2.3 m and the other three 4.0 m high, each carrying a concrete plate with the reinforced foot of the shell; the fifth support, the south funnel, stands on the NEST slab. The roof is drawn as a light outline.',
+              gallery: {
+                title: 'HiLo supports',
+                items: [
+                  { image: 'presentations/fd/hilo/supports.png', width: 2127, height: 1605, caption: 'Towers and shell feet' },
+                ],
+                credit: 'From the HiLo CAD files, 2021',
+              },
+            },
+            {
+              key: 'hilo-sequence',
+              alt: 'How the HiLo roof was built, six renders by the Block Research Group: the form-found cable net with its anchor forces; the net tensioned between timber boundary beams on scaffolding props and the steel towers; the fabric shuttering on the net; the first concrete layer sprayed onto the fabric; foam blocks with concrete ribs between them, under the second layer; the finished shell on its supports once the formwork is removed.',
+              gallery: {
+                title: 'HiLo construction sequence',
+                rows: [3, 3],
+                phoneRows: [2, 2, 2],
+                items: [
+                  { image: 'presentations/fd/hilo/sequence-net.jpg', width: 1600, height: 900, caption: 'Cable net' },
+                  { image: 'presentations/fd/hilo/sequence-frame.jpg', width: 1600, height: 900, caption: 'Frame and props' },
+                  { image: 'presentations/fd/hilo/sequence-fabric.jpg', width: 1600, height: 900, caption: 'Fabric' },
+                  { image: 'presentations/fd/hilo/sequence-first-layer.jpg', width: 1600, height: 900, caption: 'First layer' },
+                  { image: 'presentations/fd/hilo/sequence-foam-ribs.jpg', width: 1600, height: 900, caption: 'Foam and ribs' },
+                  { image: 'presentations/fd/hilo/sequence-shell.jpg', width: 1600, height: 900, caption: 'Shell' },
+                ],
+                credit: 'Renders: Block Research Group, ETH Zurich',
               },
             },
             {
