@@ -1093,10 +1093,10 @@ slides:
             },
             {
               key: 'armadillo-supports',
-              alt: 'The 399 as-built stones in grey on their steel supports (dark grey, plated, 330 to 430 mm high), seen from the side and from below: six steel ties (red) take the outward horizontal reactions of the three outer supports to a steel triangle (dark grey) around the inner support.',
+              alt: 'The 399 as-built stones in grey on four plated steel support boxes (dark grey): a 20 mm baseplate on a grout bed, an inclined bearing plate under the springing stones, stiffener plates across the box every 0.4 m; two long curved boxes, a chevron box under the leg and a curved box at the central touchdown. Seen from the side and from below: six 19 mm steel ties (red) take the outward thrust of the three outer boxes to a triangle of steel hollow sections around the untied centre.',
               step: {
-                title: 'Supports: steel footings, six ties and the inner steel triangle',
-                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=1',
+                title: 'Supports: plated steel boxes, six ties and the inner steel triangle',
+                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=2',
                 link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
               },
             },
