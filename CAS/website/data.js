@@ -998,8 +998,8 @@ slides:
       title: 'Armadillo Vault',
       logo: 'armadillo-chapter.svg',
       focus: [
-        { logo: 'armadillo-network.svg', label: 'Thrust network' },
-        { logo: 'armadillo-courses.svg', label: 'Courses' },
+        { logo: 'armadillo-network.svg', label: 'Form and force diagrams' },
+        { logo: 'armadillo-courses.svg', label: 'Geodesic courses' },
         { logo: 'armadillo-stones.svg', label: 'Cut stones' },
       ],
       contents: {
