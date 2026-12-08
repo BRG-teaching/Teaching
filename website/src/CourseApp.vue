@@ -40,7 +40,7 @@ const ethCas = [
     <div class="wrap hero-in">
       <p class="org">{{ cas.org }}</p>
       <h1>CAS<br>{{ cas.title }}</h1>
-      <spine :fill="7" dark></spine>
+      <spine :fill="chapters.length" dark></spine>
       <ul class="facts">
         <li v-for="f in cas.facts" :key="f.unit"><b>{{ f.value }}</b> {{ f.unit }}</li>
       </ul>
@@ -92,7 +92,7 @@ const ethCas = [
 
   <section id="timeline" class="wrap block">
     <h2>Course timeline</h2>
-    <p class="note">10 ECTS ≈ 31–38 full working days = 4 months at half workload · each block = 2 weeks</p>
+    <p class="note">11 ECTS ≈ 34–42 full working days = 4 months at half workload · each block = 2 weeks</p>
     <div class="tl-scroll">
       <div class="tl">
         <div class="tl-label">Teaching</div>
@@ -101,13 +101,13 @@ const ethCas = [
             <span class="ring sm"><img :src="logo(c.logo)" alt="" :style="inRing(c.logo)"></span>
             <span class="tl-name">{{ c.short || c.title }}</span>
           </a>
-          <span class="tl-cell"></span><span class="tl-cell"></span>
+          <span v-for="w in 8 - teaching.length" :key="'empty' + w" class="tl-cell"></span>
         </div>
         <div class="tl-row weeks">
           <span v-for="w in 8" :key="w">Weeks {{ 2 * w - 1 }}–{{ 2 * w }}</span>
         </div>
         <div class="tl-row bars">
-          <i v-for="w in 6" :key="w" :style="{ background: chapters[w - 1].color }"></i>
+          <i v-for="c in teaching" :key="c.n" :style="{ background: c.color }"></i><i v-for="w in 8 - teaching.length" :key="'gap' + w"></i>
         </div>
         <div class="tl-row bars"><i v-for="w in 8" :key="w" class="project"></i></div>
         <div class="tl-row">
@@ -128,7 +128,7 @@ const ethCas = [
   <section v-for="c in chapters" :key="c.n" :id="'ch' + c.n" class="chapter" :style="{ '--c': c.color, '--c-soft': c.color + '1f', '--c-mid': c.color + '38' }">
     <div class="wrap block">
       <spine :fill="c.n"></spine>
-      <p class="eyebrow">Chapter {{ c.n }} · {{ c.ects }} ECTS · {{ c.hours }} h<template v-if="c.n === 7"> · runs across the full course</template></p>
+      <p class="eyebrow">Chapter {{ c.n }} · {{ c.ects }} ECTS · {{ c.hours }} h<template v-if="c.steps"> · runs across the full course</template></p>
       <h2>{{ c.title }}</h2>
       <ul class="parts"><li>Introduction</li><li>Tutorials</li><li>Exercises</li></ul>
 
@@ -187,10 +187,10 @@ const ethCas = [
         </details>
       </div>
 
-      <details v-if="c.n === 7" class="grading">
+      <details v-if="c.steps" class="grading">
         <summary><span>What each chapter submits</span><i class="pm" aria-hidden="true"></i></summary>
         <ol>
-          <li v-for="g in cas.grading" :key="g.ch" :style="{ '--c': chapters[g.ch - 1].color }">
+          <li v-for="g in cas.grading" :key="g.ch" :style="{ '--c': chapters.find((c) => c.n === g.ch).color }">
             <span class="w">Ch {{ g.ch }} · {{ g.weight }}</span>
             <span>{{ g.what }}</span>
           </li>

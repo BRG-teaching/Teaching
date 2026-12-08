@@ -3,7 +3,7 @@ import { ref, onMounted, onBeforeUnmount } from 'vue';
 export function useCourse() {
     const cas = window.CAS;
     const chapters = cas.chapters;
-    const project = chapters[6];
+    const project = chapters.find((c) => c.steps);
     const active = ref('top');
     const menuOpen = ref(false);
 
@@ -82,5 +82,5 @@ export function useCourse() {
     });
     onBeforeUnmount(() => { io && io.disconnect(); mapRo && mapRo.disconnect(); removeEventListener('keydown', onKey); document.removeEventListener('click', onLink); });
 
-    return { cas, chapters, teaching: chapters.slice(0, 6), project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing };
+    return { cas, chapters, teaching: chapters.filter((c) => !c.steps), project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing };
 }

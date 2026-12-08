@@ -1,5 +1,5 @@
 <script setup>
-defineProps({ fill: { type: Number, default: 7 }, dark: Boolean });
+defineProps({ fill: { type: Number, default: 99 }, dark: Boolean });
 const chapters = window.CAS.chapters;
 </script>
 

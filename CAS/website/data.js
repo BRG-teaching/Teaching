@@ -4,7 +4,7 @@ window.CAS = {
   title: 'Computational Form-finding',
   org: 'Block Research Group · ITA · D-ARCH · ETH Zürich',
   facts: [
-    { value: '10', unit: 'ECTS' },
+    { value: '11', unit: 'ECTS' },
     { value: '40', unit: 'work days' },
     { value: '3–12', unit: 'months' },
     { value: '300 h', unit: 'student work ≈ 100 h contact' },
@@ -1057,163 +1057,6 @@ slides:
               },
             ],
           },
-          {
-            label: 'Striatus and Phoenix bridges presentation',
-            slides: [
-              {
-                key: 'striatus-intro',
-                alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: thrust network analysis, form diagram creation using a skeleton, discretization into staggered blocks, structural verification of the blocks, fabrication strategies, and assembly and circularity.',
-                caseStudy: {
-                  image: 'presentations/striatus/striatus-bridge.jpg',
-                  imageAlt: 'Striatus in the Giardini della Marinaressa, Venice: 53 unreinforced 3D-printed concrete blocks, 16 m span.',
-                  credit: 'Striatus, Venice 2021. Block Research Group and ZHA CODE, with incremental3D and Holcim. Photo: Naaro.',
-                  title: 'GOALS (what we learn)',
-                  numbered: true,
-                  points: [
-                    'Practical application of the Thrust Network Analysis: form finding and best fit',
-                    'Form Diagram Creation using Skeleton: graph, coarse mesh, subdivision',
-                    'Discretization: staggered deck and balustrade blocks, planar joints',
-                    'Structural Verification of the blocks: contact forces and friction (DEM)',
-                    'Fabrication Strategies: print layers perpendicular to the thrust, hollow sections',
-                    'Assembly and Circularity: falsework, tension ties, dry joints, reuse (Phoenix)',
-                  ],
-                },
-              },
-              {
-                key: 'striatus-rhinovault',
-                alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
-                interactiveDrawing: {
-                  methodTitle: 'RhinoVAULT gitbook',
-                  methodSub: 'tools',
-                  presentations: [
-                    { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
-                  ],
-                  laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                  gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
-                  url: 'https://blockresearchgroup.gitbook.io/rhinovault',
-                  hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
-                },
-              },
-              {
-                key: 'striatus-geometry',
-                alt: 'Striatus: plan and elevations as built, and its shape design from a spine graph to the subdivided, form-found mesh.',
-                gallery: {
-                  title: 'Geometry and shape design',
-                  items: [
-                    { image: 'presentations/striatus/striatus-plan-elevations.jpg?v=2', width: 2400, height: 1136, caption: 'a plan 16.6 × 11.7 m, b–d elevation and sections' },
-                    { image: 'presentations/striatus/striatus-shape-design.jpg?v=2', width: 2400, height: 986, caption: 'a spine graph, b coarse mesh, c–f subdivided and form-found mesh, g with balustrades' },
-                  ],
-                  rows: [1, 1],
-                  credit: 'Bhooshan et al. 2022, Figs. 2 and 9 (original vector figures).',
-                },
-              },
-              {
-                key: 'striatus-skeleton',
-                alt: 'The Striatus form diagram made with compas_skeleton: the spine graph in black and the coarse mesh in grey under the subdivided form diagram, the thrust network above it and the force diagram beside it, every edge coloured by its horizontal force.',
-                caseStudy: {
-                  image: 'presentations/striatus/striatus-skeleton.png',
-                  imageAlt: 'Spine graph, coarse mesh, form diagram, thrust network and force diagram of Striatus from compas_skeleton and compas_tna.',
-                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/03_skeleton.py.',
-                  title: 'compas_skeleton: from spine graph to form diagram',
-                  points: [
-                    'Skeleton(lines): 7 spine lines, 3 branch nodes, 5 feet',
-                    'node_width offsets the loops around the graph: 14-quad coarse mesh',
-                    'density: creased subdivision, 224-quad form diagram',
-                    'TNA: feet as supports, relax_boundary_openings, horizontal_nodal, vertical_from_zmax (2.2 m rise)',
-                  ],
-                },
-              },
-              {
-                key: 'striatus-tna-model',
-                alt: 'Our TNA rebuild of Striatus in compas_viewer: the thrust network, form diagram and force diagram coloured by horizontal force from 0 to 27.6 kN, and the 16 deck blocks cut from the deck as built above the same blocks rebuilt from the thrust network.',
-                gallery: {
-                  title: 'TNA rebuild: thrust network and blocks',
-                  items: [
-                    { image: 'presentations/striatus/striatus-tna-force.png?v=3', width: 1825, height: 717, caption: 'As-built plan: thrust network, form and force diagrams, 0.11 m RMS from the deck as built' },
-                    { image: 'presentations/striatus/striatus-blocks-rebuilt.png?v=3', width: 2522, height: 1606, caption: 'The 53 printed blocks, 16 deck and 37 balustrade, as built (top) and rebuilt on the thrust network (bottom), 0.13 m RMS' },
-                  ],
-                  rows: [2],
-                  credit: 'compas_tna, compas_viewer. Code: template_tiling, examples/striatus/01_tna_form_finding.py and 02_blocks.py.',
-                },
-              },
-              {
-                key: 'striatus-stereotomy-dem',
-                alt: 'How the Striatus blocks are cut and checked: walks of 4 edges along the spine of the deck and of each balustrade, the balustrade walks shifted by 2 so the blocks are staggered; then the discrete element model of the blocks with contact forces, displacements and a 45 kN load test.',
-                gallery: {
-                  title: 'Discretization and structural verification',
-                  rows: [1, 1],
-                  items: [
-                    { image: 'presentations/striatus/striatus-stereotomy.png', width: 2600, height: 1389, caption: 'Stereotomy: blocks every 4 edges along the spines, balustrades shifted by 2 (staggered), thickened, joints planarised' },
-                    { image: 'presentations/striatus/striatus-dem.png', width: 2600, height: 614, caption: 'Discrete element model: (a) contact forces at the joints, (b) self-weight displacements, (c) 45 kN load test' },
-                  ],
-                  credit: 'Bhooshan et al. 2022, Figs. 10 and 23. Dry joints with neoprene pads, friction angle 25°; shear checked at every interface (Dell’Endice et al. 2023).',
-                },
-              },
-              {
-                key: 'striatus-construction',
-                alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
-                gallery: {
-                  title: 'Striatus: construction, and Phoenix',
-                  rows: [2, 2],
-                  items: [
-                    { image: 'presentations/striatus/striatus-printing.jpg', width: 2048, height: 1080, caption: 'Printed block, incremental3D' },
-                    { image: 'presentations/striatus/striatus-assembly.jpg', width: 2048, height: 1152, caption: 'Dry assembly on the waffle scaffold' },
-                    { image: 'presentations/striatus/striatus-assembly-above.jpg', width: 1920, height: 1080, caption: 'Assembly from above' },
-                    { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
-                  ],
-                  credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above, Phoenix).',
-                },
-              },
-              {
-                key: 'striatus-skeleton-topologies',
-                alt: 'Six thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X and a six-armed star, an H, and rings of three and four lines around an opening.',
-                gallery: {
-                  title: 'Other topologies from a skeleton',
-                  rows: [1],
-                  items: [
-                    { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=5', width: 3558, height: 2076, caption: 'All asymmetric. Top: Y, X, star, arms of uneven length and angle. Middle: skewed H, irregular rings of three and four lines (an opening). Bottom: open trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the deck stays controlled at the nodes; walkways 2.6 m wide; 2.2 m rise as Striatus' },
-                  ],
-                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
-                },
-              },
-              {
-                key: 'striatus-skeleton-bridges',
-                alt: 'The nine skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, staggered against the deck.',
-                gallery: {
-                  title: 'Skeleton topologies as bridges',
-                  rows: [1],
-                  items: [
-                    { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=12', width: 3732, height: 2120, caption: 'Wide walkways (2.6 m), low 0.9 m hollow balustrades; scaled so the widest foot is 3 m. Every deck block is one subdivision zone of the skeleton (its two coarse quads, both sides of the spine, Fig. 8b), three blocks in a Y at every node; every joint a straight line between its corners and one flat plane shared by both blocks (Fig. 16). Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
-                  ],
-                  credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
-                },
-              },
-              {
-                key: 'striatus-references',
-                alt: 'References: papers on Striatus and Phoenix, the TNA book chapter, and the code, each a link.',
-                references: {
-                  title: 'References',
-                  groups: [
-                    { title: 'Striatus and Phoenix', items: [
-                      { title: 'The Striatus bridge: computational design and robotic fabrication of an unreinforced, 3D-concrete-printed, masonry arch bridge', source: 'Bhooshan et al., 2022', url: 'library.html#/b/brg-publications/papers/paper-2022-bhooshan-the-striatus-bridge-computational-design-and-robotic-fabrica/paper.md' },
-                      { title: 'Structural design and engineering of Striatus, an unreinforced 3D-concrete-printed masonry arch bridge', source: 'Dell’Endice et al., 2023', url: 'library.html#/b/brg-publications/papers/paper-2023-dell-endice-a-structural-design-and-engineering-of-striatus-an-unreinforce/paper.md' },
-                      { title: 'Equilibrium-aware shape design for concrete printing', source: 'Bhooshan et al., Design Modelling Symposium 2017', url: 'library.html#/b/brg-publications/papers/paper-2018-bhooshan-equilibrium-aware-shape-design-for-concrete-printing/paper.md' },
-                      { title: 'The Phoenix bridge: improving circularity of 3D-concrete-printed unreinforced masonry structures', source: 'Dell’Endice et al., 2024', url: 'library.html#/b/brg-publications/papers/paper-2024-dellendice-the-phoenix-bridge-improving-circularity-of-3d-concrete-prin/paper.md' },
-                    ] },
-                    { title: 'Thrust Network Analysis', items: [
-                      { title: 'Shell Structures for Architecture, ch. 7: Thrust network analysis', source: 'Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz/04-thrust-network-analysis.md' },
-                      { title: 'Best-fit Thrust Network Analysis', source: 'Van Mele et al., 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-van-mele-best-fit-thrust-network-analysis-rationalization-of-freeform/paper.md' },
-                    ] },
-                    { title: 'Code', items: [
-                      { title: 'examples/striatus', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/striatus' },
-                      { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
-                      { title: 'compas_skeleton', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_skeleton' },
-                    ] },
-                  ],
-                },
-              },
-            ],
-          },
         ],
         items: [
           'Thrust networks: horizontal equilibrium of the form diagram',
@@ -1233,7 +1076,7 @@ slides:
           'compas_dem: discrete element modelling',
           'compas-RV / RhinoVAULT in Rhino 8',
           'Gitbook: RhinoVAULT',
-          'Study cases: Armadillo Vault, Striatus Bridge',
+          'Study case: Armadillo Vault',
         ],
       },
       submission: {
@@ -1246,7 +1089,200 @@ slides:
       },
     },
     {
-      n: 6, color: '#ca49a4', ects: 1, hours: 30, weeks: 'Weeks 11–12',
+      n: 6, color: '#bc4aab', ects: 1, hours: 30, weeks: 'Weeks 11–12',
+      title: 'Striatus and Phoenix Bridges',
+      logo: 'slide03-icon10.svg',
+      focus: [
+        { logo: 'slide09-icon01.svg', label: 'Skeleton to thrust network' },
+        { logo: 'slide10-icon01.svg', label: 'Blocks and balustrades' },
+        { logo: 'slide09-icon03.svg', label: 'Assembly and circularity' },
+      ],
+      contents: {
+        lead: 'A 3D-printed masonry bridge rebuilt with compas_tna.',
+        presentation: {
+          label: 'Striatus and Phoenix bridges presentation',
+          slides: [
+            {
+              key: 'striatus-intro',
+              alt: 'The Striatus bridge of 53 dry-assembled 3D-printed concrete blocks, Venice 2021, beside the goals of the project: thrust network analysis, form diagram creation using a skeleton, discretization into staggered blocks, structural verification of the blocks, fabrication strategies, and assembly and circularity.',
+              caseStudy: {
+                image: 'presentations/striatus/striatus-bridge.jpg',
+                imageAlt: 'Striatus in the Giardini della Marinaressa, Venice: 53 unreinforced 3D-printed concrete blocks, 16 m span.',
+                credit: 'Striatus, Venice 2021. Block Research Group and ZHA CODE, with incremental3D and Holcim. Photo: Naaro.',
+                title: 'GOALS (what we learn)',
+                numbered: true,
+                points: [
+                  'Practical application of the Thrust Network Analysis: form finding and best fit',
+                  'Form Diagram Creation using Skeleton: graph, coarse mesh, subdivision',
+                  'Discretization: staggered deck and balustrade blocks, planar joints',
+                  'Structural Verification of the blocks: contact forces and friction (DEM)',
+                  'Fabrication Strategies: print layers perpendicular to the thrust, hollow sections',
+                  'Assembly and Circularity: falsework, tension ties, dry joints, reuse (Phoenix)',
+                ],
+              },
+            },
+            {
+              key: 'striatus-rhinovault',
+              alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
+              interactiveDrawing: {
+                methodTitle: 'RhinoVAULT gitbook',
+                methodSub: 'tools',
+                presentations: [
+                  { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
+                ],
+                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
+                url: 'https://blockresearchgroup.gitbook.io/rhinovault',
+                hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
+              },
+            },
+            {
+              key: 'striatus-geometry',
+              alt: 'Striatus: plan and elevations as built, and its shape design from a spine graph to the subdivided, form-found mesh.',
+              gallery: {
+                title: 'Geometry and shape design',
+                items: [
+                  { image: 'presentations/striatus/striatus-plan-elevations.jpg?v=2', width: 2400, height: 1136, caption: 'a plan 16.6 × 11.7 m, b–d elevation and sections' },
+                  { image: 'presentations/striatus/striatus-shape-design.jpg?v=2', width: 2400, height: 986, caption: 'a spine graph, b coarse mesh, c–f subdivided and form-found mesh, g with balustrades' },
+                ],
+                rows: [1, 1],
+                credit: 'Bhooshan et al. 2022, Figs. 2 and 9 (original vector figures).',
+              },
+            },
+            {
+              key: 'striatus-skeleton',
+              alt: 'The Striatus form diagram made with compas_skeleton: the spine graph in black and the coarse mesh in grey under the subdivided form diagram, the thrust network above it and the force diagram beside it, every edge coloured by its horizontal force.',
+              caseStudy: {
+                image: 'presentations/striatus/striatus-skeleton.png',
+                imageAlt: 'Spine graph, coarse mesh, form diagram, thrust network and force diagram of Striatus from compas_skeleton and compas_tna.',
+                credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/03_skeleton.py.',
+                title: 'compas_skeleton: from spine graph to form diagram',
+                points: [
+                  'Skeleton(lines): 7 spine lines, 3 branch nodes, 5 feet',
+                  'node_width offsets the loops around the graph: 14-quad coarse mesh',
+                  'density: creased subdivision, 224-quad form diagram',
+                  'TNA: feet as supports, relax_boundary_openings, horizontal_nodal, vertical_from_zmax (2.2 m rise)',
+                ],
+              },
+            },
+            {
+              key: 'striatus-tna-model',
+              alt: 'Our TNA rebuild of Striatus in compas_viewer: the thrust network, form diagram and force diagram coloured by horizontal force from 0 to 27.6 kN, and the 16 deck blocks cut from the deck as built above the same blocks rebuilt from the thrust network.',
+              gallery: {
+                title: 'TNA rebuild: thrust network and blocks',
+                items: [
+                  { image: 'presentations/striatus/striatus-tna-force.png?v=3', width: 1825, height: 717, caption: 'As-built plan: thrust network, form and force diagrams, 0.11 m RMS from the deck as built' },
+                  { image: 'presentations/striatus/striatus-blocks-rebuilt.png?v=3', width: 2522, height: 1606, caption: 'The 53 printed blocks, 16 deck and 37 balustrade, as built (top) and rebuilt on the thrust network (bottom), 0.13 m RMS' },
+                ],
+                rows: [2],
+                credit: 'compas_tna, compas_viewer. Code: template_tiling, examples/striatus/01_tna_form_finding.py and 02_blocks.py.',
+              },
+            },
+            {
+              key: 'striatus-stereotomy-dem',
+              alt: 'How the Striatus blocks are cut and checked: walks of 4 edges along the spine of the deck and of each balustrade, the balustrade walks shifted by 2 so the blocks are staggered; then the discrete element model of the blocks with contact forces, displacements and a 45 kN load test.',
+              gallery: {
+                title: 'Discretization and structural verification',
+                rows: [1, 1],
+                items: [
+                  { image: 'presentations/striatus/striatus-stereotomy.png', width: 2600, height: 1389, caption: 'Stereotomy: blocks every 4 edges along the spines, balustrades shifted by 2 (staggered), thickened, joints planarised' },
+                  { image: 'presentations/striatus/striatus-dem.png', width: 2600, height: 614, caption: 'Discrete element model: (a) contact forces at the joints, (b) self-weight displacements, (c) 45 kN load test' },
+                ],
+                credit: 'Bhooshan et al. 2022, Figs. 10 and 23. Dry joints with neoprene pads, friction angle 25°; shear checked at every interface (Dell’Endice et al. 2023).',
+              },
+            },
+            {
+              key: 'striatus-construction',
+              alt: 'Striatus construction: a block printed by the robot at incremental3D, the blocks placed on the timber waffle scaffold, the assembly seen from above, and the Phoenix bridge printed with recycled Striatus concrete, Lyon 2023.',
+              gallery: {
+                title: 'Striatus: construction, and Phoenix',
+                rows: [2, 2],
+                items: [
+                  { image: 'presentations/striatus/striatus-printing.jpg', width: 2048, height: 1080, caption: 'Printed block, incremental3D' },
+                  { image: 'presentations/striatus/striatus-assembly.jpg', width: 2048, height: 1152, caption: 'Dry assembly on the waffle scaffold' },
+                  { image: 'presentations/striatus/striatus-assembly-above.jpg', width: 1920, height: 1080, caption: 'Assembly from above' },
+                  { image: 'presentations/striatus/phoenix-bridge.jpg?v=2', width: 2048, height: 1365, caption: 'Phoenix, 104 blocks with recycled Striatus concrete, Lyon 2023' },
+                ],
+                credit: 'Photos: incremental3D (printing), Tom Van Mele (assembly), Alessandro Dell’Endice (from above, Phoenix).',
+              },
+            },
+            {
+              key: 'striatus-skeleton-topologies',
+              alt: 'Six thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X and a six-armed star, an H, and rings of three and four lines around an opening.',
+              gallery: {
+                title: 'Other topologies from a skeleton',
+                rows: [1],
+                items: [
+                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=5', width: 3558, height: 2076, caption: 'All asymmetric. Top: Y, X, star, arms of uneven length and angle. Middle: skewed H, irregular rings of three and four lines (an opening). Bottom: open trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the deck stays controlled at the nodes; walkways 2.6 m wide; 2.2 m rise as Striatus' },
+                ],
+                credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
+              },
+            },
+            {
+              key: 'striatus-skeleton-bridges',
+              alt: 'The nine skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, staggered against the deck.',
+              gallery: {
+                title: 'Skeleton topologies as bridges',
+                rows: [1],
+                items: [
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=12', width: 3732, height: 2120, caption: 'Wide walkways (2.6 m), low 0.9 m hollow balustrades; scaled so the widest foot is 3 m. Every deck block is one subdivision zone of the skeleton (its two coarse quads, both sides of the spine, Fig. 8b), three blocks in a Y at every node; every joint a straight line between its corners and one flat plane shared by both blocks (Fig. 16). Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
+                ],
+                credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
+              },
+            },
+            {
+              key: 'striatus-references',
+              alt: 'References: papers on Striatus and Phoenix, the TNA book chapter, and the code, each a link.',
+              references: {
+                title: 'References',
+                groups: [
+                  { title: 'Striatus and Phoenix', items: [
+                    { title: 'The Striatus bridge: computational design and robotic fabrication of an unreinforced, 3D-concrete-printed, masonry arch bridge', source: 'Bhooshan et al., 2022', url: 'library.html#/b/brg-publications/papers/paper-2022-bhooshan-the-striatus-bridge-computational-design-and-robotic-fabrica/paper.md' },
+                    { title: 'Structural design and engineering of Striatus, an unreinforced 3D-concrete-printed masonry arch bridge', source: 'Dell’Endice et al., 2023', url: 'library.html#/b/brg-publications/papers/paper-2023-dell-endice-a-structural-design-and-engineering-of-striatus-an-unreinforce/paper.md' },
+                    { title: 'Equilibrium-aware shape design for concrete printing', source: 'Bhooshan et al., Design Modelling Symposium 2017', url: 'library.html#/b/brg-publications/papers/paper-2018-bhooshan-equilibrium-aware-shape-design-for-concrete-printing/paper.md' },
+                    { title: 'The Phoenix bridge: improving circularity of 3D-concrete-printed unreinforced masonry structures', source: 'Dell’Endice et al., 2024', url: 'library.html#/b/brg-publications/papers/paper-2024-dellendice-the-phoenix-bridge-improving-circularity-of-3d-concrete-prin/paper.md' },
+                  ] },
+                  { title: 'Thrust Network Analysis', items: [
+                    { title: 'Shell Structures for Architecture, ch. 7: Thrust network analysis', source: 'Block, Lachauer, Rippmann, 2014', url: 'library.html#/b/force-density-linkwitz/04-thrust-network-analysis.md' },
+                    { title: 'Best-fit Thrust Network Analysis', source: 'Van Mele et al., 2014', url: 'library.html#/b/brg-publications/papers/paper-2014-van-mele-best-fit-thrust-network-analysis-rationalization-of-freeform/paper.md' },
+                  ] },
+                  { title: 'Code', items: [
+                    { title: 'examples/striatus', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/striatus' },
+                    { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                    { title: 'compas_skeleton', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_skeleton' },
+                  ] },
+                ],
+              },
+            },
+          ],
+        },
+        items: [
+          'Striatus and Phoenix: unreinforced 3D-printed concrete arch bridges',
+          'Form diagram from a skeleton graph, thrust network with compas_tna',
+          'Skeleton topologies as bridges: Y, X, star, H, rings, trees',
+          'Deck blocks as subdivision zones, planar joints',
+          'Hollow printed balustrades, steel shoes and tension ties',
+          'Assembly, disassembly and reuse of the blocks',
+        ],
+      },
+      resources: {
+        lead: 'Packages and the rebuild scripts.',
+        items: [
+          'compas_tna: thrust network analysis',
+          'compas_skeleton: form diagrams from a graph',
+          'Study cases: Striatus Bridge, Phoenix Bridge',
+        ],
+      },
+      submission: {
+        lead: 'A bridge of your own from a skeleton graph.',
+        items: [
+          'A skeleton topology found in equilibrium with compas_tna',
+          'Its deck and balustrades cut into blocks with planar joints',
+        ],
+      },
+    },
+    {
+      n: 7, color: '#ca49a4', ects: 1, hours: 30, weeks: 'Weeks 13–14',
       title: 'Materialization / Constructability',
       logo: 'slide03-icon07.svg',
       focus: [
@@ -1342,7 +1378,7 @@ slides:
         ],
       },
       submission: {
-        lead: 'A buildable version of the form found in Ch 3 to 5.',
+        lead: 'A buildable version of the form found in Ch 3 to 6.',
         items: [
           'Discretised geometry with interfaces resolved',
           'Assembly drawings and sequence',
@@ -1352,7 +1388,7 @@ slides:
       },
     },
     {
-      n: 7, color: '#dc4b8d', ects: 4, hours: 120, weeks: 'Runs across the full course',
+      n: 8, color: '#dc4b8d', ects: 4, hours: 120, weeks: 'Runs across the full course',
       title: 'Individual Project',
       logo: 'slide03-icon08.svg',
       steps: [
@@ -1425,8 +1461,9 @@ slides:
     { ch: 3, weight: '10 %', what: 'Three views in code' },
     { ch: 4, weight: '10 %', what: 'Net and canopy, FD vs DR' },
     { ch: 5, weight: '5 %', what: 'Vault and pavilion' },
-    { ch: 6, weight: '5 %', what: 'Assembly drawings, physical model' },
-    { ch: 7, weight: '60 %', what: 'Repository, booklet, physical prototype, defence' },
+    { ch: 6, weight: 'ungraded', what: 'A bridge from a skeleton graph' },
+    { ch: 7, weight: '5 %', what: 'Assembly drawings, physical model' },
+    { ch: 8, weight: '60 %', what: 'Repository, booklet, physical prototype, defence' },
   ],
 
 };
