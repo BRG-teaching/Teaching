@@ -999,14 +999,14 @@ slides:
     {
       n: 9, color: '#dc4b8d', weeks: 'Case study', study: true, short: 'Armadillo',
       title: 'Armadillo Vault',
-      logo: 'slide03-icon12.svg',
+      logo: 'armadillo-chapter.svg',
       focus: [
         { logo: 'armadillo-network.svg', label: 'Thrust network' },
         { logo: 'armadillo-courses.svg', label: 'Courses' },
         { logo: 'armadillo-stones.svg', label: 'Cut stones' },
       ],
       contents: {
-        lead: 'A freeform stone vault rebuilt: thrust network, stones, and discretization into courses and blocks.',
+        lead: 'A stone vault: thrust network, courses, stones.',
         presentation: {
           label: 'Armadillo vault presentation',
           slides: [

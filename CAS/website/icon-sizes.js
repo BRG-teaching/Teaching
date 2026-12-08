@@ -67,6 +67,7 @@ window.CAS_ICON_SIZES = {
   "striatus-skeleton.svg":[280,140],
   "striatus-arch.svg":[280,140],
   "striatus-blocks.svg":[280,140],
+  "armadillo-chapter.svg":[136,136],
   "armadillo-network.svg":[280,140],
   "armadillo-courses.svg":[280,140],
   "armadillo-stones.svg":[280,140],
