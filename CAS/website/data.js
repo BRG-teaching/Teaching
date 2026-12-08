@@ -1732,7 +1732,7 @@ slides:
                 title: 'Other topologies from a skeleton',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=9', width: 3589, height: 2093, caption: 'All asymmetric. Y, X, star, arms of uneven length and angle. Then: skewed H, an irregular ring of four lines (an opening), and open trees: forked Y, crooked comb, chain of three branches. Each line cut into segments one walkway wide (the coarse guide mesh), then TNA; leaves become feet, loops become openings; walkways 2.6 m wide; a high 3.5 m crown. Thrust networks coloured by horizontal force' },
+                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=10', width: 5900, height: 1474, caption: 'All asymmetric. Y, X, star, arms of uneven length and angle. Then: skewed H, an irregular ring of four lines (an opening), and open trees: forked Y, crooked comb, chain of three branches. Each line cut into segments one walkway wide (the coarse guide mesh), then TNA; leaves become feet, loops become openings; walkways 2.6 m wide; a high 3.5 m crown. Thrust networks coloured by horizontal force' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
               },
