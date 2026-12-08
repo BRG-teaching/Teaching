@@ -19,8 +19,8 @@
     '#gate form{display:flex;flex-direction:column;gap:14px;width:min(340px,100%)}' +
     '#gate h1{margin:0;font-size:28px;font-weight:800;letter-spacing:-0.02em}' +
     '#gate p{margin:0;color:#c9c6dc;font-size:14px}' +
-    '#gate .bar{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;height:6px}' +
-    '#gate .bar i:nth-child(1){background:#3057b1}#gate .bar i:nth-child(2){background:#5552bb}#gate .bar i:nth-child(3){background:#7750c1}#gate .bar i:nth-child(4){background:#934abd}#gate .bar i:nth-child(5){background:#a14ab7}#gate .bar i:nth-child(6){background:#ae4bb2}#gate .bar i:nth-child(7){background:#bc4aab}#gate .bar i:nth-child(8){background:#ca49a4}#gate .bar i:nth-child(9){background:#dc4b8d}#gate .bar i:nth-child(10){background:#e85a72}' +
+    '#gate .bar{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;height:6px}' +
+    '#gate .bar i:nth-child(1){background:#3057b1}#gate .bar i:nth-child(2){background:#5552bb}#gate .bar i:nth-child(3){background:#7750c1}#gate .bar i:nth-child(4){background:#934abd}#gate .bar i:nth-child(5){background:#ae4bb2}#gate .bar i:nth-child(6){background:#ca49a4}#gate .bar i:nth-child(7){background:#dc4b8d}#gate .bar i:nth-child(8){background:#e85a72}#gate .bar i:nth-child(9){background:#f0715f}#gate .bar i:nth-child(10){background:#f37a54}#gate .bar i:nth-child(11){background:#f68349}' +
     '#gate input{font:inherit;padding:10px 12px;border:1px solid #5a6080;background:#0e1430;color:#fff}' +
     '#gate input:focus{outline:2px solid #dc4b8d;outline-offset:1px}' +
     '#gate button{font:inherit;font-weight:600;padding:10px 12px;border:0;background:#dc4b8d;color:#fff;cursor:pointer}' +
@@ -37,7 +37,7 @@
     var gate = document.createElement('div');
     gate.id = 'gate';
     gate.innerHTML =
-      '<form autocomplete="off"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>' +
+      '<form autocomplete="off"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>' +
       '<h1>CAS Computational Form-finding</h1><p>Block Research Group · ETH Zürich. Enter the course password.</p>' +
       '<label for="gate-pw" style="position:absolute;left:-9999px">Password</label>' +
       '<input id="gate-pw" type="password" placeholder="Password" autofocus>' +
