@@ -1005,7 +1005,6 @@ slides:
                   { image: 'presentations/armadillo/willis-lady-chapel.jpg', width: 2020, height: 1579, caption: 'Henry VII Lady Chapel vaults, Willis, 1842' },
                 ],
                 rows: [1],
-                credit: 'Willis, 1842, in Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017.',
               },
             },
             {
@@ -1063,15 +1062,6 @@ slides:
               },
             },
             {
-              key: 'armadillo-supports',
-              alt: 'The 399 as-built stones in grey on four open steel support boxes (dark grey): a 20 mm baseplate on a grout bed, a narrow inclined bearing plate under the springing stones on a vertical web, and triangular stiffener fins every 0.3 m running down to the baseplate edges on both sides. Left the whole vault, middle one long support seen from outside, right the plan from below: six 19 mm steel ties under steel floor ramps take the outward thrust of the three outer boxes to a triangle of steel hollow sections with plated corner nodes; the central box is not tied.',
-              step: {
-                title: 'Supports: finned steel boxes, six ties and the inner steel triangle',
-                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=3',
-                link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
-              },
-            },
-            {
               key: 'armadillo-discretization-courses',
               alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
               step: {
@@ -1096,6 +1086,58 @@ slides:
                 title: 'Uniform planar blocks on RhinoVAULT vaults: uniform cells → planar blocks',
                 image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
                 link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+              },
+            },
+            {
+              key: 'armadillo-stone-cutting',
+              alt: 'Stone cutting of the Armadillo voussoirs: a five-axis circular saw cuts parallel channels into a limestone block; the thin fins left between the channels are broken off by hand with a hammer, leaving the rough intrados that follows the force flow.',
+              gallery: {
+                title: 'Stone cutting: 5-axis saw channels → fins broken off by hand',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-stone-saw.jpg', width: 2048, height: 1363, caption: 'Flat extrados and bearing faces, channels in the intrados' },
+                  { image: 'presentations/armadillo/armadillo-stone-fins.jpg', width: 2048, height: 1363, caption: 'Fins hammered off: rough intrados' },
+                ],
+                rows: [2],
+              },
+            },
+            {
+              key: 'armadillo-falsework',
+              alt: 'Assembly of the Armadillo vault: an aerial view of the voussoirs laid from the supports upward on timber formwork grillages carried by height-adjustable scaffolding towers, and a top view of masons placing one voussoir.',
+              gallery: {
+                title: 'Falsework: scaffold towers + timber grillages → keystones last → decentring',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-falsework-aerial.jpg', width: 2048, height: 1152, caption: 'Voussoirs laid from the supports up on the falsework' },
+                  { image: 'presentations/armadillo/armadillo-falsework-placing.jpg', width: 2048, height: 1152, caption: 'Placing a voussoir on wooden shims' },
+                ],
+                rows: [2],
+              },
+            },
+            {
+              key: 'armadillo-stones-3d',
+              alt: 'The 399 as-built stones of the Armadillo vault in grey, without supports: a 3D view from the side and the plan from below.',
+              step: {
+                title: 'The vault: 399 cut stones',
+                image: 'presentations/armadillo/armadillo-stones-3d.jpg?v=1',
+              },
+            },
+            {
+              key: 'armadillo-supports',
+              alt: 'The 399 as-built stones in grey on four open steel support boxes (dark grey): a 20 mm baseplate on a grout bed, a narrow inclined bearing plate under the springing stones on a vertical web, and triangular stiffener fins every 0.3 m running down to the baseplate edges on both sides. Left the whole vault, middle one long support seen from outside, right the plan from below: six 19 mm steel ties under steel floor ramps take the outward thrust of the three outer boxes to a triangle of steel hollow sections with plated corner nodes; the central box is not tied.',
+              step: {
+                title: 'Supports: finned steel boxes, six ties and the inner steel triangle',
+                image: 'presentations/armadillo/armadillo-supports-ties.jpg?v=3',
+                link: { label: 'The Structural Engineer 2018, Fig. 14', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
+              },
+            },
+            {
+              key: 'armadillo-as-built-supports',
+              alt: 'The finished Armadillo vault in the Corderie dell’Arsenale: the springing stones sit on black finned steel support boxes on the floor; the ties run under low steel ramps.',
+              gallery: {
+                title: 'As built: finned steel supports on grout, ties under floor ramps',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-as-built-supports.jpg', width: 2048, height: 1152, caption: '' },
+                ],
+                rows: [1],
               },
             },
             {
