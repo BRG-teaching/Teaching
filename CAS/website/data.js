@@ -1494,24 +1494,6 @@ slides:
               },
             },
             {
-              key: 'hilo-layers',
-              alt: 'The layers of the HiLo roof as they are in the project CAD files, each drawn on its own from the camera of the form finding slide, from the formwork up: the cable net; the lower concrete shell, 5 cm, with its reinforcement; the ribs on it, the primary ribs in black; the upper concrete shell, 3 cm, with its reinforcement; the insulation boards; the roof membrane with its welded pieces.',
-              gallery: {
-                title: 'HiLo layers',
-                rows: [3, 3],
-                phoneRows: [2, 2, 2],
-                items: [
-                  { image: 'presentations/fd/hilo/layers-net.png', width: 2152, height: 1275, caption: 'Cable net' },
-                  { image: 'presentations/fd/hilo/layers-lower-shell.png', width: 2152, height: 1275, caption: 'Lower shell: 5 cm' },
-                  { image: 'presentations/fd/hilo/layers-ribs.png', width: 2152, height: 1275, caption: 'Ribs' },
-                  { image: 'presentations/fd/hilo/layers-upper-shell.png', width: 2152, height: 1275, caption: 'Upper shell: 3 cm' },
-                  { image: 'presentations/fd/hilo/layers-insulation.png', width: 2152, height: 1275, caption: 'Insulation' },
-                  { image: 'presentations/fd/hilo/layers-membrane.png', width: 2152, height: 1275, caption: 'Roof membrane' },
-                ],
-                credit: 'From the HiLo CAD files, 2021',
-              },
-            },
-            {
               key: 'hilo-net',
               alt: 'HiLo form finding with compas_fd, both nets drawn as meshes with only their visible cables and seen from the same camera. Input, before relaxation: the anchors at their real heights and the free nodes flat at the high point, every segment coloured by its force density from 0.5 to 300 kN/m, the anchored boundary in black. Output: the net that fd_numpy finds under the wet concrete, every cable coloured by its force from 0.9 to 108 kN.',
               gallery: {
@@ -1556,18 +1538,6 @@ slides:
                   { image: 'presentations/fd/hilo/strips-flat.png?v=2', width: 2152, height: 1021, caption: 'Unrolled' },
                 ],
                 credit: 'After the HiLo roof membrane cutting pattern, 2021',
-              },
-            },
-            {
-              key: 'hilo-casting',
-              alt: 'The HiLo net before casting and under the wet concrete, from the camera and in the colours of the form finding slide. Every segment is sized for the larger of its two forces with the element types of the 2017 prototype (6 and 8 mm steel cables, 9 mm and double 10 mm steel rods; Méndez Echenagucia et al. 2019) and cut to its unstressed length l0 = l / (1 + F / EA), 0.1 to 7.9 mm shorter than in the wet net. Without the concrete the net rises by up to 32 mm and its forces even out, 1.6 to 92 kN instead of 0.9 to 108 kN: the spine loses force while most other cables gain some.',
-              gallery: {
-                title: 'HiLo prestress and cut lengths',
-                items: [
-                  { image: 'presentations/fd/hilo/cast-before.png', width: 2152, height: 1275, caption: 'Before casting: 1.6 to 92 kN' },
-                  { image: 'presentations/fd/hilo/fd-scheme.png?v=4', width: 2152, height: 1275, caption: 'Wet concrete: 0.9 to 108 kN' },
-                ],
-                credit: 'Cut lengths l0 = l / (1 + F / EA), 0.1 to 7.9 mm shorter; 6 and 8 mm cables, 9 and 2 × 10 mm rods',
               },
             },
           ],
