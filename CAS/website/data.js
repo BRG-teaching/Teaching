@@ -1099,6 +1099,33 @@ slides:
               },
             },
             {
+              key: 'armadillo-discretization-courses',
+              alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
+              step: {
+                title: 'Smooth courses on RhinoVAULT vaults: supports to crown → staggered voussoirs',
+                image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=2',
+                link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+              },
+            },
+            {
+              key: 'armadillo-discretization-courses-from-edges',
+              alt: 'Courses from several edges (red): all sides of the creases vault, the opening and the outer rim of the drop-downs vault, the free edges of the lips and Calgary vaults, one vault per column. Top row: curved courses offset from the selected edges (red) with staggered head joints. Middle row: the same voussoirs welded into one tiling, each block a polygon of its junctions with straight edges. Bottom row: block shapes regularized toward circles on the vault surface, no triangles; all in grey.',
+              step: {
+                title: 'Courses from several edges: curved → straight → regularized',
+                image: 'presentations/armadillo/rhinovault-courses-several-edges-curved-straight-regular.jpg?v=6',
+                link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+              },
+            },
+            {
+              key: 'armadillo-discretization-planar-blocks',
+              alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
+              step: {
+                title: 'Uniform planar blocks on RhinoVAULT vaults: uniform cells → planar blocks',
+                image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
+                link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+              },
+            },
+            {
               key: 'armadillo-references',
               alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
               references: {
@@ -1125,6 +1152,9 @@ slides:
                   { title: 'Code', items: [
                     { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
                     { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
+                      { title: 'Smooth courses and uniform planar blocks on RhinoVAULT vaults', source: '10_two_tilings_of_rhinovault_vaults.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                      { title: 'Courses from selected edges of RhinoVAULT vaults', source: '11_courses_from_selected_edges.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                      { title: 'RhinoVAULT manual: Materialization', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault/next-steps/materialization' },
                     { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
                     { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
                     { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
@@ -1134,75 +1164,6 @@ slides:
             },
           ],
         },
-        presentations: [
-          {
-            label: 'Discretization presentation',
-            slides: [
-              {
-                key: 'discretization-intro',
-                alt: 'Discretization of the Armadillo thrust surface: strips, course lines and staggered voussoirs, all in grey.',
-                caseStudy: {
-                  image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
-                  imageAlt: 'The Armadillo thrust surface cut into strips, course lines and staggered voussoirs.',
-                  title: 'Goals: what we learn',
-                  points: [
-                    'Courses as level lines of a smooth distance field on the thrust surface',
-                    'Staggered head joints: running bond, L-shaped corner stones',
-                    'Courses started from chosen edges of the outline',
-                    'Straight-edged and regularized blocks on the junctions',
-                    'Uniform planar blocks: relaxed cells, flat tops and joints',
-                  ],
-                },
-              },
-              {
-                key: 'discretization-courses',
-                alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
-                step: {
-                  title: 'Smooth courses on RhinoVAULT vaults: supports to crown → staggered voussoirs',
-                  image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=2',
-                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-                },
-              },
-              {
-                key: 'discretization-courses-from-edges',
-                alt: 'Courses from several edges (red): all sides of the creases vault, the opening and the outer rim of the drop-downs vault, the free edges of the lips and Calgary vaults, one vault per column. Top row: curved courses offset from the selected edges (red) with staggered head joints. Middle row: the same voussoirs welded into one tiling, each block a polygon of its junctions with straight edges. Bottom row: block shapes regularized toward circles on the vault surface, no triangles; all in grey.',
-                step: {
-                  title: 'Courses from several edges: curved → straight → regularized',
-                  image: 'presentations/armadillo/rhinovault-courses-several-edges-curved-straight-regular.jpg?v=6',
-                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-                },
-              },
-              {
-                key: 'discretization-planar-blocks',
-                alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
-                step: {
-                  title: 'Uniform planar blocks on RhinoVAULT vaults: uniform cells → planar blocks',
-                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
-                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-                },
-              },
-              {
-                key: 'discretization-references',
-                alt: 'References: papers and code on discretizing vaults into courses and blocks, each a link.',
-                references: {
-                  title: 'References',
-                  groups: [
-                    { title: 'Stereotomy', items: [
-                      { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
-                      { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
-                      { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
-                    ] },
-                    { title: 'Code', items: [
-                      { title: 'Smooth courses and uniform planar blocks on RhinoVAULT vaults', source: '10_two_tilings_of_rhinovault_vaults.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-                      { title: 'Courses from selected edges of RhinoVAULT vaults', source: '11_courses_from_selected_edges.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-                      { title: 'RhinoVAULT manual: Materialization', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault/next-steps/materialization' },
-                    ] },
-                  ],
-                },
-              },
-            ],
-          },
-        ],
       },
     },
     {
