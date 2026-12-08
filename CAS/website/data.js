@@ -1778,24 +1778,24 @@ slides:
             },
             {
               key: 'striatus-skeleton-topologies',
-              alt: 'The thrust network of an uneven forked tree, generated with compas_skeleton and TNA, above its spine graph and coloured by horizontal force.',
+              alt: 'Six thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X and a six-armed star, an H, and rings of three and four lines around an opening.',
               gallery: {
-                title: 'An asymmetric topology from a skeleton',
+                title: 'Other topologies from a skeleton',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=6', width: 1892, height: 1137, caption: 'An uneven forked tree: three branches and five feet as Striatus, no two arms alike. Leaves become feet; every line cut into segments one walkway wide (2.6 m); 2.2 m rise as Striatus' },
+                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=7', width: 3558, height: 2076, caption: 'All asymmetric. Top: Y, X, star, arms of uneven length and angle. Middle: skewed H, irregular rings of three and four lines (an opening). Bottom: open trees: forked Y, crooked comb, chain of three branches. Leaves become feet, loops become openings; edges stiff and pulled in at the nodes, so the deck stays controlled at the nodes; walkways 2.6 m wide; 2.2 m rise as Striatus' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
               },
             },
             {
               key: 'striatus-skeleton-bridges',
-              alt: 'The forked tree built as a bridge the way Striatus was: one deck block per subdivision zone, three pentagons in a Y at every node, wooden steps sliced horizontally, hollow balustrades ending in steel shoes on base plates, tension ties.',
+              alt: 'The nine skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, staggered against the deck.',
               gallery: {
-                title: 'The tree as a bridge',
+                title: 'Skeleton topologies as bridges',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=13', width: 2554, height: 997, caption: 'Deck blocks are the subdivision zones (Bhooshan Fig. 8b): one per segment, three pentagons in a Y at every node, flat joints. Wooden steps are horizontal slices 0.16 m apart (Dell\'Endice Fig. 2). Hollow balustrades end in steel shoes on base plates, with tension ties (Dell\'Endice Figs. 8, 15, 16)' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=14', width: 3732, height: 2120, caption: 'Wide walkways (2.6 m), low 0.9 m hollow balustrades; scaled so the widest foot is 3 m. Every deck block is one subdivision zone of the skeleton (its two coarse quads, both sides of the spine, Fig. 8b), three blocks in a Y at every node; every joint a straight line between its corners and one flat plane shared by both blocks (Fig. 16). Balustrades flush against the deck, ending in steel shoes along the arch; tension ties (black)' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/05_skeleton_bridges.py.',
               },
