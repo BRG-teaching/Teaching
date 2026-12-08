@@ -497,7 +497,6 @@ slides:
               caseStudy: {
                 image: 'presentations/fd/hilo/finished.jpg',
                 imageAlt: 'The finished HiLo unit with its thin concrete roof shell, on top of the NEST building.',
-                credit: 'HiLo, NEST, Dübendorf, 2021. Photo: Roman Keller.',
                 title: 'GOALS (what we learn)',
                 numbered: true,
                 points: [
@@ -683,130 +682,6 @@ slides:
               },
             ],
           },
-          {
-            label: 'Armadillo vault presentation',
-            slides: [
-              {
-                key: 'armadillo-intro',
-                alt: 'The Armadillo vault under assembly: limestone voussoirs laid on falsework between the brick columns of the Corderie dell’Arsenale in Venice.',
-                caseStudy: {
-                  image: 'presentations/armadillo/armadillo-assembly.jpg',
-                  imageAlt: 'Masons in hard hats placing limestone voussoirs on the timber falsework of the Armadillo vault, between brick columns.',
-                  credit: 'Armadillo vault, Venice Biennale 2016: 399 dry-laid limestone voussoirs under assembly on falsework. Block Research Group.',
-                  title: 'Goals: what we learn',
-                  points: [
-                    'Practical application of Thrust Network Analysis',
-                    'Form diagram creation: force patterns, singularities, supports',
-                    'Thrust network optimisation: best fit to a target surface',
-                    'Thickness and stress: from thrust surface to stone envelope',
-                    'Discretization: courses along the force flow, staggered voussoirs',
-                    'Fabrication strategies: voussoir geometry, falsework, decentering',
-                    'Structural assessment: stability under other loads (DEM)',
-                  ],
-                },
-              },
-              {
-                key: 'armadillo-history',
-                alt: 'Historical reference for cut-stone vaults: Willis’s drawing of the Henry VII Lady Chapel vaults.',
-                gallery: {
-                  title: 'Cut-stone vaults',
-                  items: [
-                    { image: 'presentations/armadillo/willis-lady-chapel.jpg', width: 2020, height: 1579, caption: 'Henry VII Lady Chapel vaults, Willis, 1842' },
-                  ],
-                  rows: [1],
-                  credit: 'Willis, 1842, in Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017.',
-                },
-              },
-              {
-                key: 'armadillo-rhinovault',
-                alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
-                interactiveDrawing: {
-                  methodTitle: 'RhinoVAULT gitbook',
-                  methodSub: 'tools',
-                  presentations: [
-                    { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
-                  ],
-                  laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
-                  gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
-                  url: 'https://blockresearchgroup.gitbook.io/rhinovault',
-                  hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
-                },
-              },
-              {
-                key: 'armadillo-workflow',
-                alt: 'Design-to-fabrication workflow of the Armadillo vault: form finding with form and force diagrams, tessellation, voussoir geometry and structural analysis, then CAM, fabrication, assembly on falsework and decentering.',
-                gallery: {
-                  title: 'From form finding to assembly',
-                  items: [
-                    { image: 'presentations/armadillo/armadillo-workflow.jpg', width: 2048, height: 1152, caption: '' },
-                  ],
-                  rows: [1],
-                  credit: 'Rippmann et al., The Armadillo vault: computational design and digital fabrication of a freeform stone shell, AAG 2016, Fig. 2.',
-                },
-              },
-              {
-                key: 'armadillo-tna-compas-viewer',
-                alt: 'Best-fit thrust network inside the grey as-built stones of the Armadillo vault, beside its force diagram, drawn as in RhinoVAULT: pipes with section and colour by horizontal force.',
-                step: {
-                  title: 'Best-fit thrust network inside the stones, and its force diagram',
-                  image: 'presentations/armadillo/armadillo-best-fit-tna.jpg?v=7',
-                  link: { label: '03_best_fit_tna.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/03_best_fit_tna.py' },
-                },
-              },
-              {
-                key: 'armadillo-stones',
-                alt: 'The 399 as-built limestone voussoirs of the Armadillo vault in grey, loaded in compas_viewer from the compas_dem example.',
-                step: {
-                  title: 'The 399 as-built stones in compas_viewer',
-                  image: 'presentations/armadillo/armadillo-stones.jpg',
-                  link: { label: 'dem_armadillo.py', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
-                },
-              },
-              {
-                key: 'armadillo-discretization',
-                alt: 'Discretization of the Armadillo thrust surface in three steps: a few given lines that bound the strips (red), course lines generated inside each strip as blends of its two ends (black), and the staggered voussoirs, all in grey.',
-                step: {
-                  title: 'Discretization: strips → course lines → staggered voussoirs',
-                  image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
-                  link: { label: '04_tessellation.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/04_tessellation.py' },
-                },
-              },
-              {
-                key: 'armadillo-references',
-                alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
-                references: {
-                  title: 'References',
-                  groups: [
-                    { title: 'Books', items: [
-                      { title: 'Beyond Bending: reimagining compression shells', source: 'Block, Van Mele, Rippmann, Paulson, 2017', url: 'library.html#/b/beyond-bending-block' },
-                      { title: 'Solution graphique … sur la stabilité des voûtes', source: 'Poncelet, 1835', url: 'library.html#/b/stability-of-vaults-poncelet' },
-                      { title: 'La statique graphique, part IV: masonry structures', source: 'Lévy, 1888', url: 'library.html#/b/graphic-statics-levy-part-4' },
-                    ] },
-                    { title: 'The Armadillo vault', items: [
-                      { title: 'The Armadillo vault: computational design and digital fabrication of a freeform stone shell', source: 'Rippmann et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-rippmann-the-armadillo-vault-computational-design-and-digital-fabrica/paper.md' },
-                      { title: 'Form finding and structural analysis of a freeform stone vault', source: 'Van Mele et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-van-mele-form-finding-and-structural-analysis-of-a-freeform-stone-vau/paper.md' },
-                      { title: 'Computer-controlled fabrication of a freeform stone vault', source: 'Calvo Barentin et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-calvo-barentin-computer-controlled-fabrication-of-a-freeform-stone-vault/paper.md' },
-                      { title: 'Armadillo vault: an extreme discrete stone shell', source: 'Block et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-block-armadillo-vault-an-extreme-discrete-stone-shell/paper.md' },
-                      { title: 'The Armadillo vault: balancing computation and traditional craft', source: 'Block et al., 2017', url: 'library.html#/b/brg-publications/papers/paper-2017-block-the-armadillo-vault-balancing-computation-and-traditional-cr/paper.md' },
-                      { title: 'Structural design, fabrication and construction of the Armadillo vault', source: 'Block et al., 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
-                    ] },
-                    { title: 'Stereotomy', items: [
-                      { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
-                      { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
-                      { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
-                    ] },
-                    { title: 'Code', items: [
-                      { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
-                      { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
-                      { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
-                      { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
-                      { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
-                    ] },
-                  ],
-                },
-              },
-            ],
-          },
         ],
         items: [
           'Thrust networks: horizontal equilibrium of the form diagram',
@@ -858,7 +733,6 @@ slides:
               caseStudy: {
                 image: 'presentations/striatus/striatus-bridge.jpg',
                 imageAlt: 'Striatus in the Giardini della Marinaressa, Venice: 53 unreinforced 3D-printed concrete blocks, 16 m span.',
-                credit: 'Striatus, Venice 2021. Block Research Group and ZHA CODE, with incremental3D and Holcim. Photo: Naaro.',
                 title: 'GOALS (what we learn)',
                 numbered: true,
                 points: [
@@ -905,7 +779,6 @@ slides:
               caseStudy: {
                 image: 'presentations/striatus/striatus-skeleton.png',
                 imageAlt: 'Spine graph, coarse mesh, form diagram, thrust network and force diagram of Striatus from compas_skeleton and compas_tna.',
-                credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/03_skeleton.py.',
                 title: 'compas_skeleton: from spine graph to form diagram',
                 points: [
                   'Skeleton(lines): 7 spine lines, 3 branch nodes, 5 feet',
@@ -1042,74 +915,6 @@ slides:
       ],
       contents: {
         lead: 'From form-found geometry to something that can be built.',
-        presentation: {
-          label: 'Discretization presentation',
-          slides: [
-            {
-              key: 'discretization-intro',
-              alt: 'Discretization of the Armadillo thrust surface: strips, course lines and staggered voussoirs, all in grey.',
-              caseStudy: {
-                image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
-                imageAlt: 'The Armadillo thrust surface cut into strips, course lines and staggered voussoirs.',
-                credit: 'Discretization of the Armadillo vault, rebuilt with template_tiling.',
-                title: 'Goals: what we learn',
-                points: [
-                  'Courses as level lines of a smooth distance field on the thrust surface',
-                  'Staggered head joints: running bond, L-shaped corner stones',
-                  'Courses started from chosen edges of the outline',
-                  'Straight-edged and regularized blocks on the junctions',
-                  'Uniform planar blocks: relaxed cells, flat tops and joints',
-                ],
-              },
-            },
-            {
-              key: 'discretization-courses',
-              alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
-              step: {
-                title: 'Smooth courses on RhinoVAULT vaults: supports to crown → staggered voussoirs',
-                image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=2',
-                link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-              },
-            },
-            {
-              key: 'discretization-courses-from-edges',
-              alt: 'Courses from several edges (red): all sides of the creases vault, the opening and the outer rim of the drop-downs vault, the free edges of the lips and Calgary vaults, one vault per column. Top row: curved courses offset from the selected edges (red) with staggered head joints. Middle row: the same voussoirs welded into one tiling, each block a polygon of its junctions with straight edges. Bottom row: block shapes regularized toward circles on the vault surface, no triangles; all in grey.',
-              step: {
-                title: 'Courses from several edges: curved → straight → regularized',
-                image: 'presentations/armadillo/rhinovault-courses-several-edges-curved-straight-regular.jpg?v=6',
-                link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-              },
-            },
-            {
-              key: 'discretization-planar-blocks',
-              alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
-              step: {
-                title: 'Uniform planar blocks on RhinoVAULT vaults: uniform cells → planar blocks',
-                image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
-                link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-              },
-            },
-            {
-              key: 'discretization-references',
-              alt: 'References: papers and code on discretizing vaults into courses and blocks, each a link.',
-              references: {
-                title: 'References',
-                groups: [
-                  { title: 'Stereotomy', items: [
-                    { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
-                    { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
-                    { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
-                  ] },
-                  { title: 'Code', items: [
-                    { title: 'Smooth courses and uniform planar blocks on RhinoVAULT vaults', source: '10_two_tilings_of_rhinovault_vaults.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
-                    { title: 'Courses from selected edges of RhinoVAULT vaults', source: '11_courses_from_selected_edges.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
-                    { title: 'RhinoVAULT manual: Materialization', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault/next-steps/materialization' },
-                  ] },
-                ],
-              },
-            },
-          ],
-        },
         items: [
           'Discretisation: from surface to blocks and panels',
           'Interfaces, joints and contact surfaces',
@@ -1189,7 +994,6 @@ slides:
               caseStudy: {
                 image: 'presentations/tna/mada-vault.jpg',
                 imageAlt: 'The MADA ribbed tile vault: red tile ribs and vaulted fills springing from the floor and a wall in an exhibition space.',
-                credit: 'MADA vault, Melbourne, 2013. Photo: Peter Bennetts. Block et al., FABRICATE 2014.',
                 title: 'GOALS (what we learn)',
                 numbered: true,
                 points: [
@@ -1521,6 +1325,206 @@ slides:
           'A course field on the vault surface',
           'Flat tiles at true size, cut only at the outline, none overlapping',
           'Two tiling methods compared on the same vault',
+        ],
+      },
+    },
+    {
+      n: 11, color: '#f0715f', weeks: 'Extra chapter',
+      title: 'Armadillo Vault',
+      logo: 'slide03-icon12.svg',
+      contents: {
+        lead: 'A freeform stone vault rebuilt: thrust network, stones, and discretization into courses and blocks.',
+        presentation: {
+          label: 'Armadillo vault presentation',
+          slides: [
+            {
+              key: 'armadillo-intro',
+              alt: 'The Armadillo vault under assembly: limestone voussoirs laid on falsework between the brick columns of the Corderie dell’Arsenale in Venice.',
+              caseStudy: {
+                image: 'presentations/armadillo/armadillo-assembly.jpg',
+                imageAlt: 'Masons in hard hats placing limestone voussoirs on the timber falsework of the Armadillo vault, between brick columns.',
+                title: 'Goals: what we learn',
+                points: [
+                  'Practical application of Thrust Network Analysis',
+                  'Form diagram creation: force patterns, singularities, supports',
+                  'Thrust network optimisation: best fit to a target surface',
+                  'Thickness and stress: from thrust surface to stone envelope',
+                  'Discretization: courses along the force flow, staggered voussoirs',
+                  'Fabrication strategies: voussoir geometry, falsework, decentering',
+                  'Structural assessment: stability under other loads (DEM)',
+                ],
+              },
+            },
+            {
+              key: 'armadillo-history',
+              alt: 'Historical reference for cut-stone vaults: Willis’s drawing of the Henry VII Lady Chapel vaults.',
+              gallery: {
+                title: 'Cut-stone vaults',
+                items: [
+                  { image: 'presentations/armadillo/willis-lady-chapel.jpg', width: 2020, height: 1579, caption: 'Henry VII Lady Chapel vaults, Willis, 1842' },
+                ],
+                rows: [1],
+                credit: 'Willis, 1842, in Block, Van Mele, Rippmann, Paulson, Beyond Bending, 2017.',
+              },
+            },
+            {
+              key: 'armadillo-rhinovault',
+              alt: 'The RhinoVAULT gitbook, shown on a large clickable laptop, with its web address.',
+              interactiveDrawing: {
+                methodTitle: 'RhinoVAULT gitbook',
+                methodSub: 'tools',
+                presentations: [
+                  { title: 'RhinoVAULT · blockresearchgroup.gitbook.io/rhinovault', url: 'https://blockresearchgroup.gitbook.io/rhinovault', active: true },
+                ],
+                laptopFrame: 'presentations/mcp/laptop-frame.png?v=6',
+                gif: 'presentations/armadillo/gitbook-rhinovault.jpg',
+                url: 'https://blockresearchgroup.gitbook.io/rhinovault',
+                hint: 'blockresearchgroup.gitbook.io/rhinovault ↗',
+              },
+            },
+            {
+              key: 'armadillo-workflow',
+              alt: 'Design-to-fabrication workflow of the Armadillo vault: form finding with form and force diagrams, tessellation, voussoir geometry and structural analysis, then CAM, fabrication, assembly on falsework and decentering.',
+              gallery: {
+                title: 'From form finding to assembly',
+                items: [
+                  { image: 'presentations/armadillo/armadillo-workflow.jpg', width: 2048, height: 1152, caption: '' },
+                ],
+                rows: [1],
+                credit: 'Rippmann et al., The Armadillo vault: computational design and digital fabrication of a freeform stone shell, AAG 2016, Fig. 2.',
+              },
+            },
+            {
+              key: 'armadillo-tna-compas-viewer',
+              alt: 'Best-fit thrust network inside the grey as-built stones of the Armadillo vault, beside its force diagram, drawn as in RhinoVAULT: pipes with section and colour by horizontal force.',
+              step: {
+                title: 'Best-fit thrust network inside the stones, and its force diagram',
+                image: 'presentations/armadillo/armadillo-best-fit-tna.jpg?v=7',
+                link: { label: '03_best_fit_tna.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/03_best_fit_tna.py' },
+              },
+            },
+            {
+              key: 'armadillo-stones',
+              alt: 'The 399 as-built limestone voussoirs of the Armadillo vault in grey, loaded in compas_viewer from the compas_dem example.',
+              step: {
+                title: 'The 399 as-built stones in compas_viewer',
+                image: 'presentations/armadillo/armadillo-stones.jpg',
+                link: { label: 'dem_armadillo.py', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
+              },
+            },
+            {
+              key: 'armadillo-discretization',
+              alt: 'Discretization of the Armadillo thrust surface in three steps: a few given lines that bound the strips (red), course lines generated inside each strip as blends of its two ends (black), and the staggered voussoirs, all in grey.',
+              step: {
+                title: 'Discretization: strips → course lines → staggered voussoirs',
+                image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
+                link: { label: '04_tessellation.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/04_tessellation.py' },
+              },
+            },
+            {
+              key: 'armadillo-references',
+              alt: 'References: books and papers on cut-stone vaults and the Armadillo vault, each a link.',
+              references: {
+                title: 'References',
+                groups: [
+                  { title: 'Books', items: [
+                    { title: 'Beyond Bending: reimagining compression shells', source: 'Block, Van Mele, Rippmann, Paulson, 2017', url: 'library.html#/b/beyond-bending-block' },
+                    { title: 'Solution graphique … sur la stabilité des voûtes', source: 'Poncelet, 1835', url: 'library.html#/b/stability-of-vaults-poncelet' },
+                    { title: 'La statique graphique, part IV: masonry structures', source: 'Lévy, 1888', url: 'library.html#/b/graphic-statics-levy-part-4' },
+                  ] },
+                  { title: 'The Armadillo vault', items: [
+                    { title: 'The Armadillo vault: computational design and digital fabrication of a freeform stone shell', source: 'Rippmann et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-rippmann-the-armadillo-vault-computational-design-and-digital-fabrica/paper.md' },
+                    { title: 'Form finding and structural analysis of a freeform stone vault', source: 'Van Mele et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-van-mele-form-finding-and-structural-analysis-of-a-freeform-stone-vau/paper.md' },
+                    { title: 'Computer-controlled fabrication of a freeform stone vault', source: 'Calvo Barentin et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-calvo-barentin-computer-controlled-fabrication-of-a-freeform-stone-vault/paper.md' },
+                    { title: 'Armadillo vault: an extreme discrete stone shell', source: 'Block et al., 2016', url: 'library.html#/b/brg-publications/papers/paper-2016-block-armadillo-vault-an-extreme-discrete-stone-shell/paper.md' },
+                    { title: 'The Armadillo vault: balancing computation and traditional craft', source: 'Block et al., 2017', url: 'library.html#/b/brg-publications/papers/paper-2017-block-the-armadillo-vault-balancing-computation-and-traditional-cr/paper.md' },
+                    { title: 'Structural design, fabrication and construction of the Armadillo vault', source: 'Block et al., 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-block-structural-design-fabrication-and-construction-of-the-armadi/paper.md' },
+                  ] },
+                  { title: 'Stereotomy', items: [
+                    { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
+                    { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
+                    { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
+                  ] },
+                  { title: 'Code', items: [
+                    { title: 'examples/armadillo', source: 'Rebuild scripts, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/tree/main/examples/armadillo' },
+                    { title: 'RhinoVAULT manual: examples', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault' },
+                    { title: 'compas_tna', source: 'Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_tna' },
+                    { title: 'compas_dem', source: 'As-built stones (armadillo.obj), Block Research Group, GitHub', url: 'https://github.com/BlockResearchGroup/compas_dem' },
+                    { title: 'compas_dem example: Armadillo', source: 'Load the 399 stones as a block model', url: 'https://blockresearchgroup.github.io/compas_dem/latest/examples/dem_armadillo.html' },
+                  ] },
+                ],
+              },
+            },
+          ],
+        },
+        presentations: [
+          {
+            label: 'Discretization presentation',
+            slides: [
+              {
+                key: 'discretization-intro',
+                alt: 'Discretization of the Armadillo thrust surface: strips, course lines and staggered voussoirs, all in grey.',
+                caseStudy: {
+                  image: 'presentations/armadillo/armadillo-discretization.jpg?v=1',
+                  imageAlt: 'The Armadillo thrust surface cut into strips, course lines and staggered voussoirs.',
+                  title: 'Goals: what we learn',
+                  points: [
+                    'Courses as level lines of a smooth distance field on the thrust surface',
+                    'Staggered head joints: running bond, L-shaped corner stones',
+                    'Courses started from chosen edges of the outline',
+                    'Straight-edged and regularized blocks on the junctions',
+                    'Uniform planar blocks: relaxed cells, flat tops and joints',
+                  ],
+                },
+              },
+              {
+                key: 'discretization-courses',
+                alt: 'Staggered course voussoirs on four RhinoVAULT vaults: the creases and drop-downs examples, the vault with lips and the Calgary 2025 workshop vault. Smooth course lines run from the supports up to a keystone at every summit (rings round the opening of the drop-downs vault); each course is cut into voussoirs staggered against the course below, all in grey.',
+                step: {
+                  title: 'Smooth courses on RhinoVAULT vaults: supports to crown → staggered voussoirs',
+                  image: 'presentations/armadillo/rhinovault-vaults-staggered-courses.jpg?v=2',
+                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                },
+              },
+              {
+                key: 'discretization-courses-from-edges',
+                alt: 'Courses from several edges (red): all sides of the creases vault, the opening and the outer rim of the drop-downs vault, the free edges of the lips and Calgary vaults, one vault per column. Top row: curved courses offset from the selected edges (red) with staggered head joints. Middle row: the same voussoirs welded into one tiling, each block a polygon of its junctions with straight edges. Bottom row: block shapes regularized toward circles on the vault surface, no triangles; all in grey.',
+                step: {
+                  title: 'Courses from several edges: curved → straight → regularized',
+                  image: 'presentations/armadillo/rhinovault-courses-several-edges-curved-straight-regular.jpg?v=6',
+                  link: { label: '11_courses_from_selected_edges.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                },
+              },
+              {
+                key: 'discretization-planar-blocks',
+                alt: 'Uniform planar blocks on the same four RhinoVAULT vaults: one row of blocks along every free edge and support, mostly hexagonal cells of equal size inside, every block with a flat top, a flat bottom and flat joints shared with its neighbours, all in grey.',
+                step: {
+                  title: 'Uniform planar blocks on RhinoVAULT vaults: uniform cells → planar blocks',
+                  image: 'presentations/armadillo/rhinovault-vaults-dual-blocks.jpg?v=12',
+                  link: { label: '10_two_tilings_of_rhinovault_vaults.py', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                },
+              },
+              {
+                key: 'discretization-references',
+                alt: 'References: papers and code on discretizing vaults into courses and blocks, each a link.',
+                references: {
+                  title: 'References',
+                  groups: [
+                    { title: 'Stereotomy', items: [
+                      { title: 'Computational tessellation of freeform, cut-stone vaults', source: 'Rippmann and Block, 2018', url: 'library.html#/b/brg-publications/papers/paper-2018-rippmann-computational-tessellation-of-freeform-cut-stone-vaults/paper.md' },
+                      { title: 'Digital stereotomy: voussoir geometry for freeform masonry-like vaults', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-digital-stereotomy-voussoir-geometry-for-freeform-masonry-li/paper.md' },
+                      { title: 'New design and fabrication methods for freeform stone vaults based on ruled surfaces', source: 'Rippmann and Block, 2011', url: 'library.html#/b/brg-publications/papers/paper-2011-rippmann-new-design-and-fabrication-methods-for-freeform-stone-vaults/paper.md' },
+                    ] },
+                    { title: 'Code', items: [
+                      { title: 'Smooth courses and uniform planar blocks on RhinoVAULT vaults', source: '10_two_tilings_of_rhinovault_vaults.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/10_two_tilings_of_rhinovault_vaults.py' },
+                      { title: 'Courses from selected edges of RhinoVAULT vaults', source: '11_courses_from_selected_edges.py, template_tiling, GitHub', url: 'https://github.com/petrasvestartas/template_tiling/blob/main/examples/armadillo/11_courses_from_selected_edges.py' },
+                      { title: 'RhinoVAULT manual: Materialization', source: 'Block Research Group, gitbook', url: 'https://blockresearchgroup.gitbook.io/rhinovault/next-steps/materialization' },
+                    ] },
+                  ],
+                },
+              },
+            ],
+          },
         ],
       },
     },
