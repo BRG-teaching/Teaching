@@ -1765,25 +1765,25 @@ slides:
             },
             {
               key: 'striatus-skeleton-topologies',
-              alt: 'Eight thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X, a six-armed star, an H, a ring of four lines around an opening, and three open trees.',
+              alt: 'Six thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X, an H and three open trees.',
               gallery: {
                 title: 'Other topologies from a skeleton',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=10', width: 5900, height: 1474, caption: 'All asymmetric. Y, X, star, arms of uneven length and angle. Then: skewed H, an irregular ring of four lines (an opening), and open trees: forked Y, crooked comb, chain of three branches. Each line cut into segments one walkway wide (the coarse guide mesh), then TNA; leaves become feet, loops become openings; walkways 2.6 m wide; a high 3.5 m crown. Thrust networks coloured by horizontal force' },
+                  { image: 'presentations/striatus/striatus-skeleton-topologies.png?v=11', width: 4425, height: 1474, caption: 'Six spine graphs, thrust networks by TNA, coloured by horizontal force' },
                 ],
                 credit: 'compas_skeleton, compas_tna, compas_viewer. Code: template_tiling, examples/striatus/04_skeleton_topologies.py.',
               },
             },
             {
               key: 'striatus-skeleton-bridges',
-              alt: 'The eight skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, cut on the deck joints.',
+              alt: 'The six skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, cut on the deck joints.',
               gallery: {
                 title: 'Skeleton topologies as bridges',
                 rows: [1, 1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=30', width: 5200, height: 2000, caption: 'Eight topologies, built like Striatus' },
-                  { image: 'presentations/striatus/striatus-skeleton-bridges-plan.png?v=2', width: 5200, height: 2000, caption: 'Plan' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=31', width: 3900, height: 2000, caption: 'Six topologies, built like Striatus' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges-plan.png?v=3', width: 3900, height: 2000, caption: 'Plan' },
                 ],
                 credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/08_topology_variants.py.',
               },
