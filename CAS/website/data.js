@@ -1738,6 +1738,32 @@ slides:
               },
             },
             {
+              key: 'striatus-reconstruction-plan',
+              alt: 'Plan view of the rebuilt Striatus: 16 deck blocks with straight joints and the balustrades running as continuous smooth arcs along every free edge.',
+              gallery: {
+                title: 'Striatus rebuilt, seen from the top',
+                rows: [1],
+                items: [
+                  { image: 'presentations/striatus/striatus-rebuilt-plan.png?v=1', width: 2079, height: 1729, caption: 'Plan: deck joints are flat planes through the spine, free edges and balustrades are single smooth curves from foot to foot, foot ends are straight lines' },
+                ],
+                credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
+              },
+            },
+            {
+              key: 'striatus-reconstruction-views',
+              alt: 'The rebuilt Striatus in perspective, a close-up of one foot, and a side elevation.',
+              gallery: {
+                title: 'Striatus rebuilt: perspective, foot and side',
+                rows: [2, 1],
+                items: [
+                  { image: 'presentations/striatus/striatus-rebuilt-perspective.png?v=1', width: 1611, height: 1446, caption: 'Perspective' },
+                  { image: 'presentations/striatus/striatus-rebuilt-foot.png?v=1', width: 1419, height: 1705, caption: 'Foot: balustrades follow the arch and end in sharp polyline sections on one plane square to the leg' },
+                  { image: 'presentations/striatus/striatus-rebuilt-side.png?v=1', width: 1729, height: 574, caption: 'Side elevation: 2.2 m crown, smooth continuous handrails' },
+                ],
+                credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
+              },
+            },
+            {
               key: 'striatus-skeleton-topologies',
               alt: 'Eight thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X, a six-armed star, an H, a ring of four lines around an opening, and three open trees.',
               gallery: {
