@@ -1732,7 +1732,7 @@ slides:
                 title: 'Striatus rebuilt from a few guide curves',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-views.png?v=1', width: 5100, height: 2300, caption: 'Spine graph, TNA, then a few guide curves (free edges and spines, one smooth spline each); 16 deck blocks with flat joints and parabolic edges, 37 balustrade blocks whose edges are continuous lines along each arch, cut by flat sections, staggered half a block from the deck joints; ends square to the legs. 53 closed NURBS solids, as built' },
+                  { image: 'presentations/striatus/striatus-rebuilt-views.png?v=2', width: 5100, height: 2300, caption: '53 NURBS solids from a few guide curves' },
                 ],
                 credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
@@ -1744,7 +1744,7 @@ slides:
                 title: 'Striatus rebuilt, seen from the top',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-plan.png?v=1', width: 2079, height: 1729, caption: 'Plan: deck joints are flat planes through the spine, free edges and balustrades are single smooth curves from foot to foot, foot ends are straight lines' },
+                  { image: 'presentations/striatus/striatus-rebuilt-plan.png?v=2', width: 2079, height: 1729, caption: 'Plan' },
                 ],
                 credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
@@ -1756,9 +1756,9 @@ slides:
                 title: 'Striatus rebuilt: perspective, foot and side',
                 rows: [2, 1],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-perspective.png?v=1', width: 1611, height: 1446, caption: 'Perspective' },
-                  { image: 'presentations/striatus/striatus-rebuilt-foot.png?v=1', width: 1419, height: 1705, caption: 'Foot: balustrades follow the arch and end in sharp polyline sections on one plane square to the leg' },
-                  { image: 'presentations/striatus/striatus-rebuilt-side.png?v=1', width: 1729, height: 574, caption: 'Side elevation: 2.2 m crown, smooth continuous handrails' },
+                  { image: 'presentations/striatus/striatus-rebuilt-perspective.png?v=2', width: 1611, height: 1446, caption: 'Perspective' },
+                  { image: 'presentations/striatus/striatus-rebuilt-foot.png?v=2', width: 1419, height: 1705, caption: 'Foot' },
+                  { image: 'presentations/striatus/striatus-rebuilt-side.png?v=2', width: 1729, height: 574, caption: 'Side' },
                 ],
                 credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
@@ -1782,8 +1782,8 @@ slides:
                 title: 'Skeleton topologies as bridges',
                 rows: [1, 1],
                 items: [
-                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=29', width: 5200, height: 2000, caption: 'Each type built from a few guide curves, as Striatus was (Fig. 8a): every free edge and spine one smooth spline, joints flat with parabolic edges, one deck block per subdivision zone (Fig. 8b), balustrade lines along the whole arch cut by flat sections, ends square to the leg. Crown 3.5 m, lowered where blocks would break; legs at least 6 m. Every block a NURBS solid (laika)' },
-                  { image: 'presentations/striatus/striatus-skeleton-bridges-plan.png?v=1', width: 5200, height: 2000, caption: 'The same eight bridges in plan' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=30', width: 5200, height: 2000, caption: 'Eight topologies, built like Striatus' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges-plan.png?v=2', width: 5200, height: 2000, caption: 'Plan' },
                 ],
                 credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/08_topology_variants.py.',
               },
