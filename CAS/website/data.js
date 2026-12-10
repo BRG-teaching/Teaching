@@ -1802,6 +1802,19 @@ slides:
               },
             },
             {
+              key: 'striatus-letters',
+              alt: 'Six bridges whose plans read C, L, A, U, D, E, built like Striatus from letter-shaped spine graphs: every node joins three lines, every corner of a letter has one extra leg, and every leaf is a foot.',
+              gallery: {
+                title: 'Letters as bridges',
+                rows: [1, 1],
+                items: [
+                  { image: 'presentations/striatus/striatus-letters-plan.png?v=1', width: 3997, height: 906, caption: 'Six spine graphs, one leg at every corner so that every node is balanced' },
+                  { image: 'presentations/striatus/striatus-letters-perspective.png?v=1', width: 3993, height: 643, caption: 'Built like Striatus' },
+                ],
+                credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/09_letters.py.',
+              },
+            },
+            {
               key: 'striatus-references',
               alt: 'References: papers on Striatus and Phoenix, the TNA book chapter, and the code, each a link.',
               references: {
