@@ -1764,6 +1764,19 @@ slides:
               },
             },
             {
+              key: 'striatus-reconstruction-exploded',
+              alt: 'Exploded view of the rebuilt Striatus from two sides: the 16 deck blocks spread apart below, the 37 balustrade blocks lifted above them.',
+              gallery: {
+                title: 'Striatus rebuilt: components',
+                rows: [2],
+                items: [
+                  { image: 'presentations/striatus/striatus-rebuilt-exploded.png?v=1', width: 1534, height: 1354, caption: '16 deck blocks below, 37 balustrade blocks above' },
+                  { image: 'presentations/striatus/striatus-rebuilt-exploded2.png?v=1', width: 1647, height: 1334, caption: 'Other side' },
+                ],
+                credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
+              },
+            },
+            {
               key: 'striatus-skeleton-topologies',
               alt: 'Six thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X, an H and three open trees.',
               gallery: {
