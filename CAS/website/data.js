@@ -1808,8 +1808,8 @@ slides:
                 title: 'Letters as bridges',
                 rows: [1, 1],
                 items: [
-                  { image: 'presentations/striatus/striatus-letters-plan.png?v=2', width: 4014, height: 877, caption: 'Six spine graphs, one leg at every corner so that every node is balanced' },
-                  { image: 'presentations/striatus/striatus-letters-perspective.png?v=2', width: 3999, height: 629, caption: 'Built like Striatus' },
+                  { image: 'presentations/striatus/striatus-letters-plan.png?v=3', width: 4009, height: 865, caption: 'Six spine graphs, one leg at every corner so that every node is balanced' },
+                  { image: 'presentations/striatus/striatus-letters-perspective.png?v=3', width: 4001, height: 625, caption: 'Built like Striatus' },
                 ],
                 credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/09_letters.py.',
               },
