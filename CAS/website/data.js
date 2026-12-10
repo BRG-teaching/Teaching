@@ -1726,6 +1726,18 @@ slides:
               },
             },
             {
+              key: 'striatus-reconstruction',
+              alt: 'Striatus rebuilt from its spine graph as 53 NURBS solids, seen from six angles: four perspectives, the plan and the side.',
+              gallery: {
+                title: 'Striatus rebuilt from a few guide curves',
+                rows: [1],
+                items: [
+                  { image: 'presentations/striatus/striatus-rebuilt-views.png?v=1', width: 5100, height: 2300, caption: 'Spine graph, TNA, then a few guide curves (free edges and spines, one smooth spline each); 16 deck blocks with flat joints and parabolic edges, 37 balustrade blocks whose edges are continuous lines along each arch, cut by flat sections, staggered half a block from the deck joints; ends square to the legs. 53 closed NURBS solids, as built' },
+                ],
+                credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
+              },
+            },
+            {
               key: 'striatus-skeleton-topologies',
               alt: 'Eight thrust networks generated with compas_skeleton and TNA from different spine graphs, each above its graph and coloured by horizontal force: a Y, an X, a six-armed star, an H, a ring of four lines around an opening, and three open trees.',
               gallery: {
@@ -1742,9 +1754,10 @@ slides:
               alt: 'The eight skeleton topologies built as bridges the way Striatus was: one deck block per subdivision zone of the skeleton, three blocks in a Y at every node, flat joints, and hollow balustrade blocks on the free edges, cut on the deck joints.',
               gallery: {
                 title: 'Skeleton topologies as bridges',
-                rows: [1],
+                rows: [1, 1],
                 items: [
                   { image: 'presentations/striatus/striatus-skeleton-bridges.png?v=29', width: 5200, height: 2000, caption: 'Each type built from a few guide curves, as Striatus was (Fig. 8a): every free edge and spine one smooth spline, joints flat with parabolic edges, one deck block per subdivision zone (Fig. 8b), balustrade lines along the whole arch cut by flat sections, ends square to the leg. Crown 3.5 m, lowered where blocks would break; legs at least 6 m. Every block a NURBS solid (laika)' },
+                  { image: 'presentations/striatus/striatus-skeleton-bridges-plan.png?v=1', width: 5200, height: 2000, caption: 'The same eight bridges in plan' },
                 ],
                 credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/08_topology_variants.py.',
               },
