@@ -1732,7 +1732,7 @@ slides:
                 title: 'Striatus rebuilt from a few guide curves',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-views.png?v=5', width: 5100, height: 2300, caption: '53 NURBS solids from a few guide curves' },
+                  { image: 'presentations/striatus/striatus-rebuilt-views.png?v=6', width: 5100, height: 2300, caption: '53 NURBS solids from a few guide curves' },
                 ],
                 credit: 'compas_skeleton, compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
@@ -1744,7 +1744,7 @@ slides:
                 title: 'Striatus rebuilt, seen from the top',
                 rows: [1],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-plan.png?v=5', width: 2091, height: 1723, caption: 'Plan: walkway of constant width, as built' },
+                  { image: 'presentations/striatus/striatus-rebuilt-plan.png?v=6', width: 2091, height: 1723, caption: 'Plan: walkway of constant width, as built' },
                 ],
                 credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
@@ -1756,9 +1756,9 @@ slides:
                 title: 'Striatus rebuilt: perspective, foot and side',
                 rows: [2, 1],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-perspective.png?v=5', width: 1614, height: 1464, caption: 'Perspective' },
-                  { image: 'presentations/striatus/striatus-rebuilt-foot.png?v=5', width: 1415, height: 1672, caption: 'Foot' },
-                  { image: 'presentations/striatus/striatus-rebuilt-side.png?v=5', width: 1722, height: 574, caption: 'Side' },
+                  { image: 'presentations/striatus/striatus-rebuilt-perspective.png?v=6', width: 1614, height: 1464, caption: 'Perspective' },
+                  { image: 'presentations/striatus/striatus-rebuilt-foot.png?v=6', width: 1415, height: 1672, caption: 'Foot' },
+                  { image: 'presentations/striatus/striatus-rebuilt-side.png?v=6', width: 1722, height: 574, caption: 'Side' },
                 ],
                 credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
@@ -1770,8 +1770,8 @@ slides:
                 title: 'Striatus rebuilt: components',
                 rows: [2],
                 items: [
-                  { image: 'presentations/striatus/striatus-rebuilt-exploded.png?v=4', width: 1536, height: 1350, caption: '16 deck blocks below, 37 balustrade blocks above' },
-                  { image: 'presentations/striatus/striatus-rebuilt-exploded2.png?v=4', width: 1647, height: 1329, caption: 'Other side' },
+                  { image: 'presentations/striatus/striatus-rebuilt-exploded.png?v=5', width: 1536, height: 1350, caption: '16 deck blocks below, 37 balustrade blocks above' },
+                  { image: 'presentations/striatus/striatus-rebuilt-exploded2.png?v=5', width: 1647, height: 1329, caption: 'Other side' },
                 ],
                 credit: 'compas_tna, laika. Code: template_tiling, examples/striatus/07_reconstruction.py.',
               },
