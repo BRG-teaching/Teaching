@@ -7,6 +7,10 @@ const {
   cas, chapters, blocks, project, active, menuOpen, menu, logo, logos, stepAt, cardKeys, cardTitle, segments, mapEl, mapLines, iconBox, inRing
 } = useCourse();
 
+// a presentation's address: its label without the word "presentation", or its chapter's name when that leaves nothing
+const slug = (text) => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\bpresentation\b/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const route = (c, deck) => slug(deck.label || '') || slug(c.short || c.title);
+
 const ethCas = [
   ['Credits', '12 ECTS is the most common (11 of 17); the range is 10–15'],
   ['Cost', 'about CHF 8,000–9,700 (range CHF 7,000–11,500), plus a CHF 50–150 application fee'],
@@ -180,8 +184,8 @@ const ethCas = [
               </nav>
             </div>
             <ul class="sq">
-              <li v-if="c[k].presentation" class="presentation-item"><PresentationSlideshow v-bind="c[k].presentation" /></li>
-              <li v-for="extra in c[k].presentations || []" :key="extra.label" class="presentation-item"><PresentationSlideshow v-bind="extra" /></li>
+              <li v-if="c[k].presentation" class="presentation-item"><PresentationSlideshow v-bind="c[k].presentation" :route="route(c, c[k].presentation)" :home="'ch' + c.n" /></li>
+              <li v-for="extra in c[k].presentations || []" :key="extra.label" class="presentation-item"><PresentationSlideshow v-bind="extra" :route="route(c, extra)" :home="'ch' + c.n" /></li>
               <li v-for="t in c[k].items" :key="t"><template v-for="(seg, i) in segments(t)" :key="i"><a v-if="seg.url" :href="seg.url" :target="seg.url.startsWith('http') ? '_blank' : null" rel="noopener">{{ seg.text }}</a><template v-else>{{ seg.text }}</template></template></li>
             </ul>
           </div>

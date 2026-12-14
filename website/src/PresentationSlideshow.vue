@@ -1,22 +1,61 @@
 <script setup>
-import { nextTick, onBeforeUnmount, ref, watch } from 'vue';
+import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 
 const props = defineProps({
   label: { type: String, default: 'Presentation' },
   slides: { type: Array, required: true },
+  route: { type: String, required: true },
+  home: { type: String, default: 'top' },
 });
 
 const dialog = ref(null);
 const closeButton = ref(null);
 const current = ref(0);
 
-const open = async () => {
-  current.value = 0;
-  dialog.value.showModal();
-  await nextTick();
-  closeButton.value.focus();
+// every presentation and every slide has its own address, #/<route>/<slide>, so it can be shared, reloaded and walked with back and forward
+const href = (index) => `#/${props.route}/${index + 1}`;
+const slideInHash = () => {
+  const match = location.hash.match(/^#\/([^/]+)(?:\/(\d+))?\/?$/);
+  if (!match || match[1] !== props.route) return null;
+  const slide = Number(match[2] || 1) - 1;
+  return Math.min(Math.max(slide, 0), props.slides.length - 1);
+};
+let opened = false;
+const show = async (slide) => {
+  current.value = slide;
+  if (!dialog.value.open) {
+    opened = true;
+    dialog.value.showModal();
+    await nextTick();
+    closeButton.value.focus();
+  }
+};
+const follow = () => {
+  const slide = slideInHash();
+  if (slide !== null) show(slide);
+  else if (dialog.value.open) {
+    opened = false;
+    dialog.value.close();
+  }
 };
 const close = () => dialog.value.close();
+const onClose = () => {
+  current.value = 0;
+  if (!opened) return;
+  opened = false;
+  if (slideInHash() === null) return;
+  history.pushState(null, '', '#' + props.home);
+  document.getElementById(props.home)?.scrollIntoView({ block: 'start' });
+};
+watch(current, (slide) => {
+  if (dialog.value?.open && slideInHash() !== slide) history.pushState(null, '', href(slide));
+});
+onMounted(() => {
+  addEventListener('hashchange', follow);
+  follow();
+});
+onBeforeUnmount(() => removeEventListener('hashchange', follow));
+
 const previous = () => { current.value = (current.value + props.slides.length - 1) % props.slides.length; };
 const next = () => { current.value = (current.value + 1) % props.slides.length; };
 const jumpToGroup = (title) => {
@@ -97,9 +136,9 @@ const onKeydown = (event) => {
 </script>
 
 <template>
-  <button type="button" class="presentation-link" @click="open">{{ label }}</button>
+  <a class="presentation-link" :href="href(0)">{{ label }}</a>
   <Teleport to="body">
-    <dialog ref="dialog" class="presentation-dialog" :aria-label="label" @close="current = 0" @keydown="onKeydown">
+    <dialog ref="dialog" class="presentation-dialog" :aria-label="label" @close="onClose" @keydown="onKeydown">
       <header class="presentation-header">
         <strong>{{ label }}</strong>
         <span aria-live="polite">{{ current + 1 }} / {{ slides.length }}</span>
